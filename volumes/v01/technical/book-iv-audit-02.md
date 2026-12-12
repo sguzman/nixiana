@@ -1,0 +1,12 @@
+# Book IV direct documentation audit — 2026-12-12
+
+Baseline Nix 2.31.6; source documents directly retrieved this iteration:
+- N15a https://nix.dev/manual/nix/2.31/command-ref/nix-store/gc — reachable/live vs dead objects, bounded collection and retention settings.
+- N15b https://nix.dev/manual/nix/2.31/package-management/garbage-collector-roots — explicit symlink roots and retention of their dependencies.
+- N16 https://nix.dev/manual/nix/2.31/package-management/profiles — profiles, user environments, atomic selection and rollback; introductory path-hash explanation is simplified and must not override the more precise store model in N03.
+- N08 https://nix.dev/manual/nix/2.31/command-ref/conf-file — sections trusted-public-keys, trusted-substituters, substitute, keep-outputs, keep-derivations. Substituter permission and object acceptance are separate. The manual lists signature under a trusted key, disabled signature requirement, trusted store URL, or content-addressed object as alternative acceptance conditions; not recommendations to weaken policy. Retention settings can extend reachability-based preservation.
+- N08 retention snippets confirm keep-derivations defaults true and keep-outputs defaults false. N01/N02/N03 carry forward from previous audits, not freshly opened.
+
+P025: prior realization audit N02 remains applicable. P026: unchanged comparator. P027: conditional testimony/other acceptance routes, not a guarantee of safety or reproducibility; signature is not mandatory in every case. P028: distinguish external root from object reference, reflexive closure; temporary root behavior remains a follow-up source check. P029: ordinary live/dead partition, policy extensions and bounded collection; manuscript properly says may, not must. P030: retained profile generations and selection, not a blanket claim that every remembered state is rooted. P031: returning to retained generation differs from recovering missing store objects; mutable-state restoration is out of scope and not guaranteed. P032: conditional synthesis, no scheduler-order theorem. No runtime experiments or destructive operations performed.
+
+First-pass review accepts these propositions as candidates for illustration and typesetting. Historical lexical validation and comprehensive final audit remain open. N15/N16 leads from audit-01 now resolved to the pages above. Preserve audit-01 as historical record.

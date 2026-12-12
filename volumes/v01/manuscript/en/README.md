@@ -13,3 +13,5 @@ Book III opening P017–020 in book-iii-draft-01.json/md; P021 remains separate 
 Book III complete first-pass: book-iii.json/md, P021 frozen comparator copy equal to canonical manuscript; eight historical cuts authored, new CI pending.
 
 Book IV complete first-pass book-iv.json/md, 8/8 including unchanged P026. All 32 English propositions drafted. New technical source leads not yet verified; eight Book IV plates and full-volume render pending.
+
+Book IV primary documentation audit completed for GC roots/collection, profile selection and trust configuration. See technical/book-iv-audit-02.md; remaining final audit and linguistic review open.

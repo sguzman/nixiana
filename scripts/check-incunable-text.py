@@ -6,8 +6,8 @@ import unicodedata
 from pathlib import Path
 
 def normalized(s):
-    # Ignore layout whitespace and Unicode presentation ligatures only.
-    return re.sub(r"\s+", "", unicodedata.normalize("NFKC", s)).casefold()
+    # Ignore layout whitespace, presentation ligatures and discretionary U+00AD only.
+    return re.sub(r"\s+", "", unicodedata.normalize("NFKC", s).replace("\u00ad", "")).casefold()
 
 trace = json.loads(Path(sys.argv[1]).read_text())
 actual = normalized(Path(sys.argv[2]).read_text())
