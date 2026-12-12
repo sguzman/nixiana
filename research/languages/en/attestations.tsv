@@ -1,0 +1,11 @@
+id	work	date	region	locator	form	observed sense / feature	status
+E01	Eneydos	1490	Westminster	preface opening	werke	work/composition	observed in edited transcription
+E02	Eneydos	1490	Westminster	preface translation discussion	termes	words/expressions	observed in edited transcription
+E03	Eneydos	1490	Westminster	preface appraisal of French source	requysyte	necessary	observed in edited transcription
+E04	Eneydos	1490	Westminster	preface discussion of language change	varyeth	varies; third-person verb ending	observed in edited transcription
+E05	Eneydos	1490	Westminster	preface discussion of learned and common vocabulary	comyn	ordinary/familiar	observed in edited transcription
+E06	Eneydos	1490	Westminster	preface closing translation fidelity	copye	source text	observed in edited transcription
+E07	Eneydos	1490	Westminster	preface judgment on accessibility	ben	plural copula	observed in edited transcription
+E08	Mirrour of the World	1481	Westminster	UCLA and Folger catalog descriptions		illustrated science prose genre	catalog only
+E09	Caxton Prologues and Epilogues	15th century	England	Helsinki Corpus browser		additional prose samples	lead only
+E10	Middle English Dictionary	various	various	lookup index inaccessible		lexical validation needed	pending

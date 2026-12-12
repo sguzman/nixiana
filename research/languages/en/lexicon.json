@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "edition": "en",
+  "version": "0.1.0",
+  "status": "pilot-candidates-not-approved",
+  "terms": [
+    {
+      "concept_id": "work",
+      "headword": "werke",
+      "historical_gloss": "work or finished composition",
+      "technical_gloss": "store object or constructed output",
+      "classification": "semantic-extension",
+      "evidence_ids": [
+        "E01"
+      ],
+      "status": "candidate",
+      "notes": "Keep distinct from the act of making."
+    },
+    {
+      "concept_id": "source",
+      "headword": "copye",
+      "historical_gloss": "source text or exemplar",
+      "technical_gloss": "identified source material",
+      "classification": "semantic-extension",
+      "evidence_ids": [
+        "E06"
+      ],
+      "status": "candidate",
+      "notes": "For source code as exemplar, not every input."
+    },
+    {
+      "concept_id": "dependency",
+      "headword": "thyng requysyte",
+      "historical_gloss": "necessary thing",
+      "technical_gloss": "declared build input",
+      "classification": "constructed",
+      "evidence_ids": [
+        "E03"
+      ],
+      "status": "candidate",
+      "notes": "Phrase proposed; only requysyte attested in E03."
+    },
+    {
+      "concept_id": "derivation",
+      "headword": "declaracion",
+      "historical_gloss": "declaration or description",
+      "technical_gloss": "formal builder specification",
+      "classification": "semantic-extension",
+      "evidence_ids": [],
+      "status": "candidate",
+      "notes": "Candidate; historical entry and exact sense pending."
+    },
+    {
+      "concept_id": "store",
+      "headword": "store",
+      "historical_gloss": "supply or stock",
+      "technical_gloss": "Nix store of registered objects",
+      "classification": "semantic-extension",
+      "evidence_ids": [],
+      "status": "candidate",
+      "notes": "Historical form/sense needs direct dictionary verification."
+    },
+    {
+      "concept_id": "realization",
+      "headword": "makyng",
+      "historical_gloss": "making",
+      "technical_gloss": "realization of a derivation",
+      "classification": "semantic-extension",
+      "evidence_ids": [],
+      "status": "candidate",
+      "notes": "Candidate spelling and sense not yet verified."
+    },
+    {
+      "concept_id": "builder",
+      "headword": "maker",
+      "historical_gloss": "maker",
+      "technical_gloss": "builder executing specification",
+      "classification": "semantic-extension",
+      "evidence_ids": [],
+      "status": "candidate",
+      "notes": "Candidate; not necessarily human."
+    },
+    {
+      "concept_id": "output",
+      "headword": "fruyt",
+      "historical_gloss": "fruit or result",
+      "technical_gloss": "named derivation output",
+      "classification": "semantic-extension",
+      "evidence_ids": [],
+      "status": "candidate",
+      "notes": "Candidate spelling and sense not yet verified."
+    },
+    {
+      "concept_id": "store-path",
+      "headword": "marke of the werke",
+      "historical_gloss": "identifying mark",
+      "technical_gloss": "store path",
+      "classification": "constructed",
+      "evidence_ids": [],
+      "status": "candidate",
+      "notes": "Do not imply hash of content in ordinary input-addressed mode."
+    },
+    {
+      "concept_id": "closure",
+      "headword": "alle thynges requysyte",
+      "historical_gloss": "all necessary things",
+      "technical_gloss": "transitive input dependency closure",
+      "classification": "constructed",
+      "evidence_ids": [
+        "E03"
+      ],
+      "status": "candidate",
+      "notes": "Distinguish runtime store closure; phrase not attested."
+    },
+    {
+      "concept_id": "reference",
+      "headword": "token of another werke",
+      "historical_gloss": "sign of another work",
+      "technical_gloss": "store-object reference",
+      "classification": "constructed",
+      "evidence_ids": [
+        "E01"
+      ],
+      "status": "candidate",
+      "notes": "Phrase not attested; token is candidate."
+    },
+    {
+      "concept_id": "pinning",
+      "headword": "fixyng of the copye",
+      "historical_gloss": "fixing an exemplar",
+      "technical_gloss": "selection of an immutable source identity",
+      "classification": "constructed",
+      "evidence_ids": [
+        "E06"
+      ],
+      "status": "candidate",
+      "notes": "Phrase not attested; distinguish source pinning from reproducibility."
+    },
+    {
+      "concept_id": "channel",
+      "headword": "course",
+      "historical_gloss": "course or conduit",
+      "technical_gloss": "moving source channel",
+      "classification": "semantic-extension",
+      "evidence_ids": [],
+      "status": "candidate",
+      "notes": "Candidate; no equation with derivation."
+    },
+    {
+      "concept_id": "drift",
+      "headword": "varyenge",
+      "historical_gloss": "varying",
+      "technical_gloss": "change in source identity over time",
+      "classification": "semantic-extension",
+      "evidence_ids": [
+        "E04"
+      ],
+      "status": "candidate",
+      "notes": "E04 attests varyeth, not varyenge."
+    },
+    {
+      "concept_id": "substitution",
+      "headword": "takynge in stede",
+      "historical_gloss": "taking in place",
+      "technical_gloss": "obtaining a store object from a substituter",
+      "classification": "constructed",
+      "evidence_ids": [],
+      "status": "candidate",
+      "notes": "Phrase proposed; historical evidence pending."
+    },
+    {
+      "concept_id": "binary-cache",
+      "headword": "store of werkes made",
+      "historical_gloss": "store of completed works",
+      "technical_gloss": "binary cache serving existing store objects",
+      "classification": "constructed",
+      "evidence_ids": [
+        "E01"
+      ],
+      "status": "candidate",
+      "notes": "Phrase proposed; no implied trust guarantee."
+    },
+    {
+      "concept_id": "reproducibility",
+      "headword": "concordaunce",
+      "historical_gloss": "agreement",
+      "technical_gloss": "output agreement under defined comparison",
+      "classification": "semantic-extension",
+      "evidence_ids": [],
+      "status": "candidate",
+      "notes": "Candidate form and sense need verification."
+    },
+    {
+      "concept_id": "purity",
+      "headword": "clennesse of makyng",
+      "historical_gloss": "cleanliness of making",
+      "technical_gloss": "absence of specified extrinsic influences",
+      "classification": "constructed",
+      "evidence_ids": [],
+      "status": "candidate",
+      "notes": "Metaphor; not moral virtue."
+    },
+    {
+      "concept_id": "trust",
+      "headword": "credyble testimony",
+      "historical_gloss": "credible testimony",
+      "technical_gloss": "trust policy for substitute",
+      "classification": "constructed",
+      "evidence_ids": [],
+      "status": "candidate",
+      "notes": "Candidate; do not equate trust with truth."
+    },
+    {
+      "concept_id": "proposition",
+      "headword": "proposicion",
+      "historical_gloss": "proposition",
+      "technical_gloss": "numbered technical statement",
+      "classification": "semantic-extension",
+      "evidence_ids": [],
+      "status": "candidate",
+      "notes": "Candidate; mathematical witness pending."
+    }
+  ]
+}

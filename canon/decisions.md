@@ -1,0 +1,23 @@
+# Editorial decision ledger
+
+This ledger is a public project deliverable, not merely build documentation. Record each substantive historical, linguistic, artistic, technical or scope decision here with stable ID, date, status, authority, rationale, evidence and consequences. User-approved decisions differ from delegated editorial choices. Never promote a candidate to historical fact by repetition. Retain superseded entries and link replacements; update affected edition dossiers and manuscripts when a decision changes.
+
+| ID | Date | Decision | Status / authority | Rationale / evidence |
+|---|---|---|---|---|
+| D001 | 2026-12-12 | Multilingual historical language registers (en/de/it/nl/fr/es/da/la) | User approved | User expressly endorsed eight registers; see editions/registry.toml |
+| D002 | 2026-12-12 | Loose origin c.1490, Upper German scholarly world | Superseded by D006 | Initial working hypothesis |
+| D003 | 2026-12-12 | Byrne-inspired primary-color geometry and admired original cover; no separate title page | User approved | Recovered visual examples; references/README.md, design/art-direction.md |
+| D004 | 2026-12-12 | Volume structure with bounded scopes | User approved | canon/series.md |
+| D005 | 2026-12-12 | Only V01 active; V02–V06 planned and parked | User approved | volumes/parked.md; initial release eight languages |
+| D006 | 2026-12-12 | Fictional Nuremberg 1495 anchor; linguistic witness window 1475–1500 | Delegated working decision | canon/world.md; H01–H08, historically plausible multilingual print context; may change if original cover contradicts |
+| D007 | 2026-12-12 | Latin scholarly exemplar and localized vernacular witnesses | Delegated working fiction | canon/world.md; not a claim of historical existence |
+| D008 | 2026-12-12 | Typst with Nix and nixpkgs 25.11 | Delegated provisional implementation | flake.nix; lock/build pending |
+| D009 | 2026-12-12 | English register: learned late-fifteenth-century Westminster print prose | Delegated pilot policy | E01–E08, especially Caxton's 1490 translation preface and 1481 science book; see English dossier |
+| D010 | 2026-12-12 | Moderately conservative editorial spelling; readable expansion of abbreviations; no random archaizing | Delegated pilot policy | English dossier; exact historical features remain subject to corpus audit |
+| D011 | 2026-12-12 | Historical terms separated from new technical senses, coined phrases and deliberate modern tokens | Editorial policy | User requested vocabulary decisions as repository content; lexicon evidence contract |
+| D012 | 2026-12-12 | Original cover title/scope remains unresolved; no substitution with working title | User constraint | references/README.md; original image not recovered |
+| D013 | 2026-12-12 | 32 propositions, four books, 60–100 pages candidate | Delegated plan | volumes/v01/outline.md; not a final quota |
+
+## Change procedure
+
+Add a new row or detailed decision record, not silent revisions. For language decisions, cite attestation IDs, affected concept IDs and edition(s); list rejected alternatives. Mark claims as verified-source, provisional, fictional or deliberate anachronism. A policy may be adopted for a pilot without claiming the historical reconstruction is validated. Keep public editorial exposition separate from internal handoff; no invented quotations or bibliographic details.

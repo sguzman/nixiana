@@ -21,3 +21,7 @@ See [roadmap](ROADMAP.md), [state](STATE.md), [historical canon](canon/world.md)
 ## Series
 
 Volume I is the initial release, in eight historical language editions. See [series architecture](canon/series.md) and [volume registry](canon/volumes.toml). Later volumes are candidates only; the original cover controls Volume I's final title and scope.
+
+## Editorial research as a deliverable
+
+Browse the [decision ledger](canon/decisions.md), [historical setting](canon/world.md), [language research](research/languages/README.md), [English dossier](research/languages/en/README.md), [attestations](research/languages/en/attestations.tsv) and [versioned English lexicon](research/languages/en/lexicon.json). These document the choices and evidence behind the fiction; candidate language is not certified historical usage.

@@ -28,3 +28,7 @@ Style dossier: orthography and punctuation policy, pronouns, verb forms, syntax,
 ## Priority
 
 P03 English first: secure at least one technical and two general prose witnesses, build a small attestation ledger for first four proof leaves, settle orthography and grammar policy, create bilingual glosses for P004/P012/P021/P026. Other language entries are research seeds only; no translation production until English proof and semantics stabilize. All work is for Volume I only.
+
+## Public documentation
+
+See ../../canon/decisions.md for decision history. Each edition uses an independent dossier, attestation register, versioned machine-readable lexicon and changelog. English pilot: en/README.md, en/attestations.tsv, en/lexicon.json, en/CHANGELOG.md. All other dossiers remain pending; do not infer their lexical forms from English.
