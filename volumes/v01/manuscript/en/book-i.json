@@ -165,7 +165,7 @@
       "title": "Of the Descripcion, the Fruyt, and the Use",
       "claim": "To knowe the descripcion, to have the fruyt, and to use the fruyt ben three diverse actes.",
       "body": "First may the descripcion be gathered by the reckenyng and exposition of the writing of Nix. Then may the fruyt appointed therein be sought, whether it be already had, brought from another Store, or made by the maker.\n\nAfterward may the werke so had be used for the office unto which it is appointed. A descripcion may be knowen and yet its fruyt not had; and a fruyt may be had and yet not used.\n\nThese actes ben distinguished here for the clearer understanding of the art; they are not an ordinance that every course of work must be divided in three wholly severed partes.",
-      "gloss": "Evaluation of a Nix expression can produce a derivation value; realization makes requested outputs available if possible; use is a separate operation. Not every expression yields a derivation. Evaluation can itself cause realization (import-from-derivation) and other store effects in permitted contexts, so this is a conceptual distinction rather than an absolute chronological separation. Details deferred to Volume II.",
+      "gloss": "The Nix derivation builtin returns an attribute set and creates a stored derivation as a side effect of evaluation; realization makes requested outputs available if possible; use is a separate operation. Not every expression yields a derivation. Evaluation can itself cause realization (import-from-derivation) and other store effects in permitted contexts, so this is a conceptual distinction rather than an absolute chronological separation. Details deferred to Volume II.",
       "sources": [
         "N01",
         "N02",

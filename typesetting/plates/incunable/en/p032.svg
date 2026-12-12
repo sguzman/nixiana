@@ -30,8 +30,8 @@
 <rect x="101" y="333" width="36" height="25" fill="#075A95" stroke="#211C16" stroke-width="1.5"/><text x="119" y="350" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#F7EBD2">H</text>
 <rect x="144" y="333" width="36" height="25" fill="#075A95" stroke="#211C16" stroke-width="1.5"/><text x="162" y="350" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#F7EBD2">I</text>
 <rect x="205" y="333" width="36" height="25" fill="none" stroke="#211C16" stroke-width="1.5"/><text x="223" y="350" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">M</text>
-<path d="M205 333L241 358" fill="none" stroke="#211C16" stroke-width="1.5"/>
-<path d="M241 333L205 358" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<path d="M243 332L252 341" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<path d="M252 332L243 341" fill="none" stroke="#211C16" stroke-width="1.5"/>
 <path d="M30 370L250 370" fill="none" stroke="#211C16" stroke-width="1.5"/>
 <text x="37" y="391" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">V</text>
 <rect x="63" y="394" width="36" height="25" fill="#075A95" stroke="#211C16" stroke-width="1.5"/><text x="81" y="411" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#F7EBD2">G</text>

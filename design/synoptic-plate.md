@@ -7,3 +7,5 @@ P025–031 use compact marginal cuts and unchanged B3 grammar. P026 comparison m
 First actual render succeeded; full leaf inspected. See reviews/volume-i-interior-01.md for required centering, numeral clearance and identity/edge semantic revisions. Not final plate approval.
 
 Revision 2: separated panels rather than a single process graph; repeated G/H/I labels retain identity, B→A/C requires direction, division numerals clear of routes, explicit root R and separate comparison of G and G′. Dedicated symmetric-margin physical page; ordinary B3 unchanged. Rendering and clearance review pending.
+
+Revision 2 build verified (review volume-i-interior-02.md); moved removal mark outside M in source, re-render pending.

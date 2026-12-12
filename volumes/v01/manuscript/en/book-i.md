@@ -120,7 +120,7 @@ Afterward may the werke so had be used for the office unto which it is appointed
 
 These actes ben distinguished here for the clearer understanding of the art; they are not an ordinance that every course of work must be divided in three wholly severed partes.
 
-**Modern gloss:** Evaluation of a Nix expression can produce a derivation value; realization makes requested outputs available if possible; use is a separate operation. Not every expression yields a derivation. Evaluation can itself cause realization (import-from-derivation) and other store effects in permitted contexts, so this is a conceptual distinction rather than an absolute chronological separation. Details deferred to Volume II.
+**Modern gloss:** The Nix derivation builtin returns an attribute set and creates a stored derivation as a side effect of evaluation; realization makes requested outputs available if possible; use is a separate operation. Not every expression yields a derivation. Evaluation can itself cause realization (import-from-derivation) and other store effects in permitted contexts, so this is a conceptual distinction rather than an absolute chronological separation. Details deferred to Volume II.
 
 **Figure plan:** Three labeled conceptual stages with distinct artifacts; dashed note allowing interaction between evaluation and realization; no unconditional temporal separation.
 

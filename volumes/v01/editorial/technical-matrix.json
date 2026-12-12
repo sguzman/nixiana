@@ -1,0 +1,95 @@
+{
+  "baseline": "Nix 2.31.6",
+  "reviewed": 8,
+  "total": 32,
+  "records": [
+    {
+      "seq": 1,
+      "id": "V01-B01-P001",
+      "source": "N01 §§Store Derivation; N02 Description",
+      "claim": "Specification is distinct from successful output realization.",
+      "status": "pass-documentary",
+      "followup": "No change; preserve conditional wording.",
+      "linguistic": "pending",
+      "figure": "pending-full-size",
+      "runtime": "not-run"
+    },
+    {
+      "seq": 2,
+      "id": "V01-B01-P002",
+      "source": "N03 References; Closure property",
+      "claim": "Data plus recorded references; valid store must contain referenced objects.",
+      "status": "pass-documentary",
+      "followup": "Keep store abstract, not merely directory.",
+      "linguistic": "pending",
+      "figure": "pending-full-size",
+      "runtime": "not-run"
+    },
+    {
+      "seq": 3,
+      "id": "V01-B01-P003",
+      "source": "N09 Store Path; N09a Complete Store Path Calculation",
+      "claim": "Input-addressed derivation outputs and content-addressed paths use distinct inner fingerprints; name and directory also enter digest.",
+      "status": "pass-documentary",
+      "followup": "Gloss must retain opaque identity caveat; not all paths identify the same bytes across stores.",
+      "linguistic": "pending",
+      "figure": "pending-full-size",
+      "runtime": "not-run"
+    },
+    {
+      "seq": 4,
+      "id": "V01-B01-P004",
+      "source": "N01 Store Derivation; N02 Description/check; N03 Immutability",
+      "claim": "Stored derivation and output distinct; realization can fetch or build, nondeterminism possible.",
+      "status": "pass-documentary",
+      "followup": "P004 comparator text retained; caption must explicitly identify local branch.",
+      "linguistic": "pending",
+      "figure": "pending-full-size",
+      "runtime": "not-run"
+    },
+    {
+      "seq": 5,
+      "id": "V01-B01-P005",
+      "source": "N10 outputs; N01 Deriving path; N03 References",
+      "claim": "Multiple named outputs; a common origin alone does not require retention together.",
+      "status": "pass-documentary",
+      "followup": "Retain indirect-reference caveat in gloss.",
+      "linguistic": "pending",
+      "figure": "pending-full-size",
+      "runtime": "not-run"
+    },
+    {
+      "seq": 6,
+      "id": "V01-B01-P006",
+      "source": "N03 Immutability; N02 check; N09a inner fingerprint",
+      "claim": "Valid object immutable; removal distinct from mutation; nondeterministic input-addressed rebuild can conflict.",
+      "status": "pass-documentary",
+      "followup": "Do not promise changed bytes always imply a different path.",
+      "linguistic": "pending",
+      "figure": "pending-full-size",
+      "runtime": "not-run"
+    },
+    {
+      "seq": 7,
+      "id": "V01-B01-P007",
+      "source": "N09 Store Path; N03 References; N09a Fingerprint",
+      "claim": "Distinct valid paths can coexist; selection is separate.",
+      "status": "pass-documentary",
+      "followup": "No claim of universal runtime coexistence or permanent retention.",
+      "linguistic": "pending",
+      "figure": "pending-full-size",
+      "runtime": "not-run"
+    },
+    {
+      "seq": 8,
+      "id": "V01-B01-P008",
+      "source": "N10 introductory section; N11 IFD; N02 Description",
+      "claim": "Evaluation may create stored derivation; IFD interleaves realization and evaluation; use distinct.",
+      "status": "pass-documentary",
+      "followup": "Retain explicit nonchronological caveat. Gloss should say attribute set returned by derivation builtin, not imply all evaluated values are stored derivations.",
+      "linguistic": "pending",
+      "figure": "pending-full-size",
+      "runtime": "not-run"
+    }
+  ]
+}

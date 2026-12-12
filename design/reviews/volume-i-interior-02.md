@@ -1,0 +1,3 @@
+# Revised full interior verification
+
+Source 25cb981443881369b1c6a685238de93841ae889f. Historical CI 49027007642 and A 49027007689 succeeded. Full artifact 16638873390 downloaded and independently SHA256 verified: dc8a0d57ad697ae32c5c2a9c69f5608c78806a5b516f30c7ed50a086cca3921e. PDF 103673 bytes, 10 pages, 481.89 x 666.142 pt, Typst 0.14.2. Full 144dpi leaf 10 visually inspected: symmetric physical centering achieved, division numerals separated from arrows, stable G/H/I identity, correct B→A/C requires arrows. M is obscured by removal cross; move cross outside letter. The compact ordinary layout was not re-inspected at full size this iteration. Source edit below requires fresh CI; no final design approval.
