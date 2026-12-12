@@ -50,3 +50,10 @@ jobs:
           name: nixiana-v01-en-incunable-volume-i
           path: result-incunable-volume/
           if-no-files-found: error
+      - name: Build opening matter prototype
+        run: nix build .#v01-en-opening-proof --out-link result-opening --no-write-lock-file -L
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: nixiana-v01-en-opening-proof
+          path: result-opening/
+          if-no-files-found: error
