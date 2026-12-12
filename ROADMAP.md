@@ -8,9 +8,9 @@
 | P03 | English register/orthography guide, source corpus and versioned conceptual lexicon | In progress: pilot house style, 17 observed forms/features, 1 later bibliographic quotation, 21 candidate terms v0.3; independent technical witness inspected, dictionary/general prose validation pending |
 | P04 | Reproducible Nix publishing pipeline, lock, checks, fonts, PDF and page rendering | First x86_64 CI build passed; lock and artifact verified; repeat-build/other architecture pending |
 | P05 | Cover recreation and 3-5 visually polished English proof leaves; no title page | Prototype A superseded by user critique; freeze as comparison; P05B active |
-| P05B | Historical layout grammar, witness measurements, licensed type proxies, 2–4 page B proof, user comparison gate | B1 approved; B3 four-page proof user-approved; Books I–III source and plates authored; new CI pending |
-| P06 | Volume I English manuscript outline, technical fact check, proposition sequence and diagram grammar | 32 outlined; 25 drafted (Books I–III complete, IV 1/8); source and linguistic review pending; 7 unwritten |
-| P07 | Volume I English complete draft and editorial review | Book I eight-leaf CI passed and contact sheet inspected; Book II 8/8 first-pass draft; Book III 8/8 and IV 1/8 drafted; editorial and final layout pending |
+| P05B | Historical layout grammar, witness measurements, licensed type proxies, 2–4 page B proof, user comparison gate | B1 approved; B3 four-page proof user-approved; Books I–III source and plates authored; I–III extraction check failed, diagnostic retry pending |
+| P06 | Volume I English manuscript outline, technical fact check, proposition sequence and diagram grammar | 32 outlined; 32/32 first-pass drafted; comprehensive source and linguistic review pending |
+| P07 | Volume I English complete draft and editorial review | Book I eight-leaf CI passed and contact sheet inspected; Book II 8/8 first-pass draft; Books III/IV 8/8 drafted; editorial and final layout pending |
 | P08 | German, Italian, Dutch, French, Spanish, Danish and Latin pilot leaves with independent research dossiers | Pending |
 | P09 | Complete Volume I in reviewed editions; common proposition IDs, locale-specific typography and diagrams | Pending |
 | P10 | Cross-edition visual QA, print and digital outputs, provenance and release | Pending |

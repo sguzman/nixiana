@@ -21,6 +21,13 @@ for p in trace:
             missing.append((p["id"], f"paragraph {i}", paragraph))
 for row in missing:
     print("Missing or noncontiguous extracted text:", *row, file=sys.stderr)
+    from difflib import SequenceMatcher
+    expected = normalized(row[2])
+    match = SequenceMatcher(None, expected, actual, autojunk=False).find_longest_match(0, len(expected), 0, len(actual))
+    start = max(0, match.b - match.a - 60)
+    end = min(len(actual), match.b - match.a + len(expected) + 60)
+    print("Closest extracted context:", actual[start:end], file=sys.stderr)
+    print("Expected normalized:", expected, file=sys.stderr)
 if missing:
     sys.exit(1)
 print(f"Verified titles, claims and all body paragraphs for {len(trace)} propositions.")

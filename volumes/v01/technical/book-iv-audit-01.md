@@ -1,0 +1,5 @@
+# Book IV desk review
+
+P025–032 first-pass manuscript, P026 unchanged from audited pilot. N01/N02/N03/N08 refer to prior source register, not newly retrieved here. New source leads N15 (Nix 2.31 garbage collection roots and nix-store --gc documentation) and N16 (Nix 2.31 profiles and generations documentation) are not yet independently retrieved; verify exact URLs and retention exceptions before release. P027 trust policy exceptions need direct verification. P028–029 distinguish root reachability from recorded references, and allow extra retention settings and temporary roots. P030–031 distinguish selection, retained closure, recovery, mutable state. P032 synthesis is conditional, not a scheduler algorithm. No commands that delete user objects, no runtime experiments. Candidate vocabulary (token of kepyng, purgation, former ordinaunce, retourne) is not historically authenticated.
+
+Next direct source audit, lexical decisions, seven additional compact plates plus P032 full-page synoptic plate (eight total including P026 historical version). Keep P026 frozen comparator equality checked.

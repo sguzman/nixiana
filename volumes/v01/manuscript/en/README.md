@@ -11,3 +11,5 @@ B3 reads Book II canonical book-ii.json directly; P012 is deliberately retained 
 Book III opening P017–020 in book-iii-draft-01.json/md; P021 remains separate proof. Five of eight drafted; plates pending.
 
 Book III complete first-pass: book-iii.json/md, P021 frozen comparator copy equal to canonical manuscript; eight historical cuts authored, new CI pending.
+
+Book IV complete first-pass book-iv.json/md, 8/8 including unchanged P026. All 32 English propositions drafted. New technical source leads not yet verified; eight Book IV plates and full-volume render pending.
