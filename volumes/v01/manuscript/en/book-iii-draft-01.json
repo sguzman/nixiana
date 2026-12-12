@@ -1,0 +1,61 @@
+{
+  "version": "0.1.0",
+  "status": "first-pass-opening-draft-source-reviewed-linguistic-and-figure-pending",
+  "propositions": [
+    {
+      "id": "V01-B03-P017",
+      "book": 3,
+      "seq": 17,
+      "title": "Of Thynges Declared and Thynges Without",
+      "claim": "Not every thyng that hath power upon a makyng is for that cause named in the descripcion.",
+      "body": "Let the maker be charged with a descripcion naming A and B as thynges requysyte. Yet suppose he take also a measure C from without, of which the descripcion maketh no mention.\n\nIf C vary, the fruyt may vary, though A and B abide the same. It sufficeth not to shewe the accorde of the thynges named if other thynges have power upon the makyng.\n\nWherefore let the thynges of which the fruyt dependeth be declared, and let heed be taken of the thynges without.",
+      "gloss": "Declared inputs and actual causal influences differ. A build may depend on undeclared host state if accessible. Nix pure evaluation concerns evaluation inputs; build isolation is a separate control. This is a conceptual counterexample, not a claim that every Nix build can access arbitrary host files.",
+      "sources": [
+        "N01",
+        "N08"
+      ],
+      "figure": "A/B declared paths into maker enclosure; C outside with conditional dashed influence; no implication that sandbox always admits it."
+    },
+    {
+      "id": "V01-B03-P018",
+      "book": 3,
+      "seq": 18,
+      "title": "Of the Enclosure of the Maker",
+      "claim": "By enclosing the maker may certain thynges without be forbidden unto his labour.",
+      "body": "Let a place be appointed wherein the maker shall labour, and let the thynges named in his descripcion be delivered unto him. Let other thynges be withheld save those which the ordinance of the place permitteth.\n\nThus may the maker be kept from taking a measure from every place at his pleasure. Yet the ordinance of the enclosure may differ, and the enclosure itself doth not appoint every act of the maker.\n\nWherefore the enclosure is an instrument for restraynyng certain influences, and not a surety that every fruyt shall accorde.",
+      "gloss": "Nix sandboxing restricts access to the normal filesystem and other resources under configured rules. Linux and macOS differ; sandbox modes, explicitly allowed paths, and fixed-output derivation network exceptions matter. Sandboxing and pure evaluation are distinct. Isolation does not ensure deterministic output.",
+      "sources": [
+        "N08"
+      ],
+      "figure": "Maker in boundary, admitted A/B, excluded C, conditional permitted exception D; key states that permissions vary."
+    },
+    {
+      "id": "V01-B03-P019",
+      "book": 3,
+      "seq": 19,
+      "title": "Of Instruments That Vary",
+      "claim": "Though the descripcion and the thynges named abide, two fruytes may yet differ.",
+      "body": "Let two makers labour according to one descripcion and with like thynges requysyte. Suppose the first set within his fruyt the houre of his labour, and the seconde do likewise at another houre.\n\nIf those houres differ and their tokens be retained in the fruytes, then shall the fruytes differ in those tokens. The like may come of a choice made by lotte, if the diverse choices be suffered to alter the fruyt.\n\nThis sheweth that the constancy of a descripcion is not alone the constancy of its fruyt.",
+      "gloss": "A timestamp or random choice that affects output bytes can make builds nondeterministic even with the same declared inputs. These are conditional examples: clocks may be fixed or inaccessible and randomness may be seeded. A differing timestamp or random choice must actually affect output for a difference. Nix supports repeat-build comparison; no experiment run here.",
+      "sources": [
+        "N08",
+        "N13"
+      ],
+      "figure": "Same A/B and prescription, two differing hour symbols, outputs with different marks; explicitly conditional."
+    },
+    {
+      "id": "V01-B03-P020",
+      "book": 3,
+      "seq": 20,
+      "title": "Of the Accorde of Two Fruytes",
+      "claim": "Two fruytes may be called accordant according to a measure declared before their comparison.",
+      "body": "Let two fruytes A and B be brought unto examination. Appoint first what shall be compared, whether their whole substance after one maner of reckenyng, or only some office that they both performe.\n\nIf the whole substance so reckened agree, then may they be called accordant after that measure. If only their office agree, it foloweth not that their whole substance agree also.\n\nLet the measure be the same in either examination. And let the accorde of these two fruytes not be taken for an accorde of alle fruytes that ever may be made.",
+      "gloss": "Specify the comparison: exact serialized filesystem-object equality (including relevant metadata), versus functional equivalence under limited tests. They are not interchangeable. Matching repeated builds provides evidence under the tested conditions, not universal proof. Avoid equating path equality, hash equality and byte equality unconditionally.",
+      "sources": [
+        "N03",
+        "N13"
+      ],
+      "figure": "Two works compared with a declared common measure, equality or inequality result; not a universal theorem."
+    }
+  ]
+}

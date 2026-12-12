@@ -7,3 +7,5 @@ Seven additional vector plates authored and committed; render/visual checks pend
 Book II first-pass complete: book-ii.json and book-ii.md, 8/8; earlier draft retained. P012 copied from pilot unchanged, canonical reference migration pending when implementing historical Book II. Seven new historical plates and render pending.
 
 B3 reads Book II canonical book-ii.json directly; P012 is deliberately retained as a frozen comparison copy in A/B1 and the new build asserts equality. Seven remaining Book II cuts authored; full rendering pending.
+
+Book III opening P017–020 in book-iii-draft-01.json/md; P021 remains separate proof. Five of eight drafted; plates pending.

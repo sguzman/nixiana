@@ -1,0 +1,7 @@
+# B3 combined Books I–II review — 2026-12-12
+
+CI historical run 49022888051 and A run 49022888018 succeeded at 77a5d4ed4639ddf147b5970fb625e1b3a360dcd4. Artifact 16636933822 downloaded and independently SHA-256 verified: e1af143e39d9da32844673a2632d4ef91849b7945330501bed0f7bec4cff0f21. PDF 57176 bytes, four pages, 481.89 × 666.142 pt; Typst 0.14.2. PDF fonts Missaali Regular and Libertinus Serif, embedded subsets with Unicode mapping. Archive contains four rendered PNGs and trace/extracted text; build's strict 16-proposition extraction and P012 equality checks passed.
+
+Actual four-page contact sheet inspected. P001–004 on page 1, P005–008 on page 2, P009–012 on page 3, P013–016 on page 4. Figure margins alternate right/left/right/left, all sixteen illustrations visible, no obvious clipping or overlaps at contact-sheet scale. Book I now occupies 2 pages instead of 3; no forced proposition pagebreak. Internal gaps substantially reduced; bottom whitespace persists and is acceptable for book endings, but ordinary leaves may still benefit from fuller substantive text. No actual proposition split across pages observed; splitting capability not verified by this specimen. Smaller figure labels require full-size print QA. P010/P015 labels over colored nodes need contrast review; diagrams remain deliberately modern semantic geometry. Opening H retained. B3 is current working baseline, not release approval.
+
+Keep B1/B2 as comparators. Manuscript expansion remains active; no cover or other language work this iteration.

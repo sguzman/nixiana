@@ -216,7 +216,7 @@
         4,
         9
       ],
-      "status": "planned"
+      "status": "first-pass-manuscript-drafted-limited-source-review-linguistic-figure-pending"
     },
     {
       "id": "V01-B03-P018",
@@ -228,7 +228,7 @@
       "prerequisites": [
         17
       ],
-      "status": "planned"
+      "status": "first-pass-manuscript-drafted-limited-source-review-linguistic-figure-pending"
     },
     {
       "id": "V01-B03-P019",
@@ -241,7 +241,7 @@
         17,
         18
       ],
-      "status": "planned"
+      "status": "first-pass-manuscript-drafted-limited-source-review-linguistic-figure-pending"
     },
     {
       "id": "V01-B03-P020",
@@ -253,7 +253,7 @@
       "prerequisites": [
         19
       ],
-      "status": "planned"
+      "status": "first-pass-manuscript-drafted-limited-source-review-linguistic-figure-pending"
     },
     {
       "id": "V01-B03-P021",

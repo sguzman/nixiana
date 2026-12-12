@@ -34,3 +34,5 @@ Historical B target: `nix build .#v01-en-incunable-proof` (separate workflow and
 B2 run 49021128856 passed, artifact 16636772887 digest verified; 3 pages with all 8 titles, claims and paragraphs passing extraction check. See design/reviews/incunable-02.md.
 
 `nix build .#v01-en-incunable-books-i-ii` produces the compact B3 combined proof, separate artifact, strict 16-proposition text checks and P012 comparator equality. First build pending.
+
+B3 run 49022888051 passed, artifact 16636933822 digest verified; four pages and 16 propositions. See visual review incunable-03.md.
