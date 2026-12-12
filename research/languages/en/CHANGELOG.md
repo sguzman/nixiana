@@ -17,3 +17,6 @@ E22–30 dictionary, excerpt and later bibliography evidence distinguished; all 
 
 ## 0.6.0
 Full A68843 CC0 witness, E31–42, paired orthographic concordance; no manuscript changes.
+
+## 0.7.0
+Selected Caxton house forms cours, ordynaunce, substaunce and connective spellings. Computing meanings unchanged. Cours base form now period-attested; earlier evidence retained.

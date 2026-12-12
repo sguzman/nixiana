@@ -45,3 +45,6 @@ See source-audit-03.md and lexical-evidence.json. Direct MED lookup still unsucc
 
 ## Audit 04
 Complete available A68843 keyed transcription archived under corpus/; direct witness evidence and paired spelling concordance in source-audit-04.md. Original scans and historical specialist review pending.
+
+## House orthography
+See house-orthography.md for selected forms supported by the full 1481 witness. Earlier variant decisions retained in source audits. No global grammatical substitutions.

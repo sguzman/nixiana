@@ -1,10 +1,10 @@
 {
-  "version": "0.6.0",
+  "version": "0.7.0",
   "counts": {
-    "period-form": 8,
+    "period-form": 9,
     "constituent-only": 11,
     "unverified": 8,
-    "related-form": 2
+    "related-form": 1
   },
   "records": [
     {
@@ -132,8 +132,8 @@
     },
     {
       "concept_id": "channel",
-      "headword": "course",
-      "evidence_level": "related-form",
+      "headword": "cours",
+      "evidence_level": "period-form",
       "evidence_ids": [
         "E25",
         "E33"
@@ -250,7 +250,7 @@
     },
     {
       "concept_id": "profile-generation",
-      "headword": "former ordinaunce",
+      "headword": "former ordynaunce",
       "evidence_level": "constituent-only",
       "evidence_ids": [
         "E27",
@@ -287,7 +287,7 @@
     },
     {
       "concept_id": "content-hash",
-      "headword": "marke of substance",
+      "headword": "marke of substaunce",
       "evidence_level": "constituent-only",
       "evidence_ids": [
         "E36"

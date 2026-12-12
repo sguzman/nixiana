@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "edition": "en",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "status": "pilot-candidates-not-approved",
   "terms": [
     {
@@ -153,7 +153,7 @@
     },
     {
       "concept_id": "channel",
-      "headword": "course",
+      "headword": "cours",
       "historical_gloss": "course or conduit",
       "technical_gloss": "moving source channel",
       "classification": "semantic-extension",
@@ -295,7 +295,7 @@
     },
     {
       "concept_id": "profile-generation",
-      "headword": "former ordinaunce",
+      "headword": "former ordynaunce",
       "historical_gloss": "earlier arrangement (proposed)",
       "technical_gloss": "retained profile generation",
       "classification": "constructed",
@@ -340,7 +340,7 @@
     },
     {
       "concept_id": "content-hash",
-      "headword": "marke of substance",
+      "headword": "marke of substaunce",
       "historical_gloss": "mark of substance (proposed)",
       "technical_gloss": "hash of a specified serialization/content domain",
       "classification": "constructed",

@@ -24,3 +24,5 @@ P02 working anchor selected: Nuremberg 1495, evidence horizon 1475–1500. See c
 English lexical evidence v0.5.0: 29/29 entries classified, limited dictionary and 1481 technical excerpt evidence, full linguistic review pending.
 
 Full 1481 keyed scientific witness recovered; lexical v0.6 and paired orthographic concordance committed. Targeted normalization and grammar review pending.
+
+English house orthography pass 01A/B committed, 134 manuscript substitutions, lexicon v0.7.0; grammar and render checks pending.

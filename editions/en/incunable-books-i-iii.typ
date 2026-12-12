@@ -19,7 +19,7 @@
   passage(p, "/typesetting/plates/incunable/en/" + stem + str(p.seq) + ".svg", keys-two.at(i))
 }
 #let three = json("../../volumes/v01/manuscript/en/book-iii.json")
-#let keys-three = ("A and B named; C without, if admitted.", "A and B admitted; C withheld; D if permitted.", "One descripcion; two houres, diverse fruytes.", "A and B examined by measure M.", "I course renewed. II copye fixed.", "A the copye; R revision; S marke of substance.", "A fixed; B and C may vary; fruytes may differ.", "M the measure; accorde, difference, or failed examination.",)
+#let keys-three = ("A and B named; C without, yf admitted.", "A and B admitted; C withheld; D yf permitted.", "One descripcion; two houres, diverse fruytes.", "A and B examined by measure M.", "I cours renewed. II copye fixed.", "A the copye; R revision; S marke of substaunce.", "A fixed; B and C may vary; fruytes may differ.", "M the measure; accorde, difference, or failed examination.",)
 #assert.eq(three.propositions.len(), keys-three.len())
 #pagebreak(weak: true)
 #book-opening("Here begynneth the thirde boke, of purite and accorde.")
