@@ -1,0 +1,49 @@
+# Proposed horizon: c.1490; regional selection and spelling pending P02/P03/P08.
+# Each edition owns its text, terminology, orthography, source dossier and rendering overrides.
+[[edition]]
+id = "en"
+region = "London / Westminster"
+register = "Late Middle English / transitional early printed English"
+status = "prototype"
+
+[[edition]]
+id = "de"
+region = "Upper German / Nuremberg"
+register = "Early New High German"
+status = "planned"
+
+[[edition]]
+id = "it"
+region = "Florence"
+register = "Fifteenth-century Tuscan vernacular"
+status = "planned"
+
+[[edition]]
+id = "nl"
+region = "Brabant / Low Countries"
+register = "Late Middle Dutch"
+status = "planned"
+
+[[edition]]
+id = "fr"
+region = "Paris"
+register = "Late Middle French"
+status = "planned"
+
+[[edition]]
+id = "es"
+region = "Castile"
+register = "Late medieval Castilian"
+status = "planned"
+
+[[edition]]
+id = "da"
+region = "Denmark"
+register = "Late Middle Danish; precise register to research"
+status = "planned"
+
+[[edition]]
+id = "la"
+region = "Transregional scholarly"
+register = "Late medieval / humanist Latin; precise register to research"
+status = "planned"

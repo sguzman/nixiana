@@ -1,0 +1,19 @@
+# Visual and textual reference register
+
+## Original meme
+Status: cover and exact title unresolved. Do not guess. User prefers the cover, not a separate title page. Preserve source attribution and rights before public redistribution.
+
+## Recovered generated concept pages (2026-12-12)
+These were located in the user's ChatGPT Library and visually inspected. Binary transfer to GitHub is pending.
+- image-gen-1(20261212-153629).png — Book I, Prop. IV, Of Derivations and the Store.
+- image-gen-2(20261212-153630).png — Book I, Prop. V, Of Channels, Pinning, and Drift.
+- image-gen-3(20261212-153630).png — Book I, Prop. VI, Of Binary Caches and Substitution.
+
+The examples vary color-role assignments and page numbers; use proposition IDs and a stable diagram grammar in production. Correct claims about deterministic builds and content-addressing. Archive originals unchanged separately from authored pages.
+
+## External historical / visual sources
+- Smithsonian Libraries, Oliver Byrne, *The first six books of the elements of Euclid* (1847): https://www.si.edu/object/siris_sil_317414 — catalog marks media public domain; color/shape pedagogy, deliberate anachronistic inspiration.
+- Library of Congress, *The Nuremberg Chronicle* (1493): https://www.loc.gov/item/2021666735/ — candidate period reference for illustrated early print. Check item-level rights before storing images.
+- Public Domain Review, Byrne collection: https://publicdomainreview.org/collection/the-first-six-books-of-the-elements-of-euclid-1847 — secondary visual overview; per-source digital rights vary.
+
+For each binary retained, record origin URL or user-provided provenance, creator, date, rights, filename, checksum and purpose. Keep reference assets out of publication until reviewed.

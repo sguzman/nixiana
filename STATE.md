@@ -1,0 +1,5 @@
+# Handoff — 2026-12-12
+
+Repository initialized by user with README, LICENSE and .gitignore. P00 scaffold authored; actual Nix/Typst build and lock not verified. P01: three generated page references recovered in ChatGPT Library and visually inspected, but binary copies not yet in GitHub. Original meme title/cover not recovered. The exact title remains unset. No separate title page; cover is mandatory in a complete edition. Next: archive references or prepare a verified transfer path, recover cover, and lock/build the proof. Then research P02.
+
+Decisions made provisionally: Typst renderer; c.1490 candidate historical horizon; Upper German printing/scholarly culture as candidate origin; separate historical voice and explicit Byrne-inspired visual anachronism. These are not final canon. English proof uses readable archaizing English only, not certified historical English. No human review required for scaffold; visual QA after P05. Existing license untouched; third-party assets require their own rights record. Current proof is an interior leaf, not release artwork.

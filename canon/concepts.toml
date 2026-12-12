@@ -1,0 +1,24 @@
+# Stable concepts; labels here are modern editorial glosses, not historical attestations.
+[[concept]]
+id = "derivation"
+gloss = "A specification of a build, including declared inputs and builder information."
+caution = "A derivation does not guarantee deterministic output."
+
+[[concept]]
+id = "store"
+gloss = "A repository of store objects addressed by store paths."
+caution = "Ordinary input-addressed paths are not hashes of output content."
+
+[[concept]]
+id = "pinning"
+gloss = "Fix the identity of a source or input."
+caution = "Pinned inputs alone do not guarantee reproducibility."
+
+[[concept]]
+id = "substitution"
+gloss = "Obtain an available store object from a configured substituter instead of building locally."
+caution = "Trust policy and availability matter."
+
+[[concept]]
+id = "garbage-collection"
+gloss = "Collect store objects not reachable from garbage collector roots."

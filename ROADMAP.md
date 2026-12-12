@@ -1,0 +1,17 @@
+# Campaigns
+
+| ID | Deliverable | Status |
+|---|---|---|
+| P00 | Repository scaffold, state, canonical constraints, initial Typst proof | In progress: source authored; build unverified |
+| P01 | Recover original title and cover, archive three generated pages, source provenance and rights | Pending; three library images located |
+| P02 | Research and settle year, region, material culture, chronology, language family and permitted visual anachronisms | Pending |
+| P03 | English register/orthography guide, source corpus and versioned conceptual lexicon | Pending |
+| P04 | Reproducible Nix publishing pipeline, lock, checks, fonts, PDF and page rendering | Pending |
+| P05 | Cover recreation and 3-5 visually polished English proof leaves; no title page | Pending |
+| P06 | English manuscript outline, technical fact check, proposition sequence and diagram grammar | Pending |
+| P07 | English complete draft and editorial review | Pending |
+| P08 | German, Italian, Dutch, French, Spanish, Danish and Latin pilot leaves with independent research dossiers | Pending |
+| P09 | Expand reviewed editions; common proposition IDs, locale-specific typography and diagrams | Pending |
+| P10 | Cross-edition visual QA, print and digital outputs, provenance and release | Pending |
+
+Do not translate the whole manuscript before the English proof and common concept/diagram schema are settled. Historical decisions are provisional until P02. The user reviews a coherent visual batch, not every small iteration. Scope ends at the initial reviewed multilingual release; further languages are candidates, not commitments.

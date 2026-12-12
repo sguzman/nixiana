@@ -1,0 +1,3 @@
+# Edition contract
+
+Use a shared proposition ID independent of printed folio/page numbering. For each language maintain a source dossier (dated place-specific texts, dictionaries, orthography and grammar), controlled vocabulary mapped to canon concept IDs, actual edition text, diagram labels and edition metadata. Distinguish attested words from editorial coinages. Keep glosses in modern English outside the facsimile. No mechanical modern translation passed off as historical language. The pilot English proof is deliberately readable and unverified. Each edition should build independently using common layout components; locale changes must not force another edition to rebuild when practical.
