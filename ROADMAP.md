@@ -8,8 +8,8 @@
 | P03 | English register/orthography guide, source corpus and versioned conceptual lexicon | In progress: pilot house style, 17 observed forms/features, 1 later bibliographic quotation, 21 candidate terms v0.3; independent technical witness inspected, dictionary/general prose validation pending |
 | P04 | Reproducible Nix publishing pipeline, lock, checks, fonts, PDF and page rendering | First x86_64 CI build passed; lock and artifact verified; repeat-build/other architecture pending |
 | P05 | Cover recreation and 3-5 visually polished English proof leaves; no title page | First proof direction user-approved; moderated layout CI passed, visual reinspection and cover pending |
-| P06 | Volume I English manuscript outline, technical fact check, proposition sequence and diagram grammar | 32 outlined; 11 drafted (including complete Book I); four new desk reviews pending final source verification; remaining 21 unwritten |
-| P07 | Volume I English complete draft and editorial review | Book I first-pass draft (8/8), all eight plates authored; continuous build target implemented, CI and editorial review pending; other books one proof each |
+| P06 | Volume I English manuscript outline, technical fact check, proposition sequence and diagram grammar | 32 outlined; 14 drafted (Book I complete and four Book II propositions); source verification pending for desk-reviewed drafts; 18 unwritten |
+| P07 | Volume I English complete draft and editorial review | Book I eight-leaf CI passed and contact sheet inspected; Book II 4/8 drafted; Books III/IV one proof each; editorial and final layout pending |
 | P08 | German, Italian, Dutch, French, Spanish, Danish and Latin pilot leaves with independent research dossiers | Pending |
 | P09 | Complete Volume I in reviewed editions; common proposition IDs, locale-specific typography and diagrams | Pending |
 | P10 | Cross-edition visual QA, print and digital outputs, provenance and release | Pending |

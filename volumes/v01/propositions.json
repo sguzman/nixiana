@@ -113,7 +113,7 @@
       "prerequisites": [
         4
       ],
-      "status": "planned"
+      "status": "first-pass-manuscript-drafted-desk-reviewed-source-figure-linguistic-pending"
     },
     {
       "id": "V01-B02-P010",
@@ -125,7 +125,7 @@
       "prerequisites": [
         9
       ],
-      "status": "planned"
+      "status": "first-pass-manuscript-drafted-desk-reviewed-source-figure-linguistic-pending"
     },
     {
       "id": "V01-B02-P011",
@@ -138,7 +138,7 @@
         9,
         10
       ],
-      "status": "planned"
+      "status": "first-pass-manuscript-drafted-desk-reviewed-source-figure-linguistic-pending"
     },
     {
       "id": "V01-B02-P012",
