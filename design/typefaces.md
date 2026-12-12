@@ -10,3 +10,5 @@ No typography-specific transformations (long s, abbreviation ligatures, historic
 
 ## CI packaging correction
 First B run 49019012667 and A regression run 49019012629 both failed during evaluation: `pkgs.texlive.missaali` is a legacy `{ pkgs = ...; }` set. Inspected pinned `pkgs/tools/typesetting/tex/texlive/default.nix`: `pkgs = tl`, and `toTLPkgList` explicitly identifies `drv.tex` as run output. Use `pkgs.texlive.pkgs.missaali.tex` for font discovery/compilation. This is a source-backed correction, not a confirmed font discovery or compilation result.
+
+CI run 49019127544 passed. pdffonts confirms embedded Unicode-mapped Missaali Regular and Libertinus Serif subsets. Actual preview shows strong textura character; English-specific type mismatch remains. No final font approval.

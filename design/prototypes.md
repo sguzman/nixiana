@@ -5,3 +5,5 @@ A: modernized proof, verified source commit 5862d126a98911e70c828d78c23dab32edfe
 B: controlled incunable grammar candidate, evidence ledger L01–L08. Separate typesetting implementation not yet authored. Sample P001–P004 + P012; paired spread and full-size QA before migration. New manuscript work may continue after B design gate; no visual extension using A.
 
 B implementation now separate `v01-en-incunable-proof` target: P001–P004 and P012, compact diagrams, Missaali proxy and continuous proposition blocks. CI and visual evaluation pending; no A changes.
+
+B first render verified at 70be87a; CI 49019127544, artifact 16635916454. Two pages; see reviews/incunable-01.md. Await directional user feedback before rollout.
