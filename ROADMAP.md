@@ -4,7 +4,7 @@
 |---|---|---|
 | P00 | Repository scaffold, state, canonical constraints, initial Typst proof | In progress: source authored; build unverified |
 | P01 | Recover original title and cover, archive three generated pages, source provenance and rights | Pending; three library images located |
-| P02 | Research and settle year, region, material culture, chronology, language family and permitted visual anachronisms | Pending |
+| P02 | Research and settle year, region, material culture, chronology, language family and permitted visual anachronisms | Working anchor and source map committed; material/typographic evidence pending |
 | P03 | English register/orthography guide, source corpus and versioned conceptual lexicon | Pending |
 | P04 | Reproducible Nix publishing pipeline, lock, checks, fonts, PDF and page rendering | Pending |
 | P05 | Cover recreation and 3-5 visually polished English proof leaves; no title page | Pending |
@@ -17,3 +17,5 @@
 Do not translate the whole manuscript before the English proof and common concept/diagram schema are settled. Historical decisions are provisional until P02. The user reviews a coherent visual batch, not every small iteration. Scope ends at the initial reviewed multilingual Volume I release in the eight approved languages. See canon/series.md and canon/volumes.toml for future-volume boundaries. Later volumes are candidates only. Original cover scope/title must be reconciled at P01/P06 before manuscript freeze. Series planning is complete at scaffold level; actual builds remain unverified.
  
 Series internal planning completed. V02–V06 explicitly parked in volumes/parked.md; no work beyond planning. V01 outline and machine-readable index live in volumes/v01/. Next actionable work: historical anchor research P02 and reproducible build verification P04; keep P01 cover/binary transfer open. First proof batch P004/P012/P021/P026; reconcile source numbering before freeze.
+
+P02 working anchor selected: Nuremberg 1495, evidence horizon 1475–1500. See canon/world.md, research/history/sources.md, research/languages/README.md. Continue P02 leaf-level material evidence and P03 English attestation ledger; P04 remains unverified. No later-volume work.
