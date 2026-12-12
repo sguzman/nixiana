@@ -8,10 +8,10 @@
 | P03 | English register/orthography guide, source corpus and versioned conceptual lexicon | Pending |
 | P04 | Reproducible Nix publishing pipeline, lock, checks, fonts, PDF and page rendering | Pending |
 | P05 | Cover recreation and 3-5 visually polished English proof leaves; no title page | Pending |
-| P06 | English manuscript outline, technical fact check, proposition sequence and diagram grammar | Pending |
-| P07 | English complete draft and editorial review | Pending |
+| P06 | Volume I English manuscript outline, technical fact check, proposition sequence and diagram grammar | Pending |
+| P07 | Volume I English complete draft and editorial review | Pending |
 | P08 | German, Italian, Dutch, French, Spanish, Danish and Latin pilot leaves with independent research dossiers | Pending |
-| P09 | Expand reviewed editions; common proposition IDs, locale-specific typography and diagrams | Pending |
+| P09 | Complete Volume I in reviewed editions; common proposition IDs, locale-specific typography and diagrams | Pending |
 | P10 | Cross-edition visual QA, print and digital outputs, provenance and release | Pending |
 
-Do not translate the whole manuscript before the English proof and common concept/diagram schema are settled. Historical decisions are provisional until P02. The user reviews a coherent visual batch, not every small iteration. Scope ends at the initial reviewed multilingual release; further languages are candidates, not commitments.
+Do not translate the whole manuscript before the English proof and common concept/diagram schema are settled. Historical decisions are provisional until P02. The user reviews a coherent visual batch, not every small iteration. Scope ends at the initial reviewed multilingual Volume I release in the eight approved languages. See canon/series.md and canon/volumes.toml for future-volume boundaries. Later volumes are candidates only. Original cover scope/title must be reconciled at P01/P06 before manuscript freeze. Series planning is complete at scaffold level; actual builds remain unverified.

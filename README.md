@@ -17,3 +17,7 @@ See [roadmap](ROADMAP.md), [state](STATE.md), [historical canon](canon/world.md)
 ## Prototype
 
 `nix build .#en-proof` builds an English interior proof (not a complete book or a finished cover). `nix flake check` checks the current prototype. The initial flake still needs a committed lock and actual build verification; see STATE.md.
+
+## Series
+
+Volume I is the initial release, in eight historical language editions. See [series architecture](canon/series.md) and [volume registry](canon/volumes.toml). Later volumes are candidates only; the original cover controls Volume I's final title and scope.
