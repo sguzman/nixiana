@@ -50,7 +50,7 @@
       "title": "Of the Accorde of Two Fruytes",
       "claim": "Two fruytes may be called accordant according to a measure declared before their comparison.",
       "body": "Let two fruytes A and B be brought unto examination. Appoint first what shall be compared, whether their whole substance after one maner of reckenyng, or only some office that they both performe.\n\nIf the whole substance so reckened agree, then may they be called accordant after that measure. If only their office agree, it foloweth not that their whole substance agree also.\n\nLet the measure be the same in either examination. And let the accorde of these two fruytes not be taken for an accorde of alle fruytes that ever may be made.",
-      "gloss": "Specify the comparison: exact serialized filesystem-object equality (including relevant metadata), versus functional equivalence under limited tests. They are not interchangeable. Matching repeated builds provides evidence under the tested conditions, not universal proof. Avoid equating path equality, hash equality and byte equality unconditionally.",
+      "gloss": "Specify the comparison: exact serialized filesystem-object equality (including the modeled executable bit, directory names and symlink target strings, not arbitrary host metadata), versus functional equivalence under limited tests. They are not interchangeable. Matching repeated builds provides evidence under the tested conditions, not universal proof. Avoid equating path equality, hash equality and byte equality unconditionally.",
       "sources": [
         "N03",
         "N13"
@@ -158,7 +158,7 @@
       "title": "Of the Examination of Fruytes",
       "claim": "By makyng a fruyt of newe may its accorde with a former fruyt be examined.",
       "body": "Let A be a fruyt duly had of a certeyn descripcion. Let another makyng be attempted according to that descripcion, and let its fruyt B be examined against A by one appointed measure.\n\nIf A and B differ after that measure, then have we founde a difference in these two makynges. If they agree, we have founde their accorde in this examination, but not thereby the accorde of every makyng that may be done afterward.\n\nAnd if the seconde makyng faile, let that failure be declared apart from an accorde or a difference of two fruytes. The examination hath its owne conditions.",
-      "gloss": "Nix 2.31.6 documents spot-checking an already built derivation with --check, and a diff-hook for comparing nondeterministic results. The check requires existing valid outputs. Match, mismatch and failure to complete are distinct outcomes; a finite set of successful checks cannot establish universal determinism. No runtime experiment performed for this proposition.",
+      "gloss": "Nix 2.31.6 documents spot-checking an already built derivation with --check, and an optional diff-hook invoked after a difference is detected. The check requires existing valid outputs. Match, mismatch and failure to complete are distinct outcomes; a finite set of successful checks cannot establish universal determinism. No runtime experiment performed for this proposition.",
       "sources": [
         "N13"
       ],

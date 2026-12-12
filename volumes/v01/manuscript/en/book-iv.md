@@ -44,7 +44,7 @@ A seal of one whose testimony is not admitted sufficeth not merely because it is
 
 The admission of a werke after these rules is not a judgement that every office performed by it is good, nor that its maker hath wrought without fault.
 
-**Modern gloss:** Nix substitution acceptance can depend on configured trusted keys, signatures, content-addressed status, and settings. Signature validation and content integrity do not prove software safety or reproducibility. Exact exception and trust configuration review deferred; no advice to disable checks.
+**Modern gloss:** Nix substitution acceptance can depend on configured trusted keys, signatures, content-addressed status, and settings. Signature validation and content integrity do not prove software safety or reproducibility. The documented acceptance alternatives include a trusted signature, an explicitly trusted store, content-addressing, or disabled signature requirements; substituter authorization is separate. These are descriptions of policy, not recommendations to weaken checks.
 
 **Figure plan:** Two offered works with different seals approaching acceptance boundary; distinct content-check route, conditional acceptance.
 

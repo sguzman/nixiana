@@ -1,6 +1,6 @@
 {
   "baseline": "Nix 2.31.6",
-  "reviewed": 8,
+  "reviewed": 32,
   "total": 32,
   "records": [
     {
@@ -90,6 +90,271 @@
       "linguistic": "pending",
       "figure": "pending-full-size",
       "runtime": "not-run"
+    },
+    {
+      "seq": 9,
+      "id": "V01-B02-P009",
+      "source": "N01 inputs specification; N02 Description",
+      "claim": "Declared deriving paths are distinct from realized reference edges; valid inputs can be reused.",
+      "status": "pass-documentary",
+      "followup": "Distinguish abstract A/B/C from .drv identity and realized outputs.",
+      "linguistic": "pending",
+      "figure": "pending-full-size",
+      "runtime": "not-run"
+    },
+    {
+      "seq": 10,
+      "id": "V01-B02-P010",
+      "source": "N01 deriving paths; N02 Description; N08 max-jobs",
+      "claim": "Prerequisites must be available for a dependent build; independent prerequisites admit different schedules.",
+      "status": "pass-documentary",
+      "followup": "Assume local construction is needed and eligible; the two orders are examples, not scheduler guarantees.",
+      "linguistic": "pending",
+      "figure": "pending-full-size",
+      "runtime": "not-run"
+    },
+    {
+      "seq": 11,
+      "id": "V01-B02-P011",
+      "source": "N01 inputs; N02 Description; N03 References",
+      "claim": "Same valid required object can serve multiple specifications.",
+      "status": "pass-documentary",
+      "followup": "Do not infer identity from readable name.",
+      "linguistic": "pending",
+      "figure": "pending-full-size",
+      "runtime": "not-run"
+    },
+    {
+      "seq": 12,
+      "id": "V01-B02-P012",
+      "source": "N01 inputs; N03 References; N02 Description",
+      "claim": "The stipulated diamond has three proper reachable antecedents; build and reference graphs differ.",
+      "status": "pass-documentary",
+      "followup": "Retain frozen P012; D is not necessarily rebuilt.",
+      "linguistic": "pending",
+      "figure": "pending-full-size",
+      "runtime": "not-run"
+    },
+    {
+      "seq": 13,
+      "id": "V01-B02-P013",
+      "source": "N01 inputs; N03 References",
+      "claim": "Build inputs and recorded output references differ; example is stipulated.",
+      "status": "pass-documentary",
+      "followup": "Figure uses identical arrow geometry in both panels despite prose saying different kinds of line; fix or explicitly distinguish panel keys. No inference from recorded reference to actual runtime execution.",
+      "linguistic": "pending",
+      "figure": "pending-full-size",
+      "runtime": "not-run"
+    },
+    {
+      "seq": 14,
+      "id": "V01-B02-P014",
+      "source": "N03 References/Closure property; N12 closure-size",
+      "claim": "Root-inclusive reference closure; self-reference allowed, longer cycles excluded.",
+      "status": "pass-documentary",
+      "followup": "Keep distinction from proper build antecedents. Nix reference graph not a dynamic runtime trace.",
+      "linguistic": "pending",
+      "figure": "pending-full-size",
+      "runtime": "not-run"
+    },
+    {
+      "seq": 15,
+      "id": "V01-B02-P015",
+      "source": "N02 Description; N08 substitute/substituters",
+      "claim": "Availability, substitution and actual construction are separate.",
+      "status": "pass-documentary",
+      "followup": "A valid substitute can avoid building build-only prerequisites; no unconditional fallback.",
+      "linguistic": "pending",
+      "figure": "pending-full-size",
+      "runtime": "not-run"
+    },
+    {
+      "seq": 16,
+      "id": "V01-B02-P016",
+      "source": "N03 References; N12 closure-size",
+      "claim": "Set union counts each unique store path once; reuse can save work.",
+      "status": "pass-documentary",
+      "followup": "No quantitative disk or performance guarantee; two roots A/B and shared C/D are illustrative.",
+      "linguistic": "pending",
+      "figure": "pending-full-size",
+      "runtime": "not-run"
+    },
+    {
+      "seq": 17,
+      "id": "V01-B03-P017",
+      "source": "N08 pure-eval/sandbox; N01 input specification",
+      "claim": "Declared influences and all causal influences need not coincide.",
+      "status": "pass-documentary",
+      "followup": "Pure evaluation and builder isolation are separate.",
+      "linguistic": "pending",
+      "figure": "pending-full-size",
+      "runtime": "not-run"
+    },
+    {
+      "seq": 18,
+      "id": "V01-B03-P018",
+      "source": "N08 sandbox/sandbox-paths/sandbox-fallback",
+      "claim": "Sandboxing limits access subject to policy; not determinism.",
+      "status": "pass-documentary",
+      "followup": "Linux network isolation exception for fixed-output derivations; relaxed mode exceptions; no claim of universal isolation.",
+      "linguistic": "pending",
+      "figure": "pending-full-size",
+      "runtime": "not-run"
+    },
+    {
+      "seq": 19,
+      "id": "V01-B03-P019",
+      "source": "N13 Spot-Checking Build Determinism; N02 check",
+      "claim": "A varying timestamp or random choice can affect output despite same prescription.",
+      "status": "pass-documentary",
+      "followup": "Examples conditional, not measurements. No probability claim.",
+      "linguistic": "pending",
+      "figure": "pending-full-size",
+      "runtime": "not-run"
+    },
+    {
+      "seq": 20,
+      "id": "V01-B03-P020",
+      "source": "N17 File System Object; N13 Spot-Checking",
+      "claim": "Comparison measure matters: Nix filesystem objects differ from functional equivalence.",
+      "status": "pass-documentary",
+      "followup": "Nix model retains file contents/executable bit, names and symlink string; not arbitrary host metadata.",
+      "linguistic": "pending",
+      "figure": "pending-full-size",
+      "runtime": "not-run"
+    },
+    {
+      "seq": 21,
+      "id": "V01-B03-P021",
+      "source": "N06 Description/update; N14 lock files",
+      "claim": "Channel name can stay fixed while downloaded content changes explicitly; pinning constrains source.",
+      "status": "pass-documentary",
+      "followup": "Keep P021 frozen comparator; not automatic local mutation or determinism.",
+      "linguistic": "pending",
+      "figure": "pending-full-size",
+      "runtime": "not-run"
+    },
+    {
+      "seq": 22,
+      "id": "V01-B03-P022",
+      "source": "N14 lock fields; N17 filesystem model",
+      "claim": "Revision identity and expected serialized source-tree digest differ.",
+      "status": "pass-documentary",
+      "followup": "Different fetchers may lack rev. Expected digest must come from trusted specification.",
+      "linguistic": "pending",
+      "figure": "pending-full-size",
+      "runtime": "not-run"
+    },
+    {
+      "seq": 23,
+      "id": "V01-B03-P023",
+      "source": "N14 lock graph; N08 pure-eval/sandbox; N13",
+      "claim": "Pinned sources alone do not ensure output agreement.",
+      "status": "pass-documentary",
+      "followup": "Root flake and other build context still matter; no universal claim.",
+      "linguistic": "pending",
+      "figure": "pending-full-size",
+      "runtime": "not-run"
+    },
+    {
+      "seq": 24,
+      "id": "V01-B03-P024",
+      "source": "N13 spot-check/diff-hook; N02 check and failure codes",
+      "claim": "Repeat-build check provides finite evidence; mismatch differs from failure.",
+      "status": "pass-documentary",
+      "followup": "Diff hook is invoked after discrepancy, not the equality detector. No experiment run.",
+      "linguistic": "pending",
+      "figure": "pending-full-size",
+      "runtime": "not-run"
+    },
+    {
+      "seq": 25,
+      "id": "V01-B04-P025",
+      "source": "N02 Description",
+      "claim": "Valid local object, potentially obtainable object, and absence of known route are distinct.",
+      "status": "pass-documentary",
+      "followup": "Bare path without derivation/substitute may fail.",
+      "linguistic": "pending",
+      "figure": "pending-full-size",
+      "runtime": "not-run"
+    },
+    {
+      "seq": 26,
+      "id": "V01-B04-P026",
+      "source": "N02 Description; N08 substitute/substituters/trusted-public-keys",
+      "claim": "Reuse, configured substitution and eligible build are conditional alternatives.",
+      "status": "pass-documentary",
+      "followup": "Keep P026 frozen. Do not imply failed transfer always falls back.",
+      "linguistic": "pending",
+      "figure": "pending-full-size",
+      "runtime": "not-run"
+    },
+    {
+      "seq": 27,
+      "id": "V01-B04-P027",
+      "source": "N08 require-sigs/trusted-public-keys/trusted-substituters",
+      "claim": "Permission to use substituter differs from acceptance of object; multiple policy-dependent acceptance routes.",
+      "status": "pass-documentary",
+      "followup": "Signature/content check not safety, determinism or author endorsement. Do not recommend disabling checks.",
+      "linguistic": "pending",
+      "figure": "pending-full-size",
+      "runtime": "not-run"
+    },
+    {
+      "seq": 28,
+      "id": "V01-B04-P028",
+      "source": "N15a Description; N15b roots; N03 closure",
+      "claim": "External roots preserve reachable reference closure.",
+      "status": "pass-documentary",
+      "followup": "Additional retention rules matter; temporary root implementation not directly reviewed here.",
+      "linguistic": "pending",
+      "figure": "pending-full-size",
+      "runtime": "not-run"
+    },
+    {
+      "seq": 29,
+      "id": "V01-B04-P029",
+      "source": "N15a Description/--max-freed; N08 keep-outputs/keep-derivations",
+      "claim": "Unreachable eligible objects may be collected; no mutation of retained objects.",
+      "status": "pass-documentary",
+      "followup": "No guarantee of immediate collection. Temporary root mechanics not directly reviewed.",
+      "linguistic": "pending",
+      "figure": "pending-full-size",
+      "runtime": "not-run"
+    },
+    {
+      "seq": 30,
+      "id": "V01-B04-P030",
+      "source": "N16 Profiles; N15b roots",
+      "claim": "Retained profile generations and selected state are distinct; older retained roots can keep closures.",
+      "status": "pass-documentary",
+      "followup": "Do not generalize to all history or arbitrary state.",
+      "linguistic": "pending",
+      "figure": "pending-full-size",
+      "runtime": "not-run"
+    },
+    {
+      "seq": 31,
+      "id": "V01-B04-P031",
+      "source": "N16 Profiles; N02 Description",
+      "claim": "Earlier retained generation can be selected without rebuilding; missing recovery conditional.",
+      "status": "pass-documentary",
+      "followup": "Rollback of selection is not restoration of unrelated mutable data.",
+      "linguistic": "pending",
+      "figure": "pending-full-size",
+      "runtime": "not-run"
+    },
+    {
+      "seq": 32,
+      "id": "V01-B04-P032",
+      "source": "N01/N02/N03/N08/N15a/N16 synthesis",
+      "claim": "Specification, availability, references, preservation and selection are different conditional concepts.",
+      "status": "pass-documentary",
+      "followup": "Synoptic panels must not imply unconditional chronology or changing object identity.",
+      "linguistic": "pending",
+      "figure": "pending-full-size",
+      "runtime": "not-run"
     }
-  ]
+  ],
+  "scope": "Documentary review of prose, not release clearance. Temporary root implementation, runtime tests, historical linguistic review and figure QA remain outstanding."
 }

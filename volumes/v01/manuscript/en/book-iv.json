@@ -126,7 +126,7 @@
       "title": "Of the Testimony of Distant Stores",
       "claim": "A werke brought from without must be received according to the ordinance of testimony.",
       "body": "Let a werke be offered from a distant Store under a certeyn marke. Before its admission let the testimony appointed by the receiver be examined, and let the substance received be examined according to the measure requysyte.\n\nA seal of one whose testimony is not admitted sufficeth not merely because it is a seal. And where another maner of examination is permitted by the ordinance, let that maner be distinguished from testimony by seal.\n\nThe admission of a werke after these rules is not a judgement that every office performed by it is good, nor that its maker hath wrought without fault.",
-      "gloss": "Nix substitution acceptance can depend on configured trusted keys, signatures, content-addressed status, and settings. Signature validation and content integrity do not prove software safety or reproducibility. Exact exception and trust configuration review deferred; no advice to disable checks.",
+      "gloss": "Nix substitution acceptance can depend on configured trusted keys, signatures, content-addressed status, and settings. Signature validation and content integrity do not prove software safety or reproducibility. The documented acceptance alternatives include a trusted signature, an explicitly trusted store, content-addressing, or disabled signature requirements; substituter authorization is separate. These are descriptions of policy, not recommendations to weaken checks.",
       "sources": [
         "N08",
         "N03"

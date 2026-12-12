@@ -60,7 +60,7 @@ If the whole substance so reckened agree, then may they be called accordant afte
 
 Let the measure be the same in either examination. And let the accorde of these two fruytes not be taken for an accorde of alle fruytes that ever may be made.
 
-**Modern gloss:** Specify the comparison: exact serialized filesystem-object equality (including relevant metadata), versus functional equivalence under limited tests. They are not interchangeable. Matching repeated builds provides evidence under the tested conditions, not universal proof. Avoid equating path equality, hash equality and byte equality unconditionally.
+**Modern gloss:** Specify the comparison: exact serialized filesystem-object equality (including the modeled executable bit, directory names and symlink target strings, not arbitrary host metadata), versus functional equivalence under limited tests. They are not interchangeable. Matching repeated builds provides evidence under the tested conditions, not universal proof. Avoid equating path equality, hash equality and byte equality unconditionally.
 
 **Figure plan:** Two works compared with a declared common measure, equality or inequality result; not a universal theorem.
 
@@ -124,7 +124,7 @@ If A and B differ after that measure, then have we founde a difference in these 
 
 And if the seconde makyng faile, let that failure be declared apart from an accorde or a difference of two fruytes. The examination hath its owne conditions.
 
-**Modern gloss:** Nix 2.31.6 documents spot-checking an already built derivation with --check, and a diff-hook for comparing nondeterministic results. The check requires existing valid outputs. Match, mismatch and failure to complete are distinct outcomes; a finite set of successful checks cannot establish universal determinism. No runtime experiment performed for this proposition.
+**Modern gloss:** Nix 2.31.6 documents spot-checking an already built derivation with --check, and an optional diff-hook invoked after a difference is detected. The check requires existing valid outputs. Match, mismatch and failure to complete are distinct outcomes; a finite set of successful checks cannot establish universal determinism. No runtime experiment performed for this proposition.
 
 **Figure plan:** Two independently produced outputs compared under a declared measure; agreement, difference or absent second output distinguished.
 
