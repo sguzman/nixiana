@@ -21,3 +21,6 @@ For each binary retained, record origin URL or user-provided provenance, creator
 ## Transfer status
 
 All three full-resolution files were recovered and their original bytes hashed; a ZIP of the three PNGs passed archive integrity verification. See manifest.tsv. The binary files are not yet committed. Import the unchanged files into `references/generated/` and verify with `sha256sum -c` from that directory using the checksum file below. No original meme artwork has been recovered.
+
+## P05B reference families
+Primary layout/technical: Ratdolt 1482 (L01–L03/L08). Regional composition and type: Nuremberg Chronicle 1493 (L04–L05). Vernacular comparanda: Pacioli 1494 and Caxton 1490 (L06–L07, leaf audit pending). Color only: Byrne 1847 and recovered generated pages. See design/layout-witnesses.md for evidence level and URLs. No new binary images stored.

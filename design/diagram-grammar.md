@@ -8,3 +8,6 @@ D019–D021. Preserve the bold Byrne-like scarlet, ultramarine and gold aestheti
 - Time plates: aligned columns, repeated same shape and identifier for same pinned source, contrasting identity glyph for changed snapshot.
 - Localization: stable node/edge IDs, translated labels outside geometry model; validate length, glyphs, contrast, print scale and legibility without color.
 - P004/P012/P021/P026 figure contracts are stored in drafts.json. No SVG or Typst realization claimed yet. Inspect against recovered references when implementing.
+
+## P05B placement override
+Existing geometry is semantic prototype A. For B remove gratuitous frames and UI-style rectangular panels; use compact lettered constructions in the exterior lane or integrated cuts. Preserve meaning and alternate routes in prose, not through color alone. See layout-grammar.md. Do not claim period attestation of directed dependency arrows or modern color semantics.

@@ -1,0 +1,165 @@
+{
+  "version": "1.0.0-candidate",
+  "id": "P05B",
+  "historical_horizon": [
+    1475,
+    1500
+  ],
+  "prototype_a": {
+    "commit": "50ce49ae3f58d8dfc795c03b51069b35d7d11db1",
+    "source_commit": "5862d126a98911e70c828d78c23dab32edfe1411",
+    "run": 49016921043,
+    "artifact": 16634614510,
+    "status": "archived-comparison-not-release-layout"
+  },
+  "roles": [
+    "running_head",
+    "incipit",
+    "proposition_marker",
+    "initial",
+    "text",
+    "figure",
+    "figure_letter",
+    "rubric",
+    "folio_mark",
+    "colophon"
+  ],
+  "rules": [
+    {
+      "id": "LG01",
+      "level": "required",
+      "rule": "Text is continuous composition; no mandatory pagebreak per proposition, except book opening or justified explicit plate.",
+      "evidence": [
+        "L02",
+        "L04"
+      ],
+      "type": "observed-derived"
+    },
+    {
+      "id": "LG02",
+      "level": "required",
+      "rule": "Use mirrored recto/verso text block, exterior figure lane and materially wider exterior margin; select geometry by locale.",
+      "evidence": [
+        "L01",
+        "L02"
+      ],
+      "type": "observed-derived"
+    },
+    {
+      "id": "LG03",
+      "level": "required",
+      "rule": "Proposition marker and incipit are inline or modest centered line; no large repeated display title, double rule or footer ID.",
+      "evidence": [
+        "L02",
+        "L04"
+      ],
+      "type": "observed-derived"
+    },
+    {
+      "id": "LG04",
+      "level": "required",
+      "rule": "Figures adjacent to the relevant passage, generally exterior lane; wider inline cuts only when necessary for readable complexity.",
+      "evidence": [
+        "L01",
+        "L02",
+        "L04"
+      ],
+      "type": "observed-derived"
+    },
+    {
+      "id": "LG05",
+      "level": "required",
+      "rule": "Primary reading font is a historically plausible early-print type proxy selected by edition; documented license/glyph coverage and type family; no final font selected.",
+      "evidence": [
+        "L01",
+        "L05"
+      ],
+      "type": "observed-derived"
+    },
+    {
+      "id": "LG06",
+      "level": "required",
+      "rule": "Use initials and rubrication to mark textual divisions; red or black ink primary, ornament concentrated at opening. No repeated generic UI ornaments.",
+      "evidence": [
+        "L02",
+        "L03",
+        "L05"
+      ],
+      "type": "observed-derived"
+    },
+    {
+      "id": "LG07",
+      "level": "required",
+      "rule": "Keep saturated red/yellow/blue geometric coloring as declared Byrne-inspired exception confined primarily to diagrams; no color-only semantics.",
+      "evidence": [
+        "L05"
+      ],
+      "type": "deliberate-anachronism"
+    },
+    {
+      "id": "LG08",
+      "level": "required",
+      "rule": "Use folio/headings only where justified; stable IDs in manifest or separate mapping, not visible modern footer. Do not fabricate signatures/catchwords before imposition.",
+      "evidence": [
+        "L02",
+        "L06",
+        "L07"
+      ],
+      "type": "editorial-derived"
+    },
+    {
+      "id": "LG09",
+      "level": "required",
+      "rule": "No faux aging, random marginalia or damage simulation; copy-specific additions not universal printed features.",
+      "evidence": [
+        "L02",
+        "L05"
+      ],
+      "type": "editorial"
+    },
+    {
+      "id": "LG10",
+      "level": "required",
+      "rule": "Cover remains first physical page; no additional title page. Colophon a researched fictional paratext, not historical claim.",
+      "evidence": [
+        "L07"
+      ],
+      "type": "user-constraint"
+    },
+    {
+      "id": "LG11",
+      "level": "candidate",
+      "rule": "Use 170x235mm test sheet initially for controlled A/B comparison; prototype text width 97–108mm, outside figure lane 36–46mm, inner 12–16mm, head 12–16mm, tail 18–24mm; exact values editorial tests not measured historical ratios.",
+      "evidence": [
+        "L02"
+      ],
+      "type": "editorial-test"
+    },
+    {
+      "id": "LG12",
+      "level": "required",
+      "rule": "No padding with invented prose or forced page count; expand manuscript substantively later. Evaluate ordinary leaves for density, final/opening leaves exempt.",
+      "evidence": [
+        "L02",
+        "L04"
+      ],
+      "type": "editorial"
+    }
+  ],
+  "acceptance": {
+    "sample": "P001–P004 consecutive flow plus P012 complex figure, compare with A; choose 2–4 pages based on natural flow, no hard cap",
+    "checks": [
+      "all selected proposition IDs represented in separate trace manifest",
+      "no omitted prose or figure",
+      "no overlap/clipping at reading scale",
+      "mirrored exterior lane",
+      "at least one continuous proposition transition",
+      "no repeated modern display block or panel frame",
+      "type choice documented with license and glyph checks",
+      "historical source comparison at spread scale",
+      "color exception documented",
+      "user approves coherent B spread before rollout"
+    ]
+  },
+  "status": "research-informed-candidate-not-rendered"
+}

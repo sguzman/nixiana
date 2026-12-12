@@ -1,3 +1,7 @@
+# Current release direction (P05B)
+
+The following original art direction describes Prototype A. It is superseded for layout by [controlled layout grammar](layout-grammar.md). Keep its approved bold color spirit primarily within diagrams as a declared anachronism; period page architecture takes precedence. Cover constraint remains unchanged.
+
 # Art direction
 
 Primary visual anchors: the meme's cover and the three generated interior propositions. The recovered pages show a warm cream page, black serif text, engraved initials, black frames, italic propositions/captions, and saturated scarlet, golden yellow and ultramarine diagrams. Use strong flat geometric forms and crisp rules. Color carries meaning; combine it with shape and labels. Avoid washed-out beige, generic fantasy manuscript clutter, faux parchment overwhelming the text and modern UI components.

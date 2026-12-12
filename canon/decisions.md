@@ -55,3 +55,11 @@ Technical references in volumes/v01/technical/proof-audit.md. Candidate English 
 | D027 | 2026-12-12 | Preserve separate four-leaf proof while completing Book I manuscript; unify source before release | Delegated implementation | volumes/v01/manuscript/en/README.md; duplicate P004 currently synchronized |
 
 | D028 | 2026-12-12 | Book I JSON canonical; four-leaf proof refers to P004 rather than duplicating text; separate eight-leaf target | Delegated implementation, CI pending | editions/en/book-i.typ and proof.typ; shared flake build checks |
+
+## Historical layout refoundation
+
+| ID | Date | Decision | Status / authority | Rationale |
+|---|---|---|---|---|
+| D029 | 2026-12-12 | Supersede modern Prototype A as release direction; preserve exact reproducible source | User requested and approved | User identified contemporary composition; design/prototypes.md |
+| D030 | 2026-12-12 | Ratdolt technical layout, Nuremberg regional composition, independent locale type research | Delegated candidate, evidence-backed | L01–L08; exact measured leaves/fonts pending |
+| D031 | 2026-12-12 | Continuous text, mirrored figure lane, restrained rubrication; Byrne colors primarily in figures | Delegated grammar candidate | LG01–LG12; B render and approval pending |

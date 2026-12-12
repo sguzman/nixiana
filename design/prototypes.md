@@ -1,0 +1,5 @@
+# Layout prototypes
+
+A: modernized proof, verified source commit 5862d126a98911e70c828d78c23dab32edfe1411, state at 50ce49ae3f58d8dfc795c03b51069b35d7d11db1. CI run 49016921043 / artifact 16634614510. User later identified modern layout as unacceptable for final direction. Existing targets `v01-en-proof` and `v01-en-book-i` frozen as A comparison at this commit (future builds may use updated manuscript; reproduce exact A with git checkout of above commit). Artifact expires; source and lock durable. Do not delete A.
+
+B: controlled incunable grammar candidate, evidence ledger L01–L08. Separate typesetting implementation not yet authored. Sample P001–P004 + P012; paired spread and full-size QA before migration. New manuscript work may continue after B design gate; no visual extension using A.
