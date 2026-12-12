@@ -64,3 +64,10 @@ jobs:
           name: nixiana-v01-en-closing-proof
           path: result-closing/
           if-no-files-found: error
+      - name: Build integrated printed block prototype
+        run: nix build .#v01-en-printed-block-proof --out-link result-printed-block --no-write-lock-file -L
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: nixiana-v01-en-printed-block-proof
+          path: result-printed-block/
+          if-no-files-found: error

@@ -44,7 +44,7 @@
       "role": "Frontispiece",
       "kind": "printed-leaf",
       "required": true,
-      "status": "prototype-source-authored-render-pending",
+      "status": "standalone-prototype-compiled-visual-pending",
       "side": "verso",
       "note": "First printed leaf recto protective blank, verso original relief-cut-style allegory facing title recto; editorial synthesis, not universal incunable convention."
     },
@@ -53,7 +53,7 @@
       "role": "Short-title leaf",
       "kind": "printed-leaf",
       "required": true,
-      "status": "provisional-prototype-source-authored-original-unrecovered",
+      "status": "provisional-compiled-original-unrecovered",
       "side": "recto",
       "note": "Title and volume designation; spare incunable label-title, imprint primarily at end. Localized exact title only after recovery."
     },
@@ -62,7 +62,7 @@
       "role": "Address to reader",
       "kind": "printed-text",
       "required": true,
-      "status": "prototype-source-authored-render-pending",
+      "status": "standalone-prototype-compiled-visual-pending",
       "side": "title-verso-or-following-leaf",
       "note": "Short period-register explanation of foundations and figures; no new technical guarantees."
     },
@@ -71,7 +71,7 @@
       "role": "Table of rubrics",
       "kind": "printed-text",
       "required": true,
-      "status": "prototype-source-authored-render-pending",
+      "status": "standalone-prototype-compiled-visual-pending",
       "side": "after-preface",
       "note": "Four internal books and 32 proposition titles; stable IDs outside visible page; no invented foliation."
     },
@@ -98,7 +98,7 @@
       "role": "Closing explicit",
       "kind": "printed-text",
       "required": true,
-      "status": "prototype-source-authored-render-pending",
+      "status": "standalone-prototype-compiled-visual-pending",
       "side": "after-synopsis",
       "note": "Integrate a brief closing formula with colophon on a coherent final leaf; avoid repeating P032 ending without purpose."
     },
@@ -107,7 +107,7 @@
       "role": "Colophon and printer's device",
       "kind": "printed-text",
       "required": true,
-      "status": "prototype-source-authored-render-pending",
+      "status": "standalone-prototype-compiled-visual-pending",
       "side": "final-printed-leaf",
       "note": "Fictional date/place context clearly identified as fictional in companion metadata; original device, no impersonation of historical printers."
     },
