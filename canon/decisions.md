@@ -63,3 +63,6 @@ Technical references in volumes/v01/technical/proof-audit.md. Candidate English 
 | D029 | 2026-12-12 | Supersede modern Prototype A as release direction; preserve exact reproducible source | User requested and approved | User identified contemporary composition; design/prototypes.md |
 | D030 | 2026-12-12 | Ratdolt technical layout, Nuremberg regional composition, independent locale type research | Delegated candidate, evidence-backed | L01–L08; exact measured leaves/fonts pending |
 | D031 | 2026-12-12 | Continuous text, mirrored figure lane, restrained rubrication; Byrne colors primarily in figures | Delegated grammar candidate | LG01–LG12; B render and approval pending |
+
+| D032 | 2026-12-12 | Test 170×235 mm sheet with 100mm text measure and 40mm exterior lane; catalog benchmarks not scan measurements | Delegated B pilot | design/layout-metrics.md |
+| D033 | 2026-12-12 | Missaali 2.0 textura as temporary historically sourced proxy, not final English bâtarde | Delegated comparator | design/typefaces.md; CI and actual glyph review pending |

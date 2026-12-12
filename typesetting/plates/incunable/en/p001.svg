@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="116" viewBox="0 0 132 116"><rect x="16" y="5" width="33" height="30" fill="#D92F24" stroke="#211C16" stroke-width="1.5"/>
+<text x="32" y="48" font-family="Libertinus Serif, serif" font-size="12" text-anchor="middle" fill="#211C16">A</text>
+<circle cx="67" cy="58" r="12" fill="#F8C21D" stroke="#211C16" stroke-width="1.5"/>
+<path d="M48 32L54.660561397904836 44.58106041826469" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M57 49L56.87003118877249 43.41134111721711L52.451091607037185 45.75077971931227Z" fill="#211C16"/>
+<path d="M78 67L90.35231397929958 78.58029435559335" fill="none" stroke="#211C16" stroke-width="1.5" stroke-dasharray="3 3"/><path d="M94 82L92.06216680150291 76.75645134524314L88.64246115709625 80.40413736594357Z" fill="#211C16"/>
+<rect x="84" y="82" width="33" height="29" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
+<text x="74" y="108" font-family="Libertinus Serif, serif" font-size="12" text-anchor="middle" fill="#211C16">B</text></svg>

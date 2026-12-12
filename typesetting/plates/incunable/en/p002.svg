@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="88" viewBox="0 0 132 88"><rect x="8" y="9" width="116" height="68" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<rect x="18" y="25" width="30" height="30" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
+<rect x="85" y="25" width="30" height="30" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
+<path d="M48 40L80 40" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M85 40L80 37.5L80 42.5Z" fill="#211C16"/>
+<text x="33" y="68" font-family="Libertinus Serif, serif" font-size="12" text-anchor="middle" fill="#211C16">A</text>
+<text x="100" y="68" font-family="Libertinus Serif, serif" font-size="12" text-anchor="middle" fill="#211C16">B</text></svg>

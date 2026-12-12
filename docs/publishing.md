@@ -26,3 +26,5 @@ Run 49014959654, commit ca6f365dd28536ea91231ad9c8fd99ecaadfb728, passed lock ve
 `nix build .#v01-en-book-i` produces an eight-leaf draft PDF, PNGs and metadata. It uses canonical book-i.json; the four-leaf sample resolves P004 from that same source. Both targets use shared page-count, sequence, per-page ID and PNG checks. CI uploads separate artifacts. New target not yet tested; existing four-leaf layout unchanged. This is not the 60–100-page final Volume I. Seven new SVGs are authored, not visually approved; locale-specific label generation remains pending.
 
 Run 49016921043 passed both build targets. Book I artifact 16634614510 SHA-256 independently verified; eight pages confirmed and contact sheet inspected. See design/reviews/book-i-01.md. Full-size visual QA pending.
+
+Historical B target: `nix build .#v01-en-incunable-proof` (separate workflow and artifact). Uses pinned TeX Live Missaali dependency, XML validation, font inventory and embedding checks, source trace and title extraction. No fixed page count; check prose/figure completeness and actual page parity visually. First build pending.

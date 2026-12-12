@@ -94,3 +94,5 @@ Evidence: LOC catalog search result retrieved; companion 2005683646.
 Use: corroborates marginal figure treatment.
 
 Next: obtain exact leaf/shelfmark and full-resolution witnesses; measure normalized text/figure/head/tail regions and line count from scans; compare several ordinary and opening leaves. Pacioli and Caxton page-level observations still pending; do not generalize Ratdolt to every language. Byrne reference existing registry, not re-audited here.
+
+L09–L11 bibliographic metrics and research discussion added in layout-metrics.md; exact pixel measurements remain pending. English type evidence and source-backed font candidates in typefaces.md.

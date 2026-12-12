@@ -56,7 +56,31 @@
             key = "propositions";
             expected = [ 1 2 3 4 5 6 7 8 ];
           };
-        in { v01-en-proof = proof; en-proof = proof; v01-en-book-i = bookI; default = proof; });
+          incunable = pkgs.runCommand "nixiana-v01-en-incunable-proof" {
+            nativeBuildInputs = [ pkgs.typst pkgs.poppler-utils pkgs.jq pkgs.libxml2 ];
+          } ''
+            mkdir -p "$out/pages"
+            for plate in ${self}/typesetting/plates/incunable/en/*.svg; do
+              xmllint --noout "$plate"
+            done
+            typst fonts --ignore-system-fonts --font-path ${pkgs.texlive.missaali} > "$out/fonts.txt"
+            grep -Fi Missaali "$out/fonts.txt"
+            typst compile --root ${self} --ignore-system-fonts --font-path ${pkgs.texlive.missaali} --creation-timestamp 0 ${self}/editions/en/incunable-proof.typ "$out/nixiana-v01-en-incunable-proof.pdf"
+            pdfinfo "$out/nixiana-v01-en-incunable-proof.pdf" > "$out/pdfinfo.txt"
+            pdffonts "$out/nixiana-v01-en-incunable-proof.pdf" > "$out/pdffonts.txt"
+            grep -Fi Missaali "$out/pdffonts.txt"
+            jq -s '.[0].propositions[0:4] + (.[1].proofs | map(select(.seq == 12))) | map({id,seq,title,claim,body})' ${self}/volumes/v01/manuscript/en/book-i.json ${self}/volumes/v01/proofs/en/drafts.json > "$out/trace.json"
+            jq -e '[.[].seq] == [1,2,3,4,12]' "$out/trace.json"
+            pdftotext -raw "$out/nixiana-v01-en-incunable-proof.pdf" "$out/extracted.txt"
+            tr '\n\r\f' '   ' < "$out/extracted.txt" | tr -s '[:space:]' ' ' > "$TMPDIR/flat.txt"
+            while IFS= read -r title; do
+              grep -Fi -- "$title" "$TMPDIR/flat.txt" >/dev/null || { echo "Missing title: $title"; exit 1; }
+            done < <(jq -r '.[].title' "$out/trace.json")
+            pdftoppm -r 144 -png "$out/nixiana-v01-en-incunable-proof.pdf" "$out/pages/leaf"
+            cat "$out/pdfinfo.txt"
+            typst --version > "$out/typst-version.txt"
+          '';
+        in { v01-en-incunable-proof = incunable; v01-en-proof = proof; en-proof = proof; v01-en-book-i = bookI; default = proof; });
       checks = forSystems (pkgs: {
         v01-en-proof = self.packages.${pkgs.stdenv.hostPlatform.system}.v01-en-proof;
         v01-en-book-i = self.packages.${pkgs.stdenv.hostPlatform.system}.v01-en-book-i;
