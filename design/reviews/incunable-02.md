@@ -1,0 +1,9 @@
+# B2 full Book I visual review — 2026-12-12
+
+CI run 49021128856 at ee92af16753c79f9738d2b1c92ad40373cc4ac39 passed B1 and B2. A run 49021128821 also passed. B2 artifact 16636772887 independently SHA-256 verified: e168e7d4c28178ac3cd5e170578d19b90b540f8ba7de258738ae6a820534d948. Extracted archive contains 3 PNGs, PDF (38836 bytes, 3 pages, 481.89 x 666.142 pt), trace, extracted text and metadata. PDF embeds Unicode-mapped Missaali and Libertinus Serif subsets. CI strict title/claim/paragraph extraction checks passed. Inspected contact sheet of all three actual renders.
+
+P001–003 on page 1, P004–006 on page 2, P007–008 on page 3. Exterior figure margin is correctly right/left/right; opening H legible at contact scale. All eight marginal figures visible, no obvious clipping at this scale. Page 3 short as book ending. No visible proposition crossing pages in this sample, so the new paragraph-flow capability is not demonstrated by an actual split. Full-size QA remains pending.
+
+Major weakness: reserved anchor height creates large blank bands within the text, especially after P001/P004/P005/P006. This interrupts the dense early-print text measure. Next B3 should use non-reserving marginal anchors with explicit collision checking or a more nuanced compact figure allocation, preserving the approved font and mirrored geometry. Don't force arbitrary page count or revert to A. P004 dotted membership meaning remains unclear, P006 removal key needs careful comparison, diagram semantics modern by design. Opening ornament original, not historical reproduction. B2 is an improved proof, not final layout.
+
+Book II manuscript complete separately, not rendered. Next address B2 gaps while implementing historical Book II plates; source integration and regional typography research remain pending.
