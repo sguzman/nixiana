@@ -42,3 +42,6 @@ See [source audit 02](source-audit-02.md) for precise source locations, new atte
 
 ## Audit 03
 See source-audit-03.md and lexical-evidence.json. Direct MED lookup still unsuccessful; partial 1481 Myrrour technical prose and broad-period dictionary entries now recorded. All 29 terms classified by evidence strength, no final linguistic authentication.
+
+## Audit 04
+Complete available A68843 keyed transcription archived under corpus/; direct witness evidence and paired spelling concordance in source-audit-04.md. Original scans and historical specialist review pending.

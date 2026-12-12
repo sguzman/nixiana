@@ -14,3 +14,6 @@ Eight manuscript-derived candidate terms: store-reference-closure, gc-root, garb
 
 ## 0.5.0
 E22–30 dictionary, excerpt and later bibliography evidence distinguished; all 29 candidates classified. No computing sense promoted to historical attestation.
+
+## 0.6.0
+Full A68843 CC0 witness, E31–42, paired orthographic concordance; no manuscript changes.

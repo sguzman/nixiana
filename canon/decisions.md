@@ -80,3 +80,5 @@ Technical references in volumes/v01/technical/proof-audit.md. Candidate English 
 | D039 | 2026-12-12 | P032 separated conceptual panels, repeated object identities, symmetric physical page | Delegated correction, render pending | design/reviews/volume-i-interior-01.md |
 
 | D040 | 2026-12-12 | Classify historical base-form evidence separately from fictional technical sense; retain compasse metaphor provisionally | Editorial, review pending | research/languages/en/source-audit-03.md |
+
+| D041 | 2026-12-12 | Use full 1481 Myrrour keyed witness for measured orthographic comparison, retaining other period sources | Editorial evidence, normalization pending | research/languages/en/source-audit-04.md |

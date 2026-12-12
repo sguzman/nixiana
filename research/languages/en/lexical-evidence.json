@@ -1,10 +1,9 @@
 {
-  "version": "0.5.0",
+  "version": "0.6.0",
   "counts": {
-    "period-form": 5,
-    "constituent-only": 9,
-    "dictionary-form": 2,
-    "unverified": 11,
+    "period-form": 8,
+    "constituent-only": 11,
+    "unverified": 8,
     "related-form": 2
   },
   "records": [
@@ -23,7 +22,8 @@
       "headword": "copye",
       "evidence_level": "period-form",
       "evidence_ids": [
-        "E06"
+        "E06",
+        "E41"
       ],
       "computing_sense": "editorial invention",
       "release_status": "pending"
@@ -44,7 +44,8 @@
       "headword": "descripcion",
       "evidence_level": "period-form",
       "evidence_ids": [
-        "E11"
+        "E11",
+        "E40"
       ],
       "computing_sense": "editorial invention",
       "release_status": "pending"
@@ -52,9 +53,10 @@
     {
       "concept_id": "store",
       "headword": "store",
-      "evidence_level": "dictionary-form",
+      "evidence_level": "period-form",
       "evidence_ids": [
-        "E23"
+        "E23",
+        "E39"
       ],
       "computing_sense": "editorial invention",
       "release_status": "pending"
@@ -70,17 +72,20 @@
     {
       "concept_id": "builder",
       "headword": "maker",
-      "evidence_level": "unverified",
-      "evidence_ids": [],
+      "evidence_level": "period-form",
+      "evidence_ids": [
+        "E31"
+      ],
       "computing_sense": "editorial invention",
       "release_status": "pending"
     },
     {
       "concept_id": "output",
       "headword": "fruyt",
-      "evidence_level": "dictionary-form",
+      "evidence_level": "period-form",
       "evidence_ids": [
-        "E28"
+        "E28",
+        "E32"
       ],
       "computing_sense": "editorial invention",
       "release_status": "pending"
@@ -130,7 +135,8 @@
       "headword": "course",
       "evidence_level": "related-form",
       "evidence_ids": [
-        "E25"
+        "E25",
+        "E33"
       ],
       "computing_sense": "editorial invention",
       "release_status": "pending"
@@ -150,7 +156,8 @@
       "headword": "takynge in stede",
       "evidence_level": "constituent-only",
       "evidence_ids": [
-        "E26"
+        "E26",
+        "E34"
       ],
       "computing_sense": "editorial invention",
       "release_status": "pending"
@@ -205,7 +212,8 @@
       "headword": "makyng",
       "evidence_level": "period-form",
       "evidence_ids": [
-        "E12"
+        "E12",
+        "E42"
       ],
       "computing_sense": "editorial invention",
       "release_status": "pending"
@@ -215,7 +223,8 @@
       "headword": "compasse of a werke",
       "evidence_level": "constituent-only",
       "evidence_ids": [
-        "E22"
+        "E22",
+        "E38"
       ],
       "computing_sense": "editorial invention",
       "release_status": "pending"
@@ -225,7 +234,8 @@
       "headword": "token of kepyng",
       "evidence_level": "constituent-only",
       "evidence_ids": [
-        "E24"
+        "E24",
+        "E35"
       ],
       "computing_sense": "editorial invention",
       "release_status": "pending"
@@ -243,7 +253,8 @@
       "headword": "former ordinaunce",
       "evidence_level": "constituent-only",
       "evidence_ids": [
-        "E27"
+        "E27",
+        "E36"
       ],
       "computing_sense": "editorial invention",
       "release_status": "pending"
@@ -251,8 +262,10 @@
     {
       "concept_id": "rollback",
       "headword": "retourne unto a former werke",
-      "evidence_level": "unverified",
-      "evidence_ids": [],
+      "evidence_level": "constituent-only",
+      "evidence_ids": [
+        "E37"
+      ],
       "computing_sense": "editorial invention",
       "release_status": "pending"
     },
@@ -275,8 +288,10 @@
     {
       "concept_id": "content-hash",
       "headword": "marke of substance",
-      "evidence_level": "unverified",
-      "evidence_ids": [],
+      "evidence_level": "constituent-only",
+      "evidence_ids": [
+        "E36"
+      ],
       "computing_sense": "editorial invention",
       "release_status": "pending"
     }

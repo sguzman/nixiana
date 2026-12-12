@@ -1,0 +1,657 @@
+{
+  "version": "0.1.0",
+  "witness": {
+    "id": "A68843",
+    "commit": "b741bcefc360cc1264bde79b0de2912b0e5feb74",
+    "blob": "fb99f48485a6d3dc69dec2a44ff50e41bfccc63e",
+    "body_tokens": 51287
+  },
+  "manuscript": {
+    "commit": "c236b1a4fdcf9233f805516d09d9cf138c8fb992",
+    "propositions": 32,
+    "tokens": 3806
+  },
+  "method": "Lowercase Unicode letter tokens, heuristic TEI normalization; title/claim/body only for manuscript; literal form counts, no lemmatization.",
+  "groups": [
+    [
+      {
+        "form": "werke",
+        "witness": 18,
+        "manuscript": 54
+      },
+      {
+        "form": "werkes",
+        "witness": 22,
+        "manuscript": 40
+      },
+      {
+        "form": "werkys",
+        "witness": 1,
+        "manuscript": 0
+      },
+      {
+        "form": "work",
+        "witness": 0,
+        "manuscript": 1
+      },
+      {
+        "form": "workes",
+        "witness": 0,
+        "manuscript": 0
+      }
+    ],
+    [
+      {
+        "form": "copye",
+        "witness": 2,
+        "manuscript": 22
+      },
+      {
+        "form": "copy",
+        "witness": 0,
+        "manuscript": 0
+      },
+      {
+        "form": "copie",
+        "witness": 0,
+        "manuscript": 0
+      },
+      {
+        "form": "copyes",
+        "witness": 0,
+        "manuscript": 3
+      }
+    ],
+    [
+      {
+        "form": "thyng",
+        "witness": 38,
+        "manuscript": 5
+      },
+      {
+        "form": "thynges",
+        "witness": 61,
+        "manuscript": 36
+      },
+      {
+        "form": "thing",
+        "witness": 12,
+        "manuscript": 2
+      },
+      {
+        "form": "thinges",
+        "witness": 59,
+        "manuscript": 0
+      }
+    ],
+    [
+      {
+        "form": "requysyte",
+        "witness": 0,
+        "manuscript": 29
+      },
+      {
+        "form": "requisite",
+        "witness": 0,
+        "manuscript": 0
+      },
+      {
+        "form": "requysite",
+        "witness": 0,
+        "manuscript": 0
+      }
+    ],
+    [
+      {
+        "form": "descripcion",
+        "witness": 0,
+        "manuscript": 39
+      },
+      {
+        "form": "descripcyon",
+        "witness": 0,
+        "manuscript": 0
+      },
+      {
+        "form": "descripcions",
+        "witness": 0,
+        "manuscript": 3
+      },
+      {
+        "form": "declaracion",
+        "witness": 2,
+        "manuscript": 0
+      }
+    ],
+    [
+      {
+        "form": "store",
+        "witness": 1,
+        "manuscript": 37
+      },
+      {
+        "form": "stoor",
+        "witness": 0,
+        "manuscript": 0
+      }
+    ],
+    [
+      {
+        "form": "maker",
+        "witness": 11,
+        "manuscript": 17
+      },
+      {
+        "form": "makere",
+        "witness": 0,
+        "manuscript": 0
+      }
+    ],
+    [
+      {
+        "form": "fruyt",
+        "witness": 16,
+        "manuscript": 33
+      },
+      {
+        "form": "fruytes",
+        "witness": 4,
+        "manuscript": 22
+      },
+      {
+        "form": "fruit",
+        "witness": 0,
+        "manuscript": 0
+      },
+      {
+        "form": "fruits",
+        "witness": 0,
+        "manuscript": 0
+      }
+    ],
+    [
+      {
+        "form": "marke",
+        "witness": 0,
+        "manuscript": 25
+      },
+      {
+        "form": "markes",
+        "witness": 0,
+        "manuscript": 3
+      }
+    ],
+    [
+      {
+        "form": "token",
+        "witness": 0,
+        "manuscript": 21
+      },
+      {
+        "form": "tokens",
+        "witness": 0,
+        "manuscript": 21
+      },
+      {
+        "form": "tokne",
+        "witness": 0,
+        "manuscript": 0
+      }
+    ],
+    [
+      {
+        "form": "compasse",
+        "witness": 1,
+        "manuscript": 9
+      },
+      {
+        "form": "compas",
+        "witness": 1,
+        "manuscript": 0
+      }
+    ],
+    [
+      {
+        "form": "course",
+        "witness": 0,
+        "manuscript": 5
+      },
+      {
+        "form": "cours",
+        "witness": 39,
+        "manuscript": 0
+      }
+    ],
+    [
+      {
+        "form": "stede",
+        "witness": 4,
+        "manuscript": 2
+      },
+      {
+        "form": "steed",
+        "witness": 0,
+        "manuscript": 0
+      }
+    ],
+    [
+      {
+        "form": "accorde",
+        "witness": 0,
+        "manuscript": 15
+      },
+      {
+        "form": "accord",
+        "witness": 0,
+        "manuscript": 0
+      }
+    ],
+    [
+      {
+        "form": "makyng",
+        "witness": 6,
+        "manuscript": 45
+      },
+      {
+        "form": "making",
+        "witness": 0,
+        "manuscript": 0
+      },
+      {
+        "form": "makynge",
+        "witness": 0,
+        "manuscript": 0
+      }
+    ],
+    [
+      {
+        "form": "kepyng",
+        "witness": 1,
+        "manuscript": 15
+      },
+      {
+        "form": "kepynge",
+        "witness": 0,
+        "manuscript": 0
+      },
+      {
+        "form": "keping",
+        "witness": 0,
+        "manuscript": 0
+      }
+    ],
+    [
+      {
+        "form": "ordinaunce",
+        "witness": 0,
+        "manuscript": 0
+      },
+      {
+        "form": "ordynaunce",
+        "witness": 3,
+        "manuscript": 0
+      },
+      {
+        "form": "ordinance",
+        "witness": 0,
+        "manuscript": 18
+      }
+    ],
+    [
+      {
+        "form": "purgation",
+        "witness": 0,
+        "manuscript": 1
+      },
+      {
+        "form": "purgacion",
+        "witness": 0,
+        "manuscript": 0
+      },
+      {
+        "form": "purgacions",
+        "witness": 2,
+        "manuscript": 0
+      }
+    ],
+    [
+      {
+        "form": "retourne",
+        "witness": 1,
+        "manuscript": 2
+      },
+      {
+        "form": "returne",
+        "witness": 0,
+        "manuscript": 0
+      }
+    ],
+    [
+      {
+        "form": "enclosure",
+        "witness": 0,
+        "manuscript": 4
+      }
+    ],
+    [
+      {
+        "form": "revision",
+        "witness": 0,
+        "manuscript": 4
+      }
+    ],
+    [
+      {
+        "form": "substance",
+        "witness": 1,
+        "manuscript": 14
+      },
+      {
+        "form": "substaunce",
+        "witness": 5,
+        "manuscript": 0
+      }
+    ],
+    [
+      {
+        "form": "testimony",
+        "witness": 0,
+        "manuscript": 6
+      },
+      {
+        "form": "testimonye",
+        "witness": 0,
+        "manuscript": 0
+      }
+    ],
+    [
+      {
+        "form": "proposicion",
+        "witness": 0,
+        "manuscript": 0
+      },
+      {
+        "form": "proposicyon",
+        "witness": 0,
+        "manuscript": 0
+      }
+    ],
+    [
+      {
+        "form": "if",
+        "witness": 0,
+        "manuscript": 39
+      },
+      {
+        "form": "yf",
+        "witness": 161,
+        "manuscript": 0
+      }
+    ],
+    [
+      {
+        "form": "then",
+        "witness": 2,
+        "manuscript": 14
+      },
+      {
+        "form": "thenne",
+        "witness": 121,
+        "manuscript": 0
+      }
+    ],
+    [
+      {
+        "form": "shall",
+        "witness": 12,
+        "manuscript": 13
+      },
+      {
+        "form": "shal",
+        "witness": 203,
+        "manuscript": 0
+      }
+    ],
+    [
+      {
+        "form": "should",
+        "witness": 0,
+        "manuscript": 0
+      },
+      {
+        "form": "shold",
+        "witness": 198,
+        "manuscript": 0
+      },
+      {
+        "form": "sholde",
+        "witness": 21,
+        "manuscript": 0
+      }
+    ],
+    [
+      {
+        "form": "have",
+        "witness": 0,
+        "manuscript": 20
+      },
+      {
+        "form": "haue",
+        "witness": 373,
+        "manuscript": 0
+      }
+    ],
+    [
+      {
+        "form": "had",
+        "witness": 155,
+        "manuscript": 44
+      },
+      {
+        "form": "hadde",
+        "witness": 2,
+        "manuscript": 0
+      }
+    ],
+    [
+      {
+        "form": "not",
+        "witness": 323,
+        "manuscript": 62
+      },
+      {
+        "form": "nat",
+        "witness": 0,
+        "manuscript": 0
+      }
+    ],
+    [
+      {
+        "form": "always",
+        "witness": 0,
+        "manuscript": 1
+      },
+      {
+        "form": "alway",
+        "witness": 35,
+        "manuscript": 1
+      },
+      {
+        "form": "alwey",
+        "witness": 0,
+        "manuscript": 0
+      }
+    ],
+    [
+      {
+        "form": "all",
+        "witness": 144,
+        "manuscript": 1
+      },
+      {
+        "form": "alle",
+        "witness": 439,
+        "manuscript": 12
+      }
+    ],
+    [
+      {
+        "form": "diverse",
+        "witness": 0,
+        "manuscript": 19
+      },
+      {
+        "form": "dyverse",
+        "witness": 0,
+        "manuscript": 0
+      },
+      {
+        "form": "dyuers",
+        "witness": 0,
+        "manuscript": 0
+      },
+      {
+        "form": "diuers",
+        "witness": 0,
+        "manuscript": 0
+      }
+    ],
+    [
+      {
+        "form": "therefore",
+        "witness": 0,
+        "manuscript": 3
+      },
+      {
+        "form": "therfore",
+        "witness": 35,
+        "manuscript": 1
+      }
+    ],
+    [
+      {
+        "form": "thereof",
+        "witness": 0,
+        "manuscript": 6
+      },
+      {
+        "form": "therof",
+        "witness": 34,
+        "manuscript": 2
+      }
+    ],
+    [
+      {
+        "form": "which",
+        "witness": 8,
+        "manuscript": 20
+      },
+      {
+        "form": "whiche",
+        "witness": 656,
+        "manuscript": 3
+      }
+    ],
+    [
+      {
+        "form": "own",
+        "witness": 0,
+        "manuscript": 1
+      },
+      {
+        "form": "owne",
+        "witness": 3,
+        "manuscript": 5
+      }
+    ],
+    [
+      {
+        "form": "time",
+        "witness": 0,
+        "manuscript": 0
+      },
+      {
+        "form": "tyme",
+        "witness": 83,
+        "manuscript": 4
+      }
+    ],
+    [
+      {
+        "form": "before",
+        "witness": 0,
+        "manuscript": 7
+      },
+      {
+        "form": "afore",
+        "witness": 4,
+        "manuscript": 1
+      }
+    ],
+    [
+      {
+        "form": "ben",
+        "witness": 411,
+        "manuscript": 15
+      },
+      {
+        "form": "be",
+        "witness": 516,
+        "manuscript": 147
+      },
+      {
+        "form": "are",
+        "witness": 0,
+        "manuscript": 1
+      }
+    ],
+    [
+      {
+        "form": "hath",
+        "witness": 154,
+        "manuscript": 9
+      }
+    ],
+    [
+      {
+        "form": "doth",
+        "witness": 26,
+        "manuscript": 3
+      },
+      {
+        "form": "dooth",
+        "witness": 0,
+        "manuscript": 0
+      }
+    ],
+    [
+      {
+        "form": "foloweth",
+        "witness": 19,
+        "manuscript": 4
+      },
+      {
+        "form": "foloweh",
+        "witness": 1,
+        "manuscript": 0
+      },
+      {
+        "form": "followeth",
+        "witness": 0,
+        "manuscript": 0
+      }
+    ],
+    [
+      {
+        "form": "knowen",
+        "witness": 40,
+        "manuscript": 3
+      },
+      {
+        "form": "knowne",
+        "witness": 0,
+        "manuscript": 0
+      }
+    ]
+  ]
+}

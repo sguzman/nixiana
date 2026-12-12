@@ -22,3 +22,5 @@ Series internal planning completed. V02–V06 explicitly parked in volumes/parke
 P02 working anchor selected: Nuremberg 1495, evidence horizon 1475–1500. See canon/world.md, research/history/sources.md, research/languages/README.md. Continue P02 leaf-level material evidence and P03 English attestation ledger; P04 remains unverified. No later-volume work.
 
 English lexical evidence v0.5.0: 29/29 entries classified, limited dictionary and 1481 technical excerpt evidence, full linguistic review pending.
+
+Full 1481 keyed scientific witness recovered; lexical v0.6 and paired orthographic concordance committed. Targeted normalization and grammar review pending.

@@ -29,3 +29,15 @@ E27	Mayhew and Skeat, Concise Dictionary	1888	historical dictionary, broad perio
 E28	Tolkien, A Middle English Vocabulary	1922	historical glossary, broad period	Frut(e), IX 139, 148; XIII a 51	fruyt	fruit	dictionary exact variant, result sense not established by entry
 E29	Caxton, Myrrour of the Worlde, EEBO TCP overlap excerpt	1481	Westminster	A68843, overlap page 1 lines 354–357	yf; thenne; shold; knowen; thynges; whiche	conditional explanation and selected spelling	excerpt via secondary overlap index, not full original witness
 E30	Caxton, Myrrour of the Worlde, Blades bibliography	1481	Westminster	no.31 typographical particulars	29 lines; 4¾ inch measure	reported historical layout metrics	later bibliography, not direct scan measurement
+E31	Myrrour of the Worlde, EEBO-TCP A68843	1481	Westminster	tcp:8571:9	maker	maker/creator (religious context)	direct keyed witness; not independent scan
+E32	Myrrour of the Worlde, EEBO-TCP A68843	1481	Westminster	tcp:8571:36; 47	fruyt; fruytes	literal fruit, not technical result sense	direct keyed witness; not independent scan
+E33	Myrrour of the Worlde, EEBO-TCP A68843	1481	Westminster	tcp:8571:11	cours	course or motion of celestial bodies	direct keyed witness; not independent scan
+E34	Myrrour of the Worlde, EEBO-TCP A68843	1481	Westminster	tcp:8571:47	in stede of	in place of; constituent phrase only	direct keyed witness; not independent scan
+E35	Myrrour of the Worlde, EEBO-TCP A68843	1481	Westminster	tcp:8571:95	kepyng	custody/keeping, not full root phrase	direct keyed witness; not independent scan
+E36	Myrrour of the Worlde, EEBO-TCP A68843	1481	Westminster	tcp:8571:20	ordynaunce; substaunce	ordering of words; substance	direct keyed witness; not independent scan
+E37	Myrrour of the Worlde, EEBO-TCP A68843	1481	Westminster	tcp:8571:6	retourne	return (verb); noun use not established	direct keyed witness; not independent scan
+E38	Myrrour of the Worlde, EEBO-TCP A68843	1481	Westminster	tcp:8571:16; 28	compasse; compas	verb encompass/measure; noun drawing instrument, not closure	direct keyed witness; not independent scan
+E39	Myrrour of the Worlde, EEBO-TCP A68843	1481	Westminster	tcp:8571:45	store	valuation/esteem in idiom, not stock sense	direct keyed witness; not independent scan
+E40	Myrrour of the Worlde, EEBO-TCP A68843	1481	Westminster	tcp:8571:27; 96	declaracion	explanation; alternative to descripcion	direct keyed witness; not independent scan
+E41	Myrrour of the Worlde, EEBO-TCP A68843	1481	Westminster	tcp:8571:99	copye	source of translation	direct keyed witness; not independent scan
+E42	Myrrour of the Worlde, EEBO-TCP A68843	1481	Westminster	tcp:8571:12	makyng	act of making/performing	direct keyed witness; not independent scan
