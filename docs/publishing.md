@@ -40,3 +40,5 @@ B3 run 49022888051 passed, artifact 16636933822 digest verified; four pages and 
 `nix build .#v01-en-incunable-books-i-iii` extends approved B3 with Book III; strict extraction for 24 propositions and equality of P012/P021; CI pending.
 
 `nix build .#v01-en-incunable-volume-i` produces the complete English interior proof with 32 propositions and concluding synoptic leaf, strict extraction and comparator equality. Cover and release review pending.
+
+Full English interior run 49025824284 succeeded; artifact 16639081627 digest verified, ten pages, all 32 propositions extracted, visual review in design/reviews/volume-i-interior-01.md. Cover not included.

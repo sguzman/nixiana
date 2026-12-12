@@ -21,3 +21,5 @@ B3 verified, 4 pages, 16 propositions, artifact 16636933822; review incunable-03
 User approved B3 four-page proof; same baseline used for I–III combined target, eight new cuts, first build pending.
 
 I–III corrective CI 49025111885 passed. Complete English interior uses B3 and separate concluding P032 synoptic leaf; first full build pending, not a release.
+
+Full English interior first build passed at bc8664d, run 49025824284/artifact 16639081627, ten pages. Review volume-i-interior-01.md records physical centering and synoptic semantic refinements. B3 ordinary layout retained.
