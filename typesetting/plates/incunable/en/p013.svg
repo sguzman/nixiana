@@ -13,4 +13,4 @@
 <text x="40" y="111" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">A</text>
 <rect x="91" y="78" width="22" height="21" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
 <text x="102" y="111" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">C</text>
-<path d="M51 88L86 88" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M91 88L86 85.5L86 90.5Z" fill="#211C16"/></svg>
+<path d="M51 88L86 88" fill="none" stroke="#211C16" stroke-width="1.5" stroke-dasharray="3 3"/><path d="M91 88L86 85.5L86 90.5Z" fill="#211C16"/></svg>

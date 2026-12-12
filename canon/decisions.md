@@ -78,3 +78,5 @@ Technical references in volumes/v01/technical/proof-audit.md. Candidate English 
 | D038 | 2026-12-12 | Reserve standalone concluding synoptic leaf for P032; retain ordinary B3 compact cuts | Delegated candidate, render pending | design/synoptic-plate.md |
 
 | D039 | 2026-12-12 | P032 separated conceptual panels, repeated object identities, symmetric physical page | Delegated correction, render pending | design/reviews/volume-i-interior-01.md |
+
+| D040 | 2026-12-12 | Classify historical base-form evidence separately from fictional technical sense; retain compasse metaphor provisionally | Editorial, review pending | research/languages/en/source-audit-03.md |

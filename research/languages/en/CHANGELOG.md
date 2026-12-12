@@ -11,3 +11,6 @@ Split build (makyng, E12) from realization (havynge of the werke, constructed ca
 
 ## 0.4.0
 Eight manuscript-derived candidate terms: store-reference-closure, gc-root, garbage-collection, profile-generation, rollback, sandbox, revision, content-hash. Existing closure ID retained for proper build antecedents in P012; distinct reflexive store closure in P014. No new historical attestations claimed; all candidates pending verification.
+
+## 0.5.0
+E22–30 dictionary, excerpt and later bibliography evidence distinguished; all 29 candidates classified. No computing sense promoted to historical attestation.

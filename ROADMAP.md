@@ -20,3 +20,5 @@ Do not translate the whole manuscript before the English proof and common concep
 Series internal planning completed. V02–V06 explicitly parked in volumes/parked.md; no work beyond planning. V01 outline and machine-readable index live in volumes/v01/. Next actionable work: historical anchor research P02 and reproducible build verification P04; keep P01 cover/binary transfer open. First proof batch P004/P012/P021/P026; reconcile source numbering before freeze.
 
 P02 working anchor selected: Nuremberg 1495, evidence horizon 1475–1500. See canon/world.md, research/history/sources.md, research/languages/README.md. Continue P02 leaf-level material evidence and P03 English attestation ledger; P04 remains unverified. No later-volume work.
+
+English lexical evidence v0.5.0: 29/29 entries classified, limited dictionary and 1481 technical excerpt evidence, full linguistic review pending.

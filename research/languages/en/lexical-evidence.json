@@ -1,0 +1,284 @@
+{
+  "version": "0.5.0",
+  "counts": {
+    "period-form": 5,
+    "constituent-only": 9,
+    "dictionary-form": 2,
+    "unverified": 11,
+    "related-form": 2
+  },
+  "records": [
+    {
+      "concept_id": "work",
+      "headword": "werke",
+      "evidence_level": "period-form",
+      "evidence_ids": [
+        "E01"
+      ],
+      "computing_sense": "editorial invention",
+      "release_status": "pending"
+    },
+    {
+      "concept_id": "source",
+      "headword": "copye",
+      "evidence_level": "period-form",
+      "evidence_ids": [
+        "E06"
+      ],
+      "computing_sense": "editorial invention",
+      "release_status": "pending"
+    },
+    {
+      "concept_id": "dependency",
+      "headword": "thyng requysyte",
+      "evidence_level": "constituent-only",
+      "evidence_ids": [
+        "E03",
+        "E14"
+      ],
+      "computing_sense": "editorial invention",
+      "release_status": "pending"
+    },
+    {
+      "concept_id": "derivation",
+      "headword": "descripcion",
+      "evidence_level": "period-form",
+      "evidence_ids": [
+        "E11"
+      ],
+      "computing_sense": "editorial invention",
+      "release_status": "pending"
+    },
+    {
+      "concept_id": "store",
+      "headword": "store",
+      "evidence_level": "dictionary-form",
+      "evidence_ids": [
+        "E23"
+      ],
+      "computing_sense": "editorial invention",
+      "release_status": "pending"
+    },
+    {
+      "concept_id": "realization",
+      "headword": "havynge of the werke",
+      "evidence_level": "unverified",
+      "evidence_ids": [],
+      "computing_sense": "editorial invention",
+      "release_status": "pending"
+    },
+    {
+      "concept_id": "builder",
+      "headword": "maker",
+      "evidence_level": "unverified",
+      "evidence_ids": [],
+      "computing_sense": "editorial invention",
+      "release_status": "pending"
+    },
+    {
+      "concept_id": "output",
+      "headword": "fruyt",
+      "evidence_level": "dictionary-form",
+      "evidence_ids": [
+        "E28"
+      ],
+      "computing_sense": "editorial invention",
+      "release_status": "pending"
+    },
+    {
+      "concept_id": "store-path",
+      "headword": "marke of the werke",
+      "evidence_level": "unverified",
+      "evidence_ids": [],
+      "computing_sense": "editorial invention",
+      "release_status": "pending"
+    },
+    {
+      "concept_id": "closure",
+      "headword": "alle thynges requysyte",
+      "evidence_level": "constituent-only",
+      "evidence_ids": [
+        "E03",
+        "E14"
+      ],
+      "computing_sense": "editorial invention",
+      "release_status": "pending"
+    },
+    {
+      "concept_id": "reference",
+      "headword": "token of another werke",
+      "evidence_level": "constituent-only",
+      "evidence_ids": [
+        "E01",
+        "E24"
+      ],
+      "computing_sense": "editorial invention",
+      "release_status": "pending"
+    },
+    {
+      "concept_id": "pinning",
+      "headword": "fixyng of the copye",
+      "evidence_level": "constituent-only",
+      "evidence_ids": [
+        "E06"
+      ],
+      "computing_sense": "editorial invention",
+      "release_status": "pending"
+    },
+    {
+      "concept_id": "channel",
+      "headword": "course",
+      "evidence_level": "related-form",
+      "evidence_ids": [
+        "E25"
+      ],
+      "computing_sense": "editorial invention",
+      "release_status": "pending"
+    },
+    {
+      "concept_id": "drift",
+      "headword": "varyenge",
+      "evidence_level": "related-form",
+      "evidence_ids": [
+        "E04"
+      ],
+      "computing_sense": "editorial invention",
+      "release_status": "pending"
+    },
+    {
+      "concept_id": "substitution",
+      "headword": "takynge in stede",
+      "evidence_level": "constituent-only",
+      "evidence_ids": [
+        "E26"
+      ],
+      "computing_sense": "editorial invention",
+      "release_status": "pending"
+    },
+    {
+      "concept_id": "binary-cache",
+      "headword": "store of werkes made",
+      "evidence_level": "constituent-only",
+      "evidence_ids": [
+        "E01",
+        "E23"
+      ],
+      "computing_sense": "editorial invention",
+      "release_status": "pending"
+    },
+    {
+      "concept_id": "reproducibility",
+      "headword": "accorde",
+      "evidence_level": "period-form",
+      "evidence_ids": [
+        "E13"
+      ],
+      "computing_sense": "editorial invention",
+      "release_status": "pending"
+    },
+    {
+      "concept_id": "purity",
+      "headword": "clennesse of makyng",
+      "evidence_level": "unverified",
+      "evidence_ids": [],
+      "computing_sense": "editorial invention",
+      "release_status": "pending"
+    },
+    {
+      "concept_id": "trust",
+      "headword": "credyble testimony",
+      "evidence_level": "unverified",
+      "evidence_ids": [],
+      "computing_sense": "editorial invention",
+      "release_status": "pending"
+    },
+    {
+      "concept_id": "proposition",
+      "headword": "proposicion",
+      "evidence_level": "unverified",
+      "evidence_ids": [],
+      "computing_sense": "editorial invention",
+      "release_status": "pending"
+    },
+    {
+      "concept_id": "build",
+      "headword": "makyng",
+      "evidence_level": "period-form",
+      "evidence_ids": [
+        "E12"
+      ],
+      "computing_sense": "editorial invention",
+      "release_status": "pending"
+    },
+    {
+      "concept_id": "store-reference-closure",
+      "headword": "compasse of a werke",
+      "evidence_level": "constituent-only",
+      "evidence_ids": [
+        "E22"
+      ],
+      "computing_sense": "editorial invention",
+      "release_status": "pending"
+    },
+    {
+      "concept_id": "gc-root",
+      "headword": "token of kepyng",
+      "evidence_level": "constituent-only",
+      "evidence_ids": [
+        "E24"
+      ],
+      "computing_sense": "editorial invention",
+      "release_status": "pending"
+    },
+    {
+      "concept_id": "garbage-collection",
+      "headword": "purgation of werkes unkept",
+      "evidence_level": "unverified",
+      "evidence_ids": [],
+      "computing_sense": "editorial invention",
+      "release_status": "pending"
+    },
+    {
+      "concept_id": "profile-generation",
+      "headword": "former ordinaunce",
+      "evidence_level": "constituent-only",
+      "evidence_ids": [
+        "E27"
+      ],
+      "computing_sense": "editorial invention",
+      "release_status": "pending"
+    },
+    {
+      "concept_id": "rollback",
+      "headword": "retourne unto a former werke",
+      "evidence_level": "unverified",
+      "evidence_ids": [],
+      "computing_sense": "editorial invention",
+      "release_status": "pending"
+    },
+    {
+      "concept_id": "sandbox",
+      "headword": "enclosure of the maker",
+      "evidence_level": "unverified",
+      "evidence_ids": [],
+      "computing_sense": "editorial invention",
+      "release_status": "pending"
+    },
+    {
+      "concept_id": "revision",
+      "headword": "marke of a revision",
+      "evidence_level": "unverified",
+      "evidence_ids": [],
+      "computing_sense": "editorial invention",
+      "release_status": "pending"
+    },
+    {
+      "concept_id": "content-hash",
+      "headword": "marke of substance",
+      "evidence_level": "unverified",
+      "evidence_ids": [],
+      "computing_sense": "editorial invention",
+      "release_status": "pending"
+    }
+  ]
+}

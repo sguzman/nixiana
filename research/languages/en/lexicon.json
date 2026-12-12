@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "edition": "en",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "status": "pilot-candidates-not-approved",
   "terms": [
     {
@@ -59,9 +59,11 @@
       "historical_gloss": "supply or stock",
       "technical_gloss": "Nix store of registered objects",
       "classification": "semantic-extension",
-      "evidence_ids": [],
+      "evidence_ids": [
+        "E23"
+      ],
       "status": "candidate",
-      "notes": "Historical form/sense needs direct dictionary verification. Search recovered secondary dictionary pointers but not direct MED entry; do not count as validated."
+      "notes": "Historical form/sense needs direct dictionary verification. Search recovered secondary dictionary pointers but not direct MED entry; do not count as validated. Dictionary evidence supports the listed base form/sense only; see source-audit-03.md. Computing use remains an editorial extension."
     },
     {
       "concept_id": "realization",
@@ -89,9 +91,11 @@
       "historical_gloss": "fruit or result",
       "technical_gloss": "named derivation output",
       "classification": "semantic-extension",
-      "evidence_ids": [],
+      "evidence_ids": [
+        "E28"
+      ],
       "status": "candidate",
-      "notes": "Candidate spelling and sense not yet verified."
+      "notes": "Candidate spelling and sense not yet verified. Dictionary evidence supports the listed base form/sense only; see source-audit-03.md. Computing use remains an editorial extension."
     },
     {
       "concept_id": "store-path",
@@ -123,10 +127,11 @@
       "technical_gloss": "store-object reference",
       "classification": "constructed",
       "evidence_ids": [
-        "E01"
+        "E01",
+        "E24"
       ],
       "status": "candidate",
-      "notes": "Phrase not attested; token is candidate."
+      "notes": "Phrase not attested; token is candidate. Dictionary evidence supports the listed base form/sense only; see source-audit-03.md. Computing use remains an editorial extension."
     },
     {
       "concept_id": "pinning",
@@ -146,9 +151,11 @@
       "historical_gloss": "course or conduit",
       "technical_gloss": "moving source channel",
       "classification": "semantic-extension",
-      "evidence_ids": [],
+      "evidence_ids": [
+        "E25"
+      ],
       "status": "candidate",
-      "notes": "Candidate; no equation with derivation."
+      "notes": "Candidate; no equation with derivation. Dictionary evidence supports the listed base form/sense only; see source-audit-03.md. Computing use remains an editorial extension."
     },
     {
       "concept_id": "drift",
@@ -168,9 +175,11 @@
       "historical_gloss": "taking in place",
       "technical_gloss": "obtaining a store object from a substituter",
       "classification": "constructed",
-      "evidence_ids": [],
+      "evidence_ids": [
+        "E26"
+      ],
       "status": "candidate",
-      "notes": "Phrase proposed; historical evidence pending."
+      "notes": "Phrase proposed; historical evidence pending. Dictionary evidence supports the listed base form/sense only; see source-audit-03.md. Computing use remains an editorial extension."
     },
     {
       "concept_id": "binary-cache",
@@ -179,10 +188,11 @@
       "technical_gloss": "binary cache serving existing store objects",
       "classification": "constructed",
       "evidence_ids": [
-        "E01"
+        "E01",
+        "E23"
       ],
       "status": "candidate",
-      "notes": "Phrase proposed; no implied trust guarantee."
+      "notes": "Phrase proposed; no implied trust guarantee. Dictionary evidence supports the listed base form/sense only; see source-audit-03.md. Computing use remains an editorial extension."
     },
     {
       "concept_id": "reproducibility",
@@ -244,9 +254,11 @@
       "historical_gloss": "extent or compass of a work (proposed)",
       "technical_gloss": "root-inclusive set reachable via store references",
       "classification": "constructed",
-      "evidence_ids": [],
+      "evidence_ids": [
+        "E22"
+      ],
       "status": "candidate",
-      "notes": "P014; distinct from proper build antecedents; no new historical attestation claimed."
+      "notes": "P014; distinct from proper build antecedents; no new historical attestation claimed. Dictionary evidence supports the listed base form/sense only; see source-audit-03.md. Computing use remains an editorial extension."
     },
     {
       "concept_id": "gc-root",
@@ -254,9 +266,11 @@
       "historical_gloss": "sign of keeping (proposed)",
       "technical_gloss": "external garbage collection root",
       "classification": "constructed",
-      "evidence_ids": [],
+      "evidence_ids": [
+        "E24"
+      ],
       "status": "candidate",
-      "notes": "P028; distinct from a store reference; no new historical attestation claimed."
+      "notes": "P028; distinct from a store reference; no new historical attestation claimed. Dictionary evidence supports the listed base form/sense only; see source-audit-03.md. Computing use remains an editorial extension."
     },
     {
       "concept_id": "garbage-collection",
@@ -274,9 +288,11 @@
       "historical_gloss": "earlier arrangement (proposed)",
       "technical_gloss": "retained profile generation",
       "classification": "constructed",
-      "evidence_ids": [],
+      "evidence_ids": [
+        "E27"
+      ],
       "status": "candidate",
-      "notes": "P030; contextual phrase, not a claim of exact historical sense; no new historical attestation claimed."
+      "notes": "P030; contextual phrase, not a claim of exact historical sense; no new historical attestation claimed. Dictionary evidence supports the listed base form/sense only; see source-audit-03.md. Computing use remains an editorial extension."
     },
     {
       "concept_id": "rollback",

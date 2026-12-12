@@ -39,3 +39,6 @@ Write normalized modern semantic gloss → consult attestation ledger → choose
 ## Audit 02 addendum
 
 See [source audit 02](source-audit-02.md) for precise source locations, new attestations and rejected alternatives. The 1486 Boke of Saint Albans supplies independently authored/compiled figure-based technical prose, not Westminster orthographic authority. Adopt figure-reference and contrastive definitions as a pilot rhetorical structure. Caxton's descripcion, makyng and accorde now have direct transcription evidence. Direct MED validation and independent general prose still pending. Prior 1481 Mirrour text remains unrecovered; later bibliographic description is not a leaf inspection.
+
+## Audit 03
+See source-audit-03.md and lexical-evidence.json. Direct MED lookup still unsuccessful; partial 1481 Myrrour technical prose and broad-period dictionary entries now recorded. All 29 terms classified by evidence strength, no final linguistic authentication.
