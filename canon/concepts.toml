@@ -22,3 +22,23 @@ caution = "Trust policy and availability matter."
 [[concept]]
 id = "garbage-collection"
 gloss = "Collect store objects not reachable from garbage collector roots."
+
+[[concept]]
+id = "build"
+gloss = "Execution of the derivation's builder to produce required output objects."
+caution = "Not synonymous with realization; already-available or substituted objects can avoid execution."
+
+[[concept]]
+id = "realization"
+gloss = "Making a requested deriving path or store object available, when possible, by reuse, substitution or building as applicable."
+caution = "Can fail; a missing bare path does not necessarily have a derivation."
+
+[[concept]]
+id = "build-dependency"
+gloss = "An input required by a derivation, potentially the output of another derivation."
+caution = "Distinct from the references of realized output objects."
+
+[[concept]]
+id = "store-reference"
+gloss = "A store path recorded as a reference of a store object."
+caution = "Reference closure describes potential runtime requirements, not identical to build input graph."

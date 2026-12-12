@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "edition": "en",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "status": "pilot-candidates-not-approved",
   "terms": [
     {
@@ -65,15 +65,13 @@
     },
     {
       "concept_id": "realization",
-      "headword": "makyng",
-      "historical_gloss": "making",
+      "headword": "havynge of the werke",
+      "historical_gloss": "having or obtaining the work (proposed phrase)",
       "technical_gloss": "realization of a derivation",
-      "classification": "semantic-extension",
-      "evidence_ids": [
-        "E12"
-      ],
+      "classification": "constructed",
+      "evidence_ids": [],
       "status": "candidate",
-      "notes": "Attested makyng in Caxton; historical making is narrower than Nix realization, which can include substitution. Define realization as broader act of making a work available; use makyng for local construction and obtaining for substitution."
+      "notes": "Editorial candidate only; broader availability operation, not directly attested phrase. Avoid using makyng as synonym. Does not imply every realization succeeds."
     },
     {
       "concept_id": "builder",
@@ -227,6 +225,18 @@
       "evidence_ids": [],
       "status": "candidate",
       "notes": "Candidate; mathematical witness pending."
+    },
+    {
+      "concept_id": "build",
+      "headword": "makyng",
+      "historical_gloss": "making",
+      "technical_gloss": "execution of the builder to produce outputs",
+      "classification": "semantic-extension",
+      "evidence_ids": [
+        "E12"
+      ],
+      "status": "candidate",
+      "notes": "Distinct from obtaining already-realized output; historical word evidenced, computing sense fictional."
     }
   ]
 }

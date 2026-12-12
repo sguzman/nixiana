@@ -5,3 +5,6 @@ Initial candidate lexicon (20 concepts) for the four proof propositions; seven o
 
 ## 0.2.0 — 2026-12-12
 Added E11–E21 (ten observed forms/features in edited text, one bibliographic quotation). Replaced declaracion with descripcion and concordaunce with accorde as pilot choices; makyng now evidenced but reserved for local construction in prose. Dependency and closure phrases gain supporting constituent evidence, not phrase attestation. Independent technical witness: St Albans 1486, heraldic figure explanations. All 20 terms remain candidates. See source-audit-02.md and D014–D018. Direct MED and second independent general prose pending.
+
+## 0.3.0 — 2026-12-12
+Split build (makyng, E12) from realization (havynge of the werke, constructed candidate, no attestation). 21 candidate entries. No new historical attestations; four proof drafts use the provisional vocabulary and require linguistic review. D019.

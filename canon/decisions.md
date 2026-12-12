@@ -33,3 +33,13 @@ Add a new row or detailed decision record, not silent revisions. For language de
 | D018 | 2026-12-12 | Preserve diplomatic source forms separately from house spelling | Delegated, provisional | State Library Victoria spelling discussion; no arbitrary final e |
 
 See research/languages/en/source-audit-02.md for alternatives, source URLs and remaining gaps.
+
+## Proof audit decisions
+
+| ID | Date | Decision | Status / authority | Rationale |
+|---|---|---|---|---|
+| D019 | 2026-12-12 | Distinguish makyng (build) from havynge of the werke (realization) | Delegated pilot; phrase unverified | N02; E12 attests only makyng |
+| D020 | 2026-12-12 | Strict reachability for proper antecedents; separate store-reference closure | Delegated technical policy | N01/N03/N04; P012 example excludes root by definition |
+| D021 | 2026-12-12 | Labeled geometry and edge direction, no Q.E.D. on contingent engineering claims | Delegated pilot design | design/diagram-grammar.md and four-proof audit; visual QA pending |
+
+Technical references in volumes/v01/technical/proof-audit.md. Candidate English phrases and titles remain subject to linguistic review.
