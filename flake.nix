@@ -15,9 +15,12 @@
         let
           mkProof = { name, entry, manifest, key, expected }:
             pkgs.runCommand name {
-            nativeBuildInputs = [ pkgs.typst pkgs.poppler-utils pkgs.jq ];
+            nativeBuildInputs = [ pkgs.typst pkgs.poppler-utils pkgs.jq pkgs.libxml2 ];
           } ''
             mkdir -p "$out/pages"
+            for plate in ${self}/typesetting/plates/en/*.svg; do
+              xmllint --noout "$plate"
+            done
             jq -e --arg key "${key}" --argjson expected '${builtins.toJSON expected}' '[.[$key][].seq] == $expected' "${manifest}" >/dev/null
             typst compile --root ${self} --ignore-system-fonts --creation-timestamp 0 ${entry} "$out/${name}.pdf"
             test -s "$out/${name}.pdf"
