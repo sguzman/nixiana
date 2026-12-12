@@ -63,9 +63,9 @@
             for plate in ${self}/typesetting/plates/incunable/en/*.svg; do
               xmllint --noout "$plate"
             done
-            typst fonts --ignore-system-fonts --font-path ${pkgs.texlive.missaali} > "$out/fonts.txt"
+            typst fonts --ignore-system-fonts --font-path ${pkgs.texlive.pkgs.missaali.tex} > "$out/fonts.txt"
             grep -Fi Missaali "$out/fonts.txt"
-            typst compile --root ${self} --ignore-system-fonts --font-path ${pkgs.texlive.missaali} --creation-timestamp 0 ${self}/editions/en/incunable-proof.typ "$out/nixiana-v01-en-incunable-proof.pdf"
+            typst compile --root ${self} --ignore-system-fonts --font-path ${pkgs.texlive.pkgs.missaali.tex} --creation-timestamp 0 ${self}/editions/en/incunable-proof.typ "$out/nixiana-v01-en-incunable-proof.pdf"
             pdfinfo "$out/nixiana-v01-en-incunable-proof.pdf" > "$out/pdfinfo.txt"
             pdffonts "$out/nixiana-v01-en-incunable-proof.pdf" > "$out/pdffonts.txt"
             grep -Fi Missaali "$out/pdffonts.txt"
