@@ -19,6 +19,7 @@ jobs:
         run: |
           if [ ! -f flake.lock ]; then
             nix flake lock
+            git add flake.lock
           fi
           echo 'NIXIANA_LOCK_BEGIN'
           cat flake.lock
