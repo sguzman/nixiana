@@ -5,3 +5,5 @@ Current Book I source: book-i.json (canonical), book-i.md (human-readable snapsh
 Seven additional vector plates authored and committed; render/visual checks pending. All vocabulary and orthography remain provisional. Book I text complete first-pass only. Remaining manuscript, historical research, layout, cover and release active. Volumes II–VI parked.
 
 Book II first-pass complete: book-ii.json and book-ii.md, 8/8; earlier draft retained. P012 copied from pilot unchanged, canonical reference migration pending when implementing historical Book II. Seven new historical plates and render pending.
+
+B3 reads Book II canonical book-ii.json directly; P012 is deliberately retained as a frozen comparison copy in A/B1 and the new build asserts equality. Seven remaining Book II cuts authored; full rendering pending.

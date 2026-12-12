@@ -70,3 +70,5 @@ Technical references in volumes/v01/technical/proof-audit.md. Candidate English 
 | D034 | 2026-12-12 | Adopt Prototype B visual direction and preserve Missaali as approved baseline | User approved | First B render; further period/locale research and final design review remain open |
 
 | D035 | 2026-12-12 | Preserve B1 baseline; test B2 mirrored page margin with anchored opening and independently flowing remainder; original opening H | Delegated implementation, unrendered | design/incunable-flow.md |
+
+| D036 | 2026-12-12 | Test bounded 32mm figures and conditional paragraph packing in B3; preserve verified B2 | Delegated experiment; visual check pending | design/incunable-compact.md |

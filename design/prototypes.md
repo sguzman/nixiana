@@ -13,3 +13,5 @@ B first render verified at 70be87a; CI 49019127544, artifact 16635916454. Two pa
 B2: separate full Book I target v01-en-incunable-book-i; B1 remains the approved five-proposition comparator. See incunable-flow.md. First build pending.
 
 B2 full Book I successful at ee92af1, run 49021128856/artifact 16636772887; 3 pages. Review incunable-02.md records remaining anchor-spacing issue and unobserved cross-page split.
+
+B3: combined Books I–II compact layout, separate target; B1/B2 unchanged. All 16 cuts authored; compilation and comparison pending.
