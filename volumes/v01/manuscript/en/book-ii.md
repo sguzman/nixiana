@@ -8,9 +8,9 @@ Complete first-pass draft v0.2.0. P012 copied from the pilot; consolidate the pr
 
 Let A be appointed to be made with the werkes B and C. In the descripcion of A let B and C be named as thynges requysyte for its makyng.
 
-The lines of the figure go from A unto B and C, for they shewe what A requireth, and not the order in which the maker performeth his labour.
+The lines of the figure go from A unto B and C, for they shewe what A requireth, and not the order in whiche the maker performeth his labour.
 
-If B and C ben already had, it is not needful to make them of newe merely because A requireth them.
+Yf B and C ben already had, it is not needful to make them of newe merely because A requireth them.
 
 **Modern gloss:** A derivation declares input store objects and/or outputs of other derivations. Requires arrows point from dependent to prerequisite. Already available inputs need not be rebuilt. This abstract graph is not the graph of references of realized outputs.
 
@@ -22,9 +22,9 @@ Sources: N01, N02.
 
 *Where one makyng requireth the fruyt of another, the fruyt must be had before it may serve.*
 
-Let A require B and C, and let neither B nor C require the other. If none of their fruytes be had, B may be made before C, or C before B, or both in one tyme if the instruments suffice.
+Let A require B and C, and let neither B nor C require the other. Yf none of their fruytes be had, B may be made before C, or C before B, or both in one tyme yf the instruments suffice.
 
-But A may not be made with their fruytes until those fruytes be had. The order of the thynges requysyte constraineth the order of their makyng, yet appointeth not always one order alone.
+But A may not be made with their fruytes until those fruytes be had. The order of the thynges requysyte constraineth the order of their makyng, yet appointeth not alway one order alone.
 
 When a fruyt is already had, the maker needeth not repeat its former makyng.
 
@@ -38,9 +38,9 @@ Sources: N01, N02.
 
 *One werke may serve unto diverse makynges.*
 
-Let A require D, and let B also require D. If the very same werke D be had in the Store and be sufficient unto both descripcions, it may serve unto both.
+Let A require D, and let B also require D. Yf the very same werke D be had in the Store and be sufficient unto both descripcions, it may serve unto both.
 
-It is not therefore necessary to appoint two several makynges of D merely because two descripcions name it. Behold how the two lines meet at one and the same marke.
+It is not therfore necessary to appoint two several makynges of D merely because two descripcions name it. Behold how the two lines meet at one and the same marke.
 
 But two werkes of like name ben not for that cause alone one werke. Their identite must be considered.
 
@@ -54,9 +54,9 @@ Sources: N01, N02, N03, N09.
 
 *A thyng requysyte unto a thyng requysyte may also be requysyte unto the first werke.*
 
-Let A be a werke for whose makyng B and C ben requysyte; and let D be requysyte unto the makyng of B and also of C. Then D is among the thynges requysyte for the makyng of A, though A name it not immediately.
+Let A be a werke for whose makyng B and C ben requysyte; and let D be requysyte unto the makyng of B and also of C. Thenne D is among the thynges requysyte for the makyng of A, though A name it not immediately.
 
-In the figure folowyng, begynne at A and folowe every line unto the thyng whiche it betokeneth. So shall B, C and D be founde. D is not reckened twyes for that two wayes lede unto it.
+In the figure folowyng, begynne at A and folowe every line unto the thyng whiche it betokeneth. So shal B, C and D be founde. D is not reckened twyes for that two wayes lede unto it.
 
 This is said of the thynges requysyte for makyng. The tokens that abide in the werkes made have their owne order; and these two orders ben not of necessite the same.
 
@@ -72,7 +72,7 @@ Sources: N01, N02, N04, N05.
 
 Let A be a werke made by the instrument B, and let the fruyt of C also be requysyte unto that makyng. When A is made, suppose that therein abideth a token of C, but none of B.
 
-Then is C among the werkes unto which A hath a token, though B served also in the makyng. In the figure let the one maner of line betoken the thynges requysyte, and the other the tokens that abide.
+Thenne is C among the werkes unto whiche A hath a token, though B served also in the makyng. In the figure let the one maner of line betoken the thynges requysyte, and the other the tokens that abide.
 
 Wherefore the account of the makyng is not of necessite the account of the tokens of the fruyt.
 
@@ -86,9 +86,9 @@ Sources: N01, N03.
 
 *In the compasse of a werke be reckened itself and alle the werkes that may be founde by its tokens.*
 
-Let A have a token of B, and B a token of C. Begynne with A, and folowe the tokens of every werke so founde, until no other werke be founde thereby. Then in this ensample be A, B, and C within the compasse.
+Let A have a token of B, and B a token of C. Begynne with A, and folowe the tokens of every werke so founde, until no other werke be founde thereby. Thenne in this ensample be A, B, and C within the compasse.
 
-If another way lede unto C, or if a werke have a token of itself, reckon it not a seconde tyme. The multitude is taken of the diverse werkes, and not of the diverse wayes.
+Yf another way lede unto C, or yf a werke have a token of itself, reckon it not a seconde tyme. The multitude is taken of the diverse werkes, and not of the diverse wayes.
 
 This compasse is here reckened by tokens of werkes in the Store, and not by alle thynges that served in their makyng.
 
@@ -102,11 +102,11 @@ Sources: N03, N12.
 
 *It is one thyng to declare what is requysyte, and another to knowe what is yet to be had.*
 
-Let A be sought, and let B and C be requysyte unto its makyng. If B be already had in the Store and C be wantynge, there is no need merely for this cause to make B of newe.
+Let A be sought, and let B and C be requysyte unto its makyng. Yf B be already had in the Store and C be wantynge, there is no need merely for this cause to make B of newe.
 
-If A itself may be had with its compasse from another Store, the makyng of A may be spared. But where A must be made, let the thynges requysyte be had according to its descripcion.
+Yf A itself may be had with its compasse from another Store, the makyng of A may be spared. But where A must be made, let the thynges requysyte be had according to its descripcion.
 
-If that which is wantynge can neither be had nor duly made, the enterprise may faile. The figure sheweth but the state of the Store at a given tyme.
+Yf that whiche is wantynge can neither be had nor duly made, the enterprise may faile. The figure sheweth but the state of the Store at a given tyme.
 
 **Modern gloss:** Availability is separate from the declared dependency graph. Realization may reuse valid objects, substitute an output together with required references, or build missing outputs with needed inputs. A successful substitute can avoid realizing build-only inputs. Missing objects can cause failure; cache trust, availability and permissions matter. No claim about universal scheduler order.
 
@@ -116,13 +116,13 @@ Sources: N01, N02, N03.
 
 ## Proposition 16 — Of the Sparyng of Labour by Comyn Werkes
 
-*Where diverse werkes require the same werke, the havynge thereof may spare labour in both.*
+*Where diverse werkes require the same werke, the havynge therof may spare labour in both.*
 
 Let A and B have tokens of the same werke C. Let C and the werkes within its compasse be duly had. In reckenyng the multitude of werkes had for A and B togeder, reckon C and each of its comyn werkes but once.
 
-If the same werke serve also unto a makyng, its former makyng need not be repeated merely for that service. Thus may comyn werkes spare both labour and room in the Store.
+Yf the same werke serve also unto a makyng, its former makyng need not be repeated merely for that service. Thus may comyn werkes spare both labour and room in the Store.
 
-Yet it foloweth not that every two werkes of like substance have one marke, nor that every makyng of one descripcion giveth an accordant fruyt. These ben other questions.
+Yet it foloweth not that every two werkes of like substaunce have one marke, nor that every makyng of one descripcion giveth an accordant fruyt. These ben other questions.
 
 **Modern gloss:** For a single valid store, the union of reference closures counts each store path once. Shared identity can save repeated realization work, but counting unique paths is not an exact physical-disk saving estimate (filesystem deduplication and compression differ). Distinct paths may have equal bytes; sharing is not proof of deterministic builds. The formal example concerns unique objects, not empirical speed or size.
 

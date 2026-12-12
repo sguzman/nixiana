@@ -1,0 +1,806 @@
+{
+  "source_commit": "0d7cbc80884a4a3e562a8ebe69f63f2165dc8a31",
+  "policy": {
+    "if": "yf",
+    "then": "thenne",
+    "shall": "shal",
+    "always": "alway",
+    "thereof": "therof",
+    "therefore": "therfore",
+    "which": "whiche",
+    "own": "owne",
+    "course": "cours",
+    "ordinance": "ordynaunce",
+    "substance": "substaunce"
+  },
+  "propositions_reviewed": 32,
+  "propositions_changed": 32,
+  "total_substitutions": 134,
+  "counts": {
+    "which": 20,
+    "thereof": 6,
+    "shall": 13,
+    "own": 1,
+    "substance": 14,
+    "then": 14,
+    "ordinance": 18,
+    "if": 39,
+    "course": 5,
+    "always": 1,
+    "therefore": 3
+  },
+  "changes": [
+    {
+      "seq": 1,
+      "field": "body",
+      "substitutions": [
+        {
+          "from": "which",
+          "to": "whiche"
+        },
+        {
+          "from": "thereof",
+          "to": "therof"
+        },
+        {
+          "from": "which",
+          "to": "whiche"
+        },
+        {
+          "from": "which",
+          "to": "whiche"
+        },
+        {
+          "from": "shall",
+          "to": "shal"
+        }
+      ]
+    },
+    {
+      "seq": 2,
+      "field": "claim",
+      "substitutions": [
+        {
+          "from": "which",
+          "to": "whiche"
+        }
+      ]
+    },
+    {
+      "seq": 2,
+      "field": "body",
+      "substitutions": [
+        {
+          "from": "own",
+          "to": "owne"
+        },
+        {
+          "from": "substance",
+          "to": "substaunce"
+        },
+        {
+          "from": "which",
+          "to": "whiche"
+        },
+        {
+          "from": "Then",
+          "to": "Thenne"
+        },
+        {
+          "from": "ordinance",
+          "to": "ordynaunce"
+        },
+        {
+          "from": "thereof",
+          "to": "therof"
+        }
+      ]
+    },
+    {
+      "seq": 3,
+      "field": "claim",
+      "substitutions": [
+        {
+          "from": "which",
+          "to": "whiche"
+        },
+        {
+          "from": "substance",
+          "to": "substaunce"
+        }
+      ]
+    },
+    {
+      "seq": 3,
+      "field": "body",
+      "substitutions": [
+        {
+          "from": "substance",
+          "to": "substaunce"
+        },
+        {
+          "from": "substance",
+          "to": "substaunce"
+        }
+      ]
+    },
+    {
+      "seq": 4,
+      "field": "body",
+      "substitutions": [
+        {
+          "from": "then",
+          "to": "thenne"
+        },
+        {
+          "from": "shall",
+          "to": "shal"
+        },
+        {
+          "from": "shall",
+          "to": "shal"
+        }
+      ]
+    },
+    {
+      "seq": 5,
+      "field": "body",
+      "substitutions": [
+        {
+          "from": "If",
+          "to": "Yf"
+        },
+        {
+          "from": "then",
+          "to": "thenne"
+        },
+        {
+          "from": "if",
+          "to": "yf"
+        }
+      ]
+    },
+    {
+      "seq": 6,
+      "field": "body",
+      "substitutions": [
+        {
+          "from": "If",
+          "to": "Yf"
+        },
+        {
+          "from": "substance",
+          "to": "substaunce"
+        },
+        {
+          "from": "which",
+          "to": "whiche"
+        },
+        {
+          "from": "ordinance",
+          "to": "ordynaunce"
+        },
+        {
+          "from": "shall",
+          "to": "shal"
+        },
+        {
+          "from": "ordinance",
+          "to": "ordynaunce"
+        },
+        {
+          "from": "substance",
+          "to": "substaunce"
+        }
+      ]
+    },
+    {
+      "seq": 7,
+      "field": "body",
+      "substitutions": [
+        {
+          "from": "Then",
+          "to": "Thenne"
+        },
+        {
+          "from": "which",
+          "to": "whiche"
+        },
+        {
+          "from": "shall",
+          "to": "shal"
+        }
+      ]
+    },
+    {
+      "seq": 8,
+      "field": "body",
+      "substitutions": [
+        {
+          "from": "Then",
+          "to": "Thenne"
+        },
+        {
+          "from": "which",
+          "to": "whiche"
+        },
+        {
+          "from": "ordinance",
+          "to": "ordynaunce"
+        },
+        {
+          "from": "course",
+          "to": "cours"
+        }
+      ]
+    },
+    {
+      "seq": 9,
+      "field": "body",
+      "substitutions": [
+        {
+          "from": "which",
+          "to": "whiche"
+        },
+        {
+          "from": "If",
+          "to": "Yf"
+        }
+      ]
+    },
+    {
+      "seq": 10,
+      "field": "body",
+      "substitutions": [
+        {
+          "from": "If",
+          "to": "Yf"
+        },
+        {
+          "from": "if",
+          "to": "yf"
+        },
+        {
+          "from": "always",
+          "to": "alway"
+        }
+      ]
+    },
+    {
+      "seq": 11,
+      "field": "body",
+      "substitutions": [
+        {
+          "from": "If",
+          "to": "Yf"
+        },
+        {
+          "from": "therefore",
+          "to": "therfore"
+        }
+      ]
+    },
+    {
+      "seq": 12,
+      "field": "body",
+      "substitutions": [
+        {
+          "from": "Then",
+          "to": "Thenne"
+        },
+        {
+          "from": "shall",
+          "to": "shal"
+        }
+      ]
+    },
+    {
+      "seq": 13,
+      "field": "body",
+      "substitutions": [
+        {
+          "from": "Then",
+          "to": "Thenne"
+        },
+        {
+          "from": "which",
+          "to": "whiche"
+        }
+      ]
+    },
+    {
+      "seq": 14,
+      "field": "body",
+      "substitutions": [
+        {
+          "from": "Then",
+          "to": "Thenne"
+        },
+        {
+          "from": "If",
+          "to": "Yf"
+        },
+        {
+          "from": "if",
+          "to": "yf"
+        }
+      ]
+    },
+    {
+      "seq": 15,
+      "field": "body",
+      "substitutions": [
+        {
+          "from": "If",
+          "to": "Yf"
+        },
+        {
+          "from": "If",
+          "to": "Yf"
+        },
+        {
+          "from": "If",
+          "to": "Yf"
+        },
+        {
+          "from": "which",
+          "to": "whiche"
+        }
+      ]
+    },
+    {
+      "seq": 16,
+      "field": "claim",
+      "substitutions": [
+        {
+          "from": "thereof",
+          "to": "therof"
+        }
+      ]
+    },
+    {
+      "seq": 16,
+      "field": "body",
+      "substitutions": [
+        {
+          "from": "If",
+          "to": "Yf"
+        },
+        {
+          "from": "substance",
+          "to": "substaunce"
+        }
+      ]
+    },
+    {
+      "seq": 17,
+      "field": "body",
+      "substitutions": [
+        {
+          "from": "which",
+          "to": "whiche"
+        },
+        {
+          "from": "If",
+          "to": "Yf"
+        },
+        {
+          "from": "if",
+          "to": "yf"
+        },
+        {
+          "from": "which",
+          "to": "whiche"
+        }
+      ]
+    },
+    {
+      "seq": 18,
+      "field": "body",
+      "substitutions": [
+        {
+          "from": "shall",
+          "to": "shal"
+        },
+        {
+          "from": "which",
+          "to": "whiche"
+        },
+        {
+          "from": "ordinance",
+          "to": "ordynaunce"
+        },
+        {
+          "from": "ordinance",
+          "to": "ordynaunce"
+        },
+        {
+          "from": "shall",
+          "to": "shal"
+        }
+      ]
+    },
+    {
+      "seq": 19,
+      "field": "body",
+      "substitutions": [
+        {
+          "from": "If",
+          "to": "Yf"
+        },
+        {
+          "from": "then",
+          "to": "thenne"
+        },
+        {
+          "from": "shall",
+          "to": "shal"
+        },
+        {
+          "from": "if",
+          "to": "yf"
+        }
+      ]
+    },
+    {
+      "seq": 20,
+      "field": "body",
+      "substitutions": [
+        {
+          "from": "shall",
+          "to": "shal"
+        },
+        {
+          "from": "substance",
+          "to": "substaunce"
+        },
+        {
+          "from": "If",
+          "to": "Yf"
+        },
+        {
+          "from": "substance",
+          "to": "substaunce"
+        },
+        {
+          "from": "then",
+          "to": "thenne"
+        },
+        {
+          "from": "If",
+          "to": "Yf"
+        },
+        {
+          "from": "substance",
+          "to": "substaunce"
+        }
+      ]
+    },
+    {
+      "seq": 21,
+      "field": "title",
+      "substitutions": [
+        {
+          "from": "Course",
+          "to": "Cours"
+        }
+      ]
+    },
+    {
+      "seq": 21,
+      "field": "body",
+      "substitutions": [
+        {
+          "from": "course",
+          "to": "cours"
+        },
+        {
+          "from": "which",
+          "to": "whiche"
+        },
+        {
+          "from": "course",
+          "to": "cours"
+        },
+        {
+          "from": "if",
+          "to": "yf"
+        },
+        {
+          "from": "then",
+          "to": "thenne"
+        },
+        {
+          "from": "course",
+          "to": "cours"
+        },
+        {
+          "from": "shall",
+          "to": "shal"
+        },
+        {
+          "from": "if",
+          "to": "yf"
+        }
+      ]
+    },
+    {
+      "seq": 22,
+      "field": "body",
+      "substitutions": [
+        {
+          "from": "substance",
+          "to": "substaunce"
+        },
+        {
+          "from": "If",
+          "to": "Yf"
+        },
+        {
+          "from": "substance",
+          "to": "substaunce"
+        }
+      ]
+    },
+    {
+      "seq": 23,
+      "field": "body",
+      "substitutions": [
+        {
+          "from": "If",
+          "to": "Yf"
+        },
+        {
+          "from": "thereof",
+          "to": "therof"
+        }
+      ]
+    },
+    {
+      "seq": 24,
+      "field": "body",
+      "substitutions": [
+        {
+          "from": "If",
+          "to": "Yf"
+        },
+        {
+          "from": "then",
+          "to": "thenne"
+        },
+        {
+          "from": "If",
+          "to": "Yf"
+        },
+        {
+          "from": "if",
+          "to": "yf"
+        }
+      ]
+    },
+    {
+      "seq": 25,
+      "field": "claim",
+      "substitutions": [
+        {
+          "from": "thereof",
+          "to": "therof"
+        }
+      ]
+    },
+    {
+      "seq": 25,
+      "field": "body",
+      "substitutions": [
+        {
+          "from": "If",
+          "to": "Yf"
+        },
+        {
+          "from": "If",
+          "to": "Yf"
+        },
+        {
+          "from": "If",
+          "to": "Yf"
+        },
+        {
+          "from": "therefore",
+          "to": "therfore"
+        },
+        {
+          "from": "which",
+          "to": "whiche"
+        }
+      ]
+    },
+    {
+      "seq": 26,
+      "field": "body",
+      "substitutions": [
+        {
+          "from": "If",
+          "to": "Yf"
+        },
+        {
+          "from": "if",
+          "to": "yf"
+        },
+        {
+          "from": "If",
+          "to": "Yf"
+        },
+        {
+          "from": "if",
+          "to": "yf"
+        }
+      ]
+    },
+    {
+      "seq": 27,
+      "field": "claim",
+      "substitutions": [
+        {
+          "from": "ordinance",
+          "to": "ordynaunce"
+        }
+      ]
+    },
+    {
+      "seq": 27,
+      "field": "body",
+      "substitutions": [
+        {
+          "from": "substance",
+          "to": "substaunce"
+        },
+        {
+          "from": "ordinance",
+          "to": "ordynaunce"
+        }
+      ]
+    },
+    {
+      "seq": 28,
+      "field": "body",
+      "substitutions": [
+        {
+          "from": "ordinance",
+          "to": "ordynaunce"
+        },
+        {
+          "from": "If",
+          "to": "Yf"
+        }
+      ]
+    },
+    {
+      "seq": 29,
+      "field": "claim",
+      "substitutions": [
+        {
+          "from": "which",
+          "to": "whiche"
+        },
+        {
+          "from": "ordinance",
+          "to": "ordynaunce"
+        }
+      ]
+    },
+    {
+      "seq": 29,
+      "field": "body",
+      "substitutions": [
+        {
+          "from": "If",
+          "to": "Yf"
+        },
+        {
+          "from": "ordinance",
+          "to": "ordynaunce"
+        },
+        {
+          "from": "then",
+          "to": "thenne"
+        },
+        {
+          "from": "substance",
+          "to": "substaunce"
+        },
+        {
+          "from": "which",
+          "to": "whiche"
+        },
+        {
+          "from": "which",
+          "to": "whiche"
+        },
+        {
+          "from": "Therefore",
+          "to": "Therfore"
+        },
+        {
+          "from": "ordinance",
+          "to": "ordynaunce"
+        }
+      ]
+    },
+    {
+      "seq": 30,
+      "field": "body",
+      "substitutions": [
+        {
+          "from": "ordinance",
+          "to": "ordynaunce"
+        },
+        {
+          "from": "ordinance",
+          "to": "ordynaunce"
+        },
+        {
+          "from": "If",
+          "to": "Yf"
+        },
+        {
+          "from": "ordinance",
+          "to": "ordynaunce"
+        },
+        {
+          "from": "then",
+          "to": "thenne"
+        },
+        {
+          "from": "ordinance",
+          "to": "ordynaunce"
+        }
+      ]
+    },
+    {
+      "seq": 31,
+      "field": "body",
+      "substitutions": [
+        {
+          "from": "If",
+          "to": "Yf"
+        },
+        {
+          "from": "if",
+          "to": "yf"
+        },
+        {
+          "from": "ordinance",
+          "to": "ordynaunce"
+        },
+        {
+          "from": "If",
+          "to": "Yf"
+        },
+        {
+          "from": "thereof",
+          "to": "therof"
+        },
+        {
+          "from": "shall",
+          "to": "shal"
+        }
+      ]
+    },
+    {
+      "seq": 32,
+      "field": "body",
+      "substitutions": [
+        {
+          "from": "ordinance",
+          "to": "ordynaunce"
+        },
+        {
+          "from": "shall",
+          "to": "shal"
+        }
+      ]
+    }
+  ],
+  "comparison_policy": "P004 canonical; P012/P021/P026 synchronized; original comparison recoverable at source commit.",
+  "scope": "Canonical historical title, claim, body; modern glosses unchanged. Captions and lexicon pending next batch."
+}

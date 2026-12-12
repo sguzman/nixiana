@@ -4,13 +4,13 @@ First-pass manuscript; P026 retained unchanged. Technical source leads for GC an
 
 ## Proposition 25 — Of Werkes Had and Werkes to Be Had
 
-*The descripcion of a werke is not the havynge thereof.*
+*The descripcion of a werke is not the havynge therof.*
 
-Let a fruyt A be sought. If A be duly had in the Store, it may serve according to its office. If A be not had, enquire whether it may be brought from another Store, or made according to a descripcion that may be performed.
+Let a fruyt A be sought. Yf A be duly had in the Store, it may serve according to its office. Yf A be not had, enquire whether it may be brought from another Store, or made according to a descripcion that may be performed.
 
-But the name or marke of A alone bringeth not A into the Store. If neither a copye admitted nor a sufficient maner of makyng may be had, the seeking may come to nought.
+But the name or marke of A alone bringeth not A into the Store. Yf neither a copye admitted nor a sufficient maner of makyng may be had, the seeking may come to nought.
 
-Distinguish therefore the werke had, the werke yet to be had by a possible way, and the werke for which no such way is presently knowen.
+Distinguish therfore the werke had, the werke yet to be had by a possible way, and the werke for whiche no such way is presently knowen.
 
 **Modern gloss:** A valid local object, an absent but potentially obtainable object, and an absent object without a known usable realization route are distinct states. A store path alone need not identify a buildable derivation. Availability depends on current store, inputs, configured substituters, and policy.
 
@@ -22,11 +22,11 @@ Sources: N02, N03, N08.
 
 *A werke that is already made and may lawfully be had nedeth not to be made of newe.*
 
-Let the fruyt appointed in a descripcion be sought in the Store. If it be there and be duly received, there is no nede of newe makyng.
+Let the fruyt appointed in a descripcion be sought in the Store. Yf it be there and be duly received, there is no nede of newe makyng.
 
-And if it be not there, but may be had from another Store whiche is admitted, let it be brought thens with the werkes requysyte by its tokens. It must be received according to the rules of testimony and examination.
+And yf it be not there, but may be had from another Store whiche is admitted, let it be brought thens with the werkes requysyte by its tokens. It must be received according to the rules of testimony and examination.
 
-If no such werke may be had, the maker may do the makyng according to the descripcion, if the thynges requysyte and the instruments be had. But neither way is assured in all cases. In the figure folowyng these wayes lede unto the Store, and the failure of either is possible.
+Yf no such werke may be had, the maker may do the makyng according to the descripcion, yf the thynges requysyte and the instruments be had. But neither way is assured in all cases. In the figure folowyng these wayes lede unto the Store, and the failure of either is possible.
 
 **Modern gloss:** Reuse a valid available output. When permitted and enabled, obtain the needed object and its reference closure from a configured substituter subject to acceptance policy. When no substitute can be obtained, building is a possible route if a suitable derivation, inputs, builder and configuration are available; failures can prevent realization. A request for an unknown path with no substitute and no derivation cannot generally be built. Do not suggest every failed download automatically falls back; trust exceptions and fallback policy belong to later discussion.
 
@@ -36,11 +36,11 @@ Sources: N02, N03, N05, N08.
 
 ## Proposition 27 — Of the Testimony of Distant Stores
 
-*A werke brought from without must be received according to the ordinance of testimony.*
+*A werke brought from without must be received according to the ordynaunce of testimony.*
 
-Let a werke be offered from a distant Store under a certeyn marke. Before its admission let the testimony appointed by the receiver be examined, and let the substance received be examined according to the measure requysyte.
+Let a werke be offered from a distant Store under a certeyn marke. Before its admission let the testimony appointed by the receiver be examined, and let the substaunce received be examined according to the measure requysyte.
 
-A seal of one whose testimony is not admitted sufficeth not merely because it is a seal. And where another maner of examination is permitted by the ordinance, let that maner be distinguished from testimony by seal.
+A seal of one whose testimony is not admitted sufficeth not merely because it is a seal. And where another maner of examination is permitted by the ordynaunce, let that maner be distinguished from testimony by seal.
 
 The admission of a werke after these rules is not a judgement that every office performed by it is good, nor that its maker hath wrought without fault.
 
@@ -54,9 +54,9 @@ Sources: N08, N03.
 
 *The kepyng of one werke may require the kepyng of alle the werkes within its compasse.*
 
-Let a token of kepyng be set upon A according to the ordinance of the Store. Let A have a token of B, and B a token of C.
+Let a token of kepyng be set upon A according to the ordynaunce of the Store. Let A have a token of B, and B a token of C.
 
-In reckenyng what must abide by reason of this token of kepyng, begynne with A and folowe the tokens of the werkes. Thus ben A, B, and C reckened togeder. If another token of kepyng lede unto B, reckon B and C not twyes.
+In reckenyng what must abide by reason of this token of kepyng, begynne with A and folowe the tokens of the werkes. Thus ben A, B, and C reckened togeder. Yf another token of kepyng lede unto B, reckon B and C not twyes.
 
 The first token of kepyng is to be distinguished from the tokens within the werkes, for it appointeth a begynnyng of the reckenyng.
 
@@ -68,13 +68,13 @@ Sources: N03, N15.
 
 ## Proposition 29 — Of the Purgation of Werkes Unkept
 
-*That which is not kept by the ordinance of preservation may be taken away from the Store.*
+*That whiche is not kept by the ordynaunce of preservation may be taken away from the Store.*
 
 Let A be kept by a token of kepyng, and let it have a token of B. Let D be another werke, having no way unto it from any token of kepyng in this ensample.
 
-If the ordinance appoint no other cause for the kepyng of D, then may D be taken away, while A and B abide. The taking away of D is not an alteration of the substance of A or B.
+Yf the ordynaunce appoint no other cause for the kepyng of D, thenne may D be taken away, while A and B abide. The taking away of D is not an alteration of the substaunce of A or B.
 
-Yet that which seemeth unkept unto one man may be kept by a token which he hath not considered. Therefore the true reckenyng must be made according to the whole ordinance of the Store.
+Yet that whiche seemeth unkept unto one man may be kept by a token whiche he hath not considered. Therfore the true reckenyng must be made according to the whole ordynaunce of the Store.
 
 **Modern gloss:** Normal garbage collection can remove unreachable store objects, subject to all live roots, temporary roots, and retention policy. Unreachable does not imply immediate deletion. The example abstracts over special keep-outputs/keep-derivations settings. No destructive commands provided.
 
@@ -86,9 +86,9 @@ Sources: N03, N15.
 
 *By kepyng diverse former ordinaunces may diverse former werkes be preserved.*
 
-Let a former ordinance appoint A for an office, and a later ordinance appoint B. Let A and B each have a token of C. If the tokens of kepyng appointed for either ordinance abide, then may A and B and their comyn werke C be kept.
+Let a former ordynaunce appoint A for an office, and a later ordynaunce appoint B. Let A and B each have a token of C. Yf the tokens of kepyng appointed for either ordynaunce abide, thenne may A and B and their comyn werke C be kept.
 
-The appointment of B for the present office doth not of itself require that A be taken away. Yet the former ordinance must be kept in such wise as the rules of preservation allow.
+The appointment of B for the present office doth not of itself require that A be taken away. Yet the former ordynaunce must be kept in such wise as the rules of preservation allow.
 
 The mere remembrance of an olde name sufficeth not for the kepyng of the werke named thereby.
 
@@ -102,9 +102,9 @@ Sources: N15, N16.
 
 *A former werke duly kept may serve agayne without newe makyng.*
 
-Let A have served aforetyme in an office, and let B now serve therein. If A and the werkes within its compasse be yet duly had, and if the ordinance of the office suffer the former appointment, A may serve agayne.
+Let A have served aforetyme in an office, and let B now serve therein. Yf A and the werkes within its compasse be yet duly had, and yf the ordynaunce of the office suffer the former appointment, A may serve agayne.
 
-If A hath been taken away, it may be sought anew by the wayes declared afore. Yet it is not assured that a copye thereof may be had, nor that another makyng shall give the very same fruyt.
+Yf A hath been taken away, it may be sought anew by the wayes declared afore. Yet it is not assured that a copye therof may be had, nor that another makyng shal give the very same fruyt.
 
 Neither doth the retourne unto A of itself restore alle other thynges that were changed without the Store.
 
@@ -120,11 +120,11 @@ Sources: N02, N15, N16.
 
 First consider the descripcion and the thynges requysyte. Consider next how the fruyt may be had, whether it be founde in the Store, brought from another Store by an admitted way, or made by a maker having sufficient instruments.
 
-When the werke is had, consider its tokens and its compasse. By the tokens of kepyng may certain werkes abide, and others may be taken away according to the ordinance. The werkes kept may serve diverse offices and diverse tymes.
+When the werke is had, consider its tokens and its compasse. By the tokens of kepyng may certain werkes abide, and others may be taken away according to the ordynaunce. The werkes kept may serve diverse offices and diverse tymes.
 
 In alle these thynges let the accorde of a fruyt be examined by its appointed measure. Neither the constancy of a name, nor the fixyng of one copye, nor the admission of a werke, is alone a surety of alle the accorde desired.
 
-Thus endeth this volume of the first groundes of the art; the particular maners of writing, makyng and ordering shall be declared in their owne places.
+Thus endeth this volume of the first groundes of the art; the particular maners of writing, makyng and ordering shal be declared in their owne places.
 
 **Modern gloss:** Synthesis of distinct specification, realization, reference closure, retention, selection and reproducibility concepts. Closing formula is a provisional editorial choice. No new guarantee or scheduler sequence asserted. Later volumes remain parked.
 

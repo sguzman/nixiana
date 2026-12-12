@@ -6,9 +6,9 @@ Version 0.2.0. Eight propositions, original pilot prose; neither historical-lang
 
 *The descripcion of a werke and the makyng therof ben diverse thynges.*
 
-Let a maker have a descripcion in which the thynges requysyte and the maner of makyng ben declared. Though this descripcion be written and kept, the fruyt thereof is not therfore made.
+Let a maker have a descripcion in whiche the thynges requysyte and the maner of makyng ben declared. Though this descripcion be written and kept, the fruyt therof is not therfore made.
 
-Behold A, which betokeneth the descripcion, and B, the werke made. The former appointeth a makyng; the latter is that which may be had when the makyng is done. Nor is the mere presence of A a surety that B shall be had.
+Behold A, whiche betokeneth the descripcion, and B, the werke made. The former appointeth a makyng; the latter is that whiche may be had when the makyng is done. Nor is the mere presence of A a surety that B shal be had.
 
 **Modern gloss:** A build specification can exist without successful execution or available outputs. The diagram illustrates the distinction, not a guarantee that a particular build succeeds.
 
@@ -18,9 +18,9 @@ Technical sources: N01, N02.
 
 ## Proposition 2 — Of the Store and the Werkes Therin
 
-*The Store holdeth werkes, and the tokens by which they referre unto other werkes.*
+*The Store holdeth werkes, and the tokens by whiche they referre unto other werkes.*
 
-Each werke hath its own substance and its tokens. Let A be a werke in which is a token of B. Then must B also be had in the same Store, according to the ordinance thereof.
+Each werke hath its owne substaunce and its tokens. Let A be a werke in whiche is a token of B. Thenne must B also be had in the same Store, according to the ordynaunce therof.
 
 A Store is not only the place wherein things lie, but the collection of the werkes with their tokens. Two Stores may differ in the multitude of their werkes.
 
@@ -32,13 +32,13 @@ Technical sources: N03.
 
 ## Proposition 3 — Of the Marke of a Werke
 
-*The marke by which a werke is knowen is not in every case taken from the substance of the werke alone.*
+*The marke by whiche a werke is knowen is not in every case taken from the substaunce of the werke alone.*
 
 Unto a werke is assigned a marke, together with a name. By that marke and name may the werke be sought in its Store.
 
-In one maner the marke is reckened according to the descripcion of the makyng; in another maner the substance of the werke entereth into the reckenyng. Yet the other conditions of the Store must be regarded.
+In one maner the marke is reckened according to the descripcion of the makyng; in another maner the substaunce of the werke entereth into the reckenyng. Yet the other conditions of the Store must be regarded.
 
-Wherefore let no man take every marke for a reckenyng of the substance alone.
+Wherefore let no man take every marke for a reckenyng of the substaunce alone.
 
 **Modern gloss:** Store paths are opaque identifiers with a digest and readable name; addressing rules differ. Ordinary input-addressed derivation output paths derive from build specification rather than output bytes, while content-addressed methods incorporate content information; store directory and other metadata can matter. This introductory contrast is not a formula for computing digests.
 
@@ -50,11 +50,11 @@ Technical sources: N01, N03, N09.
 
 *A descripcion of a werke is not the werke that cometh therof.*
 
-In the descripcion ben declared the thynges requysyte, the maker, and the fruytes that ought to be made. Let the copye and the other thynges requysyte be had; then may the maker do the makyng according to the descripcion. The fruyt, whan it is received into the Store, is a werke distinct from the descripcion.
+In the descripcion ben declared the thynges requysyte, the maker, and the fruytes that ought to be made. Let the copye and the other thynges requysyte be had; thenne may the maker do the makyng according to the descripcion. The fruyt, whan it is received into the Store, is a werke distinct from the descripcion.
 
-Behold the figure folowyng. The descripcion may be had before the fruyt be made. Also a fruyt already made may be had from another Store, as shall be shewed in the fourth book.
+Behold the figure folowyng. The descripcion may be had before the fruyt be made. Also a fruyt already made may be had from another Store, as shal be shewed in the fourth book.
 
-Yet of one descripcion it foloweth not of necessite that alle makynges shall be of one accorde.
+Yet of one descripcion it foloweth not of necessite that alle makynges shal be of one accorde.
 
 **Modern gloss:** A derivation specifies an executable, system, declared inputs and expected outputs. A stored derivation and its output objects are distinct. Realization can use existing objects or substitution rather than execute the builder. A specification alone does not imply deterministic output.
 
@@ -68,7 +68,7 @@ Technical sources: N01, N02, N03.
 
 Let the maker be charged by one descripcion to make two fruytes, A and B. These ben named severally in the descripcion, so that the one may be sought without confounding its name with the other.
 
-If A hath a token of B, then B must also be had in the Store with A. But if A hath no such token, it foloweth not merely of their common makyng that B must abide with A.
+Yf A hath a token of B, thenne B must also be had in the Store with A. But yf A hath no such token, it foloweth not merely of their common makyng that B must abide with A.
 
 Thus the several fruytes of one makyng may have diverse tokens and diverse uses, though they come of one descripcion.
 
@@ -82,9 +82,9 @@ Technical sources: N01, N03, N02.
 
 *A werke duly received into the Store ought not to be altered under its olde marke.*
 
-Let A be a werke received into the Store. If another substance be desired, let another werke be provided according to the rules of the Store, rather than change that which is already received under the marke of A.
+Let A be a werke received into the Store. Yf another substaunce be desired, let another werke be provided according to the rules of the Store, rather than change that whiche is already received under the marke of A.
 
-This ordinance is not a promise that the werke shall abide for ever. A werke may be taken away when it is no longer kept by the ordinance of preservation; but taking away is not the same thing as altering its substance while it abideth.
+This ordynaunce is not a promise that the werke shal abide for ever. A werke may be taken away when it is no longer kept by the ordynaunce of preservation; but taking away is not the same thing as altering its substaunce while it abideth.
 
 Wherefore distinguish the constancy of a werke from the length of its abiding.
 
@@ -100,9 +100,9 @@ Technical sources: N03, N09, N02.
 
 Let A and B be two werkes of like name, but of diverse markes. For that the whole marke of A differeth from the whole marke of B, each may have its owne place in the Store.
 
-And let C bear a token of A, and D a token of B. Then may C and D be served by their several werkes, so that the receiving of B need not undo the service of A.
+And let C bear a token of A, and D a token of B. Thenne may C and D be served by their several werkes, so that the receiving of B need not undo the service of A.
 
-Yet it is one thing to have both werkes in the Store, and another to appoint which of them shall be used in a certain office.
+Yet it is one thing to have both werkes in the Store, and another to appoint whiche of them shal be used in a certain office.
 
 **Modern gloss:** Distinct valid store paths can coexist, including versions with the same readable name and different digest. Different dependents can refer to their intended versions. Coexistence does not automatically select one for the user's PATH, activation, or other runtime resolution; retention depends on roots and references. No guarantee of collision-free hashes or universal side-by-side compatibility.
 
@@ -114,11 +114,11 @@ Technical sources: N03, N09, N05.
 
 *To knowe the descripcion, to have the fruyt, and to use the fruyt ben three diverse actes.*
 
-First may the descripcion be gathered by the reckenyng and exposition of the writing of Nix. Then may the fruyt appointed therein be sought, whether it be already had, brought from another Store, or made by the maker.
+First may the descripcion be gathered by the reckenyng and exposition of the writing of Nix. Thenne may the fruyt appointed therein be sought, whether it be already had, brought from another Store, or made by the maker.
 
-Afterward may the werke so had be used for the office unto which it is appointed. A descripcion may be knowen and yet its fruyt not had; and a fruyt may be had and yet not used.
+Afterward may the werke so had be used for the office unto whiche it is appointed. A descripcion may be knowen and yet its fruyt not had; and a fruyt may be had and yet not used.
 
-These actes ben distinguished here for the clearer understanding of the art; they are not an ordinance that every course of work must be divided in three wholly severed partes.
+These actes ben distinguished here for the clearer understanding of the art; they are not an ordynaunce that every cours of work must be divided in three wholly severed partes.
 
 **Modern gloss:** The Nix derivation builtin returns an attribute set and creates a stored derivation as a side effect of evaluation; realization makes requested outputs available if possible; use is a separate operation. Not every expression yields a derivation. Evaluation can itself cause realization (import-from-derivation) and other store effects in permitted contexts, so this is a conceptual distinction rather than an absolute chronological separation. Details deferred to Volume II.
 

@@ -15,7 +15,7 @@
       "book": 2,
       "title": "Of Alle Thynges Requysyte",
       "claim": "A thyng requysyte unto a thyng requysyte may also be requysyte unto the first werke.",
-      "body": "Let A be a werke for whose makyng B and C ben requysyte; and let D be requysyte unto the makyng of B and also of C. Then D is among the thynges requysyte for the makyng of A, though A name it not immediately.\n\nIn the figure folowyng, begynne at A and folowe every line unto the thyng whiche it betokeneth. So shall B, C and D be founde. D is not reckened twyes for that two wayes lede unto it.\n\nThis is said of the thynges requysyte for makyng. The tokens that abide in the werkes made have their owne order; and these two orders ben not of necessite the same.",
+      "body": "Let A be a werke for whose makyng B and C ben requysyte; and let D be requysyte unto the makyng of B and also of C. Thenne D is among the thynges requysyte for the makyng of A, though A name it not immediately.\n\nIn the figure folowyng, begynne at A and folowe every line unto the thyng whiche it betokeneth. So shal B, C and D be founde. D is not reckened twyes for that two wayes lede unto it.\n\nThis is said of the thynges requysyte for makyng. The tokens that abide in the werkes made have their owne order; and these two orders ben not of necessite the same.",
       "gloss": "For the simplified declared build-dependency graph A→B, A→C, B→D, C→D, the strict reachable set from A is {B,C,D}. Counting unique vertices avoids double counting D. A full reflexive reachable set also includes A; we deliberately show proper antecedents. The graph of realized output references differs from the graph of declared build inputs. Not all antecedents need to be built when outputs are available.",
       "sources": [
         "N01",
@@ -85,9 +85,9 @@
       "id": "V01-B03-P021",
       "seq": 21,
       "book": 3,
-      "title": "Of the Course and the Fixyng of the Copye",
+      "title": "Of the Cours and the Fixyng of the Copye",
       "claim": "A name that abideth may signifie a copye that varyeth.",
-      "body": "Let there be a course by which copyes of a werke ben brought at diverse tymes. The name of the course may abide one, though the copye had by it at the first tyme differ from that had afterward.\n\nBut if the copye be fixed by a certeyn marke of its identite, then is not every newe copye of that course received in its stede. The marke appointeth whiche copye shall be had, if it may be founde and examined.\n\nYet by the fixyng of the copye alone is not the accorde of alle fruytes assured. The other thynges requysyte and the maner of makyng must also be considered.",
+      "body": "Let there be a cours by whiche copyes of a werke ben brought at diverse tymes. The name of the cours may abide one, though the copye had by it at the first tyme differ from that had afterward.\n\nBut yf the copye be fixed by a certeyn marke of its identite, thenne is not every newe copye of that cours received in its stede. The marke appointeth whiche copye shal be had, yf it may be founde and examined.\n\nYet by the fixyng of the copye alone is not the accorde of alle fruytes assured. The other thynges requysyte and the maner of makyng must also be considered.",
       "gloss": "Channel updates can select new expression snapshots while the channel's name stays unchanged; updating is an explicit operation, not continuous mutation of the local snapshot. Pinning a source identity selects a particular source, subject to availability and integrity checks. Flake lock files pin inputs; they do not guarantee deterministic output. A revision identifier and content hash are distinct, deferred to P022.",
       "sources": [
         "N06",
@@ -153,7 +153,7 @@
       "book": 4,
       "title": "Of Werkes Made and Takynge in Stede",
       "claim": "A werke that is already made and may lawfully be had nedeth not to be made of newe.",
-      "body": "Let the fruyt appointed in a descripcion be sought in the Store. If it be there and be duly received, there is no nede of newe makyng.\n\nAnd if it be not there, but may be had from another Store whiche is admitted, let it be brought thens with the werkes requysyte by its tokens. It must be received according to the rules of testimony and examination.\n\nIf no such werke may be had, the maker may do the makyng according to the descripcion, if the thynges requysyte and the instruments be had. But neither way is assured in all cases. In the figure folowyng these wayes lede unto the Store, and the failure of either is possible.",
+      "body": "Let the fruyt appointed in a descripcion be sought in the Store. Yf it be there and be duly received, there is no nede of newe makyng.\n\nAnd yf it be not there, but may be had from another Store whiche is admitted, let it be brought thens with the werkes requysyte by its tokens. It must be received according to the rules of testimony and examination.\n\nYf no such werke may be had, the maker may do the makyng according to the descripcion, yf the thynges requysyte and the instruments be had. But neither way is assured in all cases. In the figure folowyng these wayes lede unto the Store, and the failure of either is possible.",
       "gloss": "Reuse a valid available output. When permitted and enabled, obtain the needed object and its reference closure from a configured substituter subject to acceptance policy. When no substitute can be obtained, building is a possible route if a suitable derivation, inputs, builder and configuration are available; failures can prevent realization. A request for an unknown path with no substitute and no derivation cannot generally be built. Do not suggest every failed download automatically falls back; trust exceptions and fallback policy belong to later discussion.",
       "sources": [
         "N02",

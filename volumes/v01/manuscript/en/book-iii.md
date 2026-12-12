@@ -6,11 +6,11 @@ Complete first-pass draft. P021 retained verbatim from the comparison proof. See
 
 *Not every thyng that hath power upon a makyng is for that cause named in the descripcion.*
 
-Let the maker be charged with a descripcion naming A and B as thynges requysyte. Yet suppose he take also a measure C from without, of which the descripcion maketh no mention.
+Let the maker be charged with a descripcion naming A and B as thynges requysyte. Yet suppose he take also a measure C from without, of whiche the descripcion maketh no mention.
 
-If C vary, the fruyt may vary, though A and B abide the same. It sufficeth not to shewe the accorde of the thynges named if other thynges have power upon the makyng.
+Yf C vary, the fruyt may vary, though A and B abide the same. It sufficeth not to shewe the accorde of the thynges named yf other thynges have power upon the makyng.
 
-Wherefore let the thynges of which the fruyt dependeth be declared, and let heed be taken of the thynges without.
+Wherefore let the thynges of whiche the fruyt dependeth be declared, and let heed be taken of the thynges without.
 
 **Modern gloss:** Declared inputs and actual causal influences differ. A build may depend on undeclared host state if accessible. Nix pure evaluation concerns evaluation inputs; build isolation is a separate control. This is a conceptual counterexample, not a claim that every Nix build can access arbitrary host files.
 
@@ -22,11 +22,11 @@ Sources: N01, N08.
 
 *By enclosing the maker may certain thynges without be forbidden unto his labour.*
 
-Let a place be appointed wherein the maker shall labour, and let the thynges named in his descripcion be delivered unto him. Let other thynges be withheld save those which the ordinance of the place permitteth.
+Let a place be appointed wherein the maker shal labour, and let the thynges named in his descripcion be delivered unto him. Let other thynges be withheld save those whiche the ordynaunce of the place permitteth.
 
-Thus may the maker be kept from taking a measure from every place at his pleasure. Yet the ordinance of the enclosure may differ, and the enclosure itself doth not appoint every act of the maker.
+Thus may the maker be kept from taking a measure from every place at his pleasure. Yet the ordynaunce of the enclosure may differ, and the enclosure itself doth not appoint every act of the maker.
 
-Wherefore the enclosure is an instrument for restraynyng certain influences, and not a surety that every fruyt shall accorde.
+Wherefore the enclosure is an instrument for restraynyng certain influences, and not a surety that every fruyt shal accorde.
 
 **Modern gloss:** Nix sandboxing restricts access to the normal filesystem and other resources under configured rules. Linux and macOS differ; sandbox modes, explicitly allowed paths, and fixed-output derivation network exceptions matter. Sandboxing and pure evaluation are distinct. Isolation does not ensure deterministic output.
 
@@ -40,7 +40,7 @@ Sources: N08.
 
 Let two makers labour according to one descripcion and with like thynges requysyte. Suppose the first set within his fruyt the houre of his labour, and the seconde do likewise at another houre.
 
-If those houres differ and their tokens be retained in the fruytes, then shall the fruytes differ in those tokens. The like may come of a choice made by lotte, if the diverse choices be suffered to alter the fruyt.
+Yf those houres differ and their tokens be retained in the fruytes, thenne shal the fruytes differ in those tokens. The like may come of a choice made by lotte, yf the diverse choices be suffered to alter the fruyt.
 
 This sheweth that the constancy of a descripcion is not alone the constancy of its fruyt.
 
@@ -54,9 +54,9 @@ Sources: N08, N13.
 
 *Two fruytes may be called accordant according to a measure declared before their comparison.*
 
-Let two fruytes A and B be brought unto examination. Appoint first what shall be compared, whether their whole substance after one maner of reckenyng, or only some office that they both performe.
+Let two fruytes A and B be brought unto examination. Appoint first what shal be compared, whether their whole substaunce after one maner of reckenyng, or only some office that they both performe.
 
-If the whole substance so reckened agree, then may they be called accordant after that measure. If only their office agree, it foloweth not that their whole substance agree also.
+Yf the whole substaunce so reckened agree, thenne may they be called accordant after that measure. Yf only their office agree, it foloweth not that their whole substaunce agree also.
 
 Let the measure be the same in either examination. And let the accorde of these two fruytes not be taken for an accorde of alle fruytes that ever may be made.
 
@@ -66,13 +66,13 @@ Let the measure be the same in either examination. And let the accorde of these 
 
 Sources: N03, N13.
 
-## Proposition 21 — Of the Course and the Fixyng of the Copye
+## Proposition 21 — Of the Cours and the Fixyng of the Copye
 
 *A name that abideth may signifie a copye that varyeth.*
 
-Let there be a course by which copyes of a werke ben brought at diverse tymes. The name of the course may abide one, though the copye had by it at the first tyme differ from that had afterward.
+Let there be a cours by whiche copyes of a werke ben brought at diverse tymes. The name of the cours may abide one, though the copye had by it at the first tyme differ from that had afterward.
 
-But if the copye be fixed by a certeyn marke of its identite, then is not every newe copye of that course received in its stede. The marke appointeth whiche copye shall be had, if it may be founde and examined.
+But yf the copye be fixed by a certeyn marke of its identite, thenne is not every newe copye of that cours received in its stede. The marke appointeth whiche copye shal be had, yf it may be founde and examined.
 
 Yet by the fixyng of the copye alone is not the accorde of alle fruytes assured. The other thynges requysyte and the maner of makyng must also be considered.
 
@@ -86,11 +86,11 @@ Sources: N06, N07, N02.
 
 *The marke of a revision and the marke reckened of the copye ben to be distinguished.*
 
-Let a copye A be appointed by a certeyn revision in the register of its makyng. By that marke may the revision be sought. And let another marke be reckened of the substance of the copye after an appointed maner.
+Let a copye A be appointed by a certeyn revision in the register of its makyng. By that marke may the revision be sought. And let another marke be reckened of the substaunce of the copye after an appointed maner.
 
 The first marke nameth the revision in its register; the seconde serveth to examine the copye so received. The reckenyng of the one is not of necessite the reckenyng of the other.
 
-If the copye received agree not with the marke appointed for its substance, let it not be taken for the copye thus appointed. Yet by a marke alone is the havynge of a copye not assured.
+Yf the copye received agree not with the marke appointed for its substaunce, let it not be taken for the copye thus appointed. Yet by a marke alone is the havynge of a copye not assured.
 
 **Modern gloss:** For a Git flake input, rev identifies a repository commit; narHash is SHA-256 over NAR serialization of the fetched source tree. These are different hash domains; a Git commit hash is not itself a NAR hash. Other fetcher types may lack a revision. The lock identifies and checks expected content, subject to availability and the integrity of the expected digest. Not all source pinning mechanisms are flakes.
 
@@ -102,11 +102,11 @@ Sources: N14.
 
 *By the fixyng of one copye is not the constancy of alle the fruytes assured.*
 
-Let A be a copye fixed by its marke, and let the maker also require B and C. If B or C be received under a variable name, the fixyng of A restrayneth not their variation.
+Let A be a copye fixed by its marke, and let the maker also require B and C. Yf B or C be received under a variable name, the fixyng of A restrayneth not their variation.
 
 And though alle these copyes abide, consider also the instruments, the maner of makyng, and the thynges without that may yet have power upon the fruyt. The fixyng of a copye is one provision among diverse provisions.
 
-Wherefore let not the accorde of the named copyes be taken for an accorde of fruytes before the fruytes have been examined, or some sufficient reason thereof shewed.
+Wherefore let not the accorde of the named copyes be taken for an accorde of fruytes before the fruytes have been examined, or some sufficient reason therof shewed.
 
 **Modern gloss:** Locking direct and transitive flake inputs constrains source identity, not all parameters: root source, platform, selected derivation, toolchain, accessible external state and nondeterministic processes can matter. A complete lock is not proof of reproducibility, and matching outputs require a specified comparison. Distinguish source availability from source identity.
 
@@ -120,9 +120,9 @@ Sources: N08, N14, N13.
 
 Let A be a fruyt duly had of a certeyn descripcion. Let another makyng be attempted according to that descripcion, and let its fruyt B be examined against A by one appointed measure.
 
-If A and B differ after that measure, then have we founde a difference in these two makynges. If they agree, we have founde their accorde in this examination, but not thereby the accorde of every makyng that may be done afterward.
+Yf A and B differ after that measure, thenne have we founde a difference in these two makynges. Yf they agree, we have founde their accorde in this examination, but not thereby the accorde of every makyng that may be done afterward.
 
-And if the seconde makyng faile, let that failure be declared apart from an accorde or a difference of two fruytes. The examination hath its owne conditions.
+And yf the seconde makyng faile, let that failure be declared apart from an accorde or a difference of two fruytes. The examination hath its owne conditions.
 
 **Modern gloss:** Nix 2.31.6 documents spot-checking an already built derivation with --check, and an optional diff-hook invoked after a difference is detected. The check requires existing valid outputs. Match, mismatch and failure to complete are distinct outcomes; a finite set of successful checks cannot establish universal determinism. No runtime experiment performed for this proposition.
 

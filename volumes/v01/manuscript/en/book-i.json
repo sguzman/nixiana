@@ -8,7 +8,7 @@
       "seq": 1,
       "title": "Of Werkes and Their Descripcions",
       "claim": "The descripcion of a werke and the makyng therof ben diverse thynges.",
-      "body": "Let a maker have a descripcion in which the thynges requysyte and the maner of makyng ben declared. Though this descripcion be written and kept, the fruyt thereof is not therfore made.\n\nBehold A, which betokeneth the descripcion, and B, the werke made. The former appointeth a makyng; the latter is that which may be had when the makyng is done. Nor is the mere presence of A a surety that B shall be had.",
+      "body": "Let a maker have a descripcion in whiche the thynges requysyte and the maner of makyng ben declared. Though this descripcion be written and kept, the fruyt therof is not therfore made.\n\nBehold A, whiche betokeneth the descripcion, and B, the werke made. The former appointeth a makyng; the latter is that whiche may be had when the makyng is done. Nor is the mere presence of A a surety that B shal be had.",
       "gloss": "A build specification can exist without successful execution or available outputs. The diagram illustrates the distinction, not a guarantee that a particular build succeeds.",
       "sources": [
         "N01",
@@ -21,8 +21,8 @@
       "id": "V01-B01-P002",
       "seq": 2,
       "title": "Of the Store and the Werkes Therin",
-      "claim": "The Store holdeth werkes, and the tokens by which they referre unto other werkes.",
-      "body": "Each werke hath its own substance and its tokens. Let A be a werke in which is a token of B. Then must B also be had in the same Store, according to the ordinance thereof.\n\nA Store is not only the place wherein things lie, but the collection of the werkes with their tokens. Two Stores may differ in the multitude of their werkes.",
+      "claim": "The Store holdeth werkes, and the tokens by whiche they referre unto other werkes.",
+      "body": "Each werke hath its owne substaunce and its tokens. Let A be a werke in whiche is a token of B. Thenne must B also be had in the same Store, according to the ordynaunce therof.\n\nA Store is not only the place wherein things lie, but the collection of the werkes with their tokens. Two Stores may differ in the multitude of their werkes.",
       "gloss": "A store object combines filesystem data with recorded references. A valid store is closed under these references; storage may be implemented differently from an ordinary local directory. Store membership can change. A reference need not be a build dependency.",
       "sources": [
         "N03"
@@ -34,8 +34,8 @@
       "id": "V01-B01-P003",
       "seq": 3,
       "title": "Of the Marke of a Werke",
-      "claim": "The marke by which a werke is knowen is not in every case taken from the substance of the werke alone.",
-      "body": "Unto a werke is assigned a marke, together with a name. By that marke and name may the werke be sought in its Store.\n\nIn one maner the marke is reckened according to the descripcion of the makyng; in another maner the substance of the werke entereth into the reckenyng. Yet the other conditions of the Store must be regarded.\n\nWherefore let no man take every marke for a reckenyng of the substance alone.",
+      "claim": "The marke by whiche a werke is knowen is not in every case taken from the substaunce of the werke alone.",
+      "body": "Unto a werke is assigned a marke, together with a name. By that marke and name may the werke be sought in its Store.\n\nIn one maner the marke is reckened according to the descripcion of the makyng; in another maner the substaunce of the werke entereth into the reckenyng. Yet the other conditions of the Store must be regarded.\n\nWherefore let no man take every marke for a reckenyng of the substaunce alone.",
       "gloss": "Store paths are opaque identifiers with a digest and readable name; addressing rules differ. Ordinary input-addressed derivation output paths derive from build specification rather than output bytes, while content-addressed methods incorporate content information; store directory and other metadata can matter. This introductory contrast is not a formula for computing digests.",
       "sources": [
         "N01",
@@ -50,7 +50,7 @@
       "seq": 4,
       "title": "Of the Descripcion and the Store",
       "claim": "A descripcion of a werke is not the werke that cometh therof.",
-      "body": "In the descripcion ben declared the thynges requysyte, the maker, and the fruytes that ought to be made. Let the copye and the other thynges requysyte be had; then may the maker do the makyng according to the descripcion. The fruyt, whan it is received into the Store, is a werke distinct from the descripcion.\n\nBehold the figure folowyng. The descripcion may be had before the fruyt be made. Also a fruyt already made may be had from another Store, as shall be shewed in the fourth book.\n\nYet of one descripcion it foloweth not of necessite that alle makynges shall be of one accorde.",
+      "body": "In the descripcion ben declared the thynges requysyte, the maker, and the fruytes that ought to be made. Let the copye and the other thynges requysyte be had; thenne may the maker do the makyng according to the descripcion. The fruyt, whan it is received into the Store, is a werke distinct from the descripcion.\n\nBehold the figure folowyng. The descripcion may be had before the fruyt be made. Also a fruyt already made may be had from another Store, as shal be shewed in the fourth book.\n\nYet of one descripcion it foloweth not of necessite that alle makynges shal be of one accorde.",
       "gloss": "A derivation specifies an executable, system, declared inputs and expected outputs. A stored derivation and its output objects are distinct. Realization can use existing objects or substitution rather than execute the builder. A specification alone does not imply deterministic output.",
       "sources": [
         "N01",
@@ -119,7 +119,7 @@
       "seq": 5,
       "title": "Of the Several Fruytes of One Makyng",
       "claim": "One descripcion may appoint more fruytes than one, and every fruyt may have its owne marke.",
-      "body": "Let the maker be charged by one descripcion to make two fruytes, A and B. These ben named severally in the descripcion, so that the one may be sought without confounding its name with the other.\n\nIf A hath a token of B, then B must also be had in the Store with A. But if A hath no such token, it foloweth not merely of their common makyng that B must abide with A.\n\nThus the several fruytes of one makyng may have diverse tokens and diverse uses, though they come of one descripcion.",
+      "body": "Let the maker be charged by one descripcion to make two fruytes, A and B. These ben named severally in the descripcion, so that the one may be sought without confounding its name with the other.\n\nYf A hath a token of B, thenne B must also be had in the Store with A. But yf A hath no such token, it foloweth not merely of their common makyng that B must abide with A.\n\nThus the several fruytes of one makyng may have diverse tokens and diverse uses, though they come of one descripcion.",
       "gloss": "A derivation can declare several named outputs. Output names identify outputs within the derivation; realized output objects have store paths. Their store-reference closures are determined by recorded references, not simply common origin. A build may produce multiple outputs even when only one is requested. Do not imply every output is separately built or that absence of a direct reference excludes an indirect reference.",
       "sources": [
         "N01",
@@ -134,7 +134,7 @@
       "seq": 6,
       "title": "Of the Constancy of Werkes in the Store",
       "claim": "A werke duly received into the Store ought not to be altered under its olde marke.",
-      "body": "Let A be a werke received into the Store. If another substance be desired, let another werke be provided according to the rules of the Store, rather than change that which is already received under the marke of A.\n\nThis ordinance is not a promise that the werke shall abide for ever. A werke may be taken away when it is no longer kept by the ordinance of preservation; but taking away is not the same thing as altering its substance while it abideth.\n\nWherefore distinguish the constancy of a werke from the length of its abiding.",
+      "body": "Let A be a werke received into the Store. Yf another substaunce be desired, let another werke be provided according to the rules of the Store, rather than change that whiche is already received under the marke of A.\n\nThis ordynaunce is not a promise that the werke shal abide for ever. A werke may be taken away when it is no longer kept by the ordynaunce of preservation; but taking away is not the same thing as altering its substaunce while it abideth.\n\nWherefore distinguish the constancy of a werke from the length of its abiding.",
       "gloss": "Registered valid store objects are treated as immutable. Modification in place violates the store model; a changed build normally yields a different object/path under applicable addressing rules, but an input-addressed nondeterministic rebuild may conflict with the same expected path. Immutability is not indefinite retention. Garbage collection can remove unreachable objects; repair/re-registration details are outside this proposition.",
       "sources": [
         "N03",
@@ -149,7 +149,7 @@
       "seq": 7,
       "title": "Of Diverse Werkes Abiding Togeder",
       "claim": "Two werkes having diverse markes may abide in one Store without the one putting the other away.",
-      "body": "Let A and B be two werkes of like name, but of diverse markes. For that the whole marke of A differeth from the whole marke of B, each may have its owne place in the Store.\n\nAnd let C bear a token of A, and D a token of B. Then may C and D be served by their several werkes, so that the receiving of B need not undo the service of A.\n\nYet it is one thing to have both werkes in the Store, and another to appoint which of them shall be used in a certain office.",
+      "body": "Let A and B be two werkes of like name, but of diverse markes. For that the whole marke of A differeth from the whole marke of B, each may have its owne place in the Store.\n\nAnd let C bear a token of A, and D a token of B. Thenne may C and D be served by their several werkes, so that the receiving of B need not undo the service of A.\n\nYet it is one thing to have both werkes in the Store, and another to appoint whiche of them shal be used in a certain office.",
       "gloss": "Distinct valid store paths can coexist, including versions with the same readable name and different digest. Different dependents can refer to their intended versions. Coexistence does not automatically select one for the user's PATH, activation, or other runtime resolution; retention depends on roots and references. No guarantee of collision-free hashes or universal side-by-side compatibility.",
       "sources": [
         "N03",
@@ -164,7 +164,7 @@
       "seq": 8,
       "title": "Of the Descripcion, the Fruyt, and the Use",
       "claim": "To knowe the descripcion, to have the fruyt, and to use the fruyt ben three diverse actes.",
-      "body": "First may the descripcion be gathered by the reckenyng and exposition of the writing of Nix. Then may the fruyt appointed therein be sought, whether it be already had, brought from another Store, or made by the maker.\n\nAfterward may the werke so had be used for the office unto which it is appointed. A descripcion may be knowen and yet its fruyt not had; and a fruyt may be had and yet not used.\n\nThese actes ben distinguished here for the clearer understanding of the art; they are not an ordinance that every course of work must be divided in three wholly severed partes.",
+      "body": "First may the descripcion be gathered by the reckenyng and exposition of the writing of Nix. Thenne may the fruyt appointed therein be sought, whether it be already had, brought from another Store, or made by the maker.\n\nAfterward may the werke so had be used for the office unto whiche it is appointed. A descripcion may be knowen and yet its fruyt not had; and a fruyt may be had and yet not used.\n\nThese actes ben distinguished here for the clearer understanding of the art; they are not an ordynaunce that every cours of work must be divided in three wholly severed partes.",
       "gloss": "The Nix derivation builtin returns an attribute set and creates a stored derivation as a side effect of evaluation; realization makes requested outputs available if possible; use is a separate operation. Not every expression yields a derivation. Evaluation can itself cause realization (import-from-derivation) and other store effects in permitted contexts, so this is a conceptual distinction rather than an absolute chronological separation. Details deferred to Volume II.",
       "sources": [
         "N01",
