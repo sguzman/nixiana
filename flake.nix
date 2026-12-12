@@ -41,15 +41,15 @@
           '';
           proof = mkProof {
             name = "nixiana-v01-en-proof";
-            entry = ${self}/editions/en/proof.typ;
-            manifest = ${self}/volumes/v01/proofs/en/drafts.json;
+            entry = "${self}/editions/en/proof.typ";
+            manifest = "${self}/volumes/v01/proofs/en/drafts.json";
             key = "proofs";
             expected = [ 4 12 21 26 ];
           };
           bookI = mkProof {
             name = "nixiana-v01-en-book-i";
-            entry = ${self}/editions/en/book-i.typ;
-            manifest = ${self}/volumes/v01/manuscript/en/book-i.json;
+            entry = "${self}/editions/en/book-i.typ";
+            manifest = "${self}/volumes/v01/manuscript/en/book-i.json";
             key = "propositions";
             expected = [ 1 2 3 4 5 6 7 8 ];
           };
