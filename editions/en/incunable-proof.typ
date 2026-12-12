@@ -6,8 +6,8 @@
 #let keys = (
   "A descripcion. B werke.",
   "A and B in the Store.",
-  "Two maners of markes.",
-  "A copye. B descripcion. C maker. D fruyt.",
+  "I A descripcion, M marke; II B substaunce, N marke. Other condicions also enter.",
+  "A copye. B descripcion. C maker. D fruyt. The way of makyng alone.",
 )
 #for (i, p) in book.propositions.slice(0, 4).enumerate() {
   passage(p, "/typesetting/plates/incunable/en/p00" + str(p.seq) + ".svg", keys.at(i))

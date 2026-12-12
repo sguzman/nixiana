@@ -1,11 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="132" height="108" viewBox="0 0 132 108"><rect x="51" y="6" width="30" height="24" fill="none" stroke="#211C16" stroke-width="1.5"/>
-<text x="66" y="22" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">A</text>
-<rect x="11" y="73" width="29" height="25" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
-<text x="25" y="89" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">B</text>
-<rect x="92" y="73" width="29" height="25" fill="none" stroke="#211C16" stroke-width="1.5"/>
-<text x="106" y="89" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">C</text>
-<path d="M53 30L30.513102286872652 68.67746406657903" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M28 73L32.674370253583135 69.93401521001536L28.35183432016217 67.42091292314271Z" fill="#211C16"/>
-<path d="M79 30L101.48689771312735 68.67746406657903" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M104 73L103.64816567983783 67.42091292314271L99.32562974641687 69.93401521001536Z" fill="#211C16"/>
-<rect x="8" y="6" width="22" height="23" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
-<text x="19" y="43" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">A</text>
-<path d="M30 18L46 18" fill="none" stroke="#211C16" stroke-width="1.5" stroke-dasharray="3 3"/><path d="M51 18L46 15.5L46 20.5Z" fill="#211C16"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="126" viewBox="0 0 132 126">
+<text x="9" y="13" font-family="Libertinus Serif, serif" font-size="13" text-anchor="middle" fill="#211C16">I</text>
+<rect x="48" y="4" width="28" height="22" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<text x="62" y="19" font-family="Libertinus Serif, serif" font-size="13" text-anchor="middle" fill="#211C16">A</text>
+<rect x="22" y="48" width="24" height="22" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
+<text x="34" y="63" font-family="Libertinus Serif, serif" font-size="13" text-anchor="middle" fill="#F7EBD2">B</text>
+<rect x="91" y="48" width="24" height="22" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<text x="103" y="63" font-family="Libertinus Serif, serif" font-size="13" text-anchor="middle" fill="#211C16">C</text>
+<path d="M53 26L37 43" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<path d="M34 48L35 42L40 45Z" fill="#211C16"/>
+<path d="M70 26L100 43" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<path d="M103 48L97 45L102 41Z" fill="#211C16"/>
+<path d="M7 78H125" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<text x="9" y="96" font-family="Libertinus Serif, serif" font-size="13" text-anchor="middle" fill="#211C16">II</text>
+<rect x="23" y="88" width="24" height="22" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
+<text x="35" y="103" font-family="Libertinus Serif, serif" font-size="13" text-anchor="middle" fill="#F7EBD2">A</text>
+<path d="M47 99H85" fill="none" stroke="#211C16" stroke-width="1.5" stroke-dasharray="3 3"/>
+<path d="M90 99L85 96.5L85 101.5Z" fill="#211C16"/>
+<rect x="90" y="88" width="24" height="22" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<text x="102" y="103" font-family="Libertinus Serif, serif" font-size="13" text-anchor="middle" fill="#211C16">A</text>
+</svg>

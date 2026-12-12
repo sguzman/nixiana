@@ -4,8 +4,8 @@
 #let keys = (
   "A descripcion. B werke.",
   "A and B in the Store; the line betokeneth a token.",
-  "Two maners of markes.",
-  "A copye. B descripcion. C maker. D fruyt.",
+  "I A descripcion, M marke; II B substaunce, N marke. Other condicions also enter.",
+  "A copye. B descripcion. C maker. D fruyt. The way of makyng alone.",
   "A and B fruytes; the broken line sheweth a possible token.",
   "A not altered; the broken line beneath sheweth taking away.",
   "C hath A; D hath B.",

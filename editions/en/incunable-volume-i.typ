@@ -2,8 +2,8 @@
 #show: folio
 #let one = json("../../volumes/v01/manuscript/en/book-i.json")
 #let two = json("../../volumes/v01/manuscript/en/book-ii.json")
-#let keys-one = ("A descripcion. B werke.", "A and B in the Store; the line betokeneth a token.", "Two maners of markes.", "A copye. B descripcion. C maker. D fruyt.", "A and B fruytes; the broken line sheweth a possible token.", "A not altered; the broken line beneath sheweth taking away.", "C hath A; D hath B.", "I knowe. II have. III use. Actes distinct.",)
-#let keys-two = ("A requireth B and C.", "Read from left unto right: two orders of makyng; B and C may also be made togeder.", "D serveth unto A and B.", "B, C, and D ben requysyte.", "I whole lines: thynges requysyte. II broken line: token that abideth.", "A, B and C within the compasse; D without.", "B had; C wantynge; A may be brought from another Store.", "A and B have C and D in comyn.",)
+#let keys-one = ("A descripcion. B werke.", "A and B in the Store; the line betokeneth a token.", "I A descripcion, M marke; II B substaunce, N marke. Other condicions also enter.", "A copye. B descripcion. C maker. D fruyt. The way of makyng alone.", "A and B fruytes; the broken line sheweth a possible token.", "A not altered; the broken line beneath sheweth taking away.", "C hath A; D hath B.", "I knowe. II have. III use. Actes distinct.",)
+#let keys-two = ("A requireth B and C.", "Read from left unto right: two orders of makyng; B and C may also be made togeder.", "D serveth unto A and B.", "B, C, and D ben requysyte.", "I whole lines: thynges requysyte. II broken line: token that abideth.", "A, B and C within the compasse; D without.", "I A wantynge; B had; C wantynge. II A may be brought from another Store.", "A and B have C and D in comyn.",)
 #assert.eq(one.propositions.len(), keys-one.len())
 #assert.eq(two.propositions.len(), keys-two.len())
 #incipit()
@@ -19,7 +19,7 @@
   passage(p, "/typesetting/plates/incunable/en/" + stem + str(p.seq) + ".svg", keys-two.at(i))
 }
 #let three = json("../../volumes/v01/manuscript/en/book-iii.json")
-#let keys-three = ("A and B named; C without, yf admitted.", "A and B admitted; C withheld; D yf permitted.", "One descripcion; two houres, diverse fruytes.", "A and B examined by measure M.", "I cours renewed. II copye fixed.", "A the copye; R revision; S marke of substaunce.", "A fixed; B and C may vary; fruytes may differ.", "M the measure; accorde, difference, or failed examination.",)
+#let keys-three = ("A and B named; C without, yf admitted.", "A and B admitted; C withheld; D yf permitted.", "One descripcion; two houres, diverse fruytes.", "A and B examined by measure M.", "I cours renewed. II copye fixed.", "A the copye; R revision; S marke reckened of the copye.", "A fixed; B and C may vary; fruytes may differ.", "M the measure; accorde, difference, or failed examination.",)
 #assert.eq(three.propositions.len(), keys-three.len())
 #pagebreak(weak: true)
 #book-opening("Here begynneth the thirde boke, of purite and accorde.")
@@ -54,6 +54,6 @@
   #v(4pt)
   #image("/typesetting/plates/incunable/en/p032.svg", width: 93mm)
   #v(4pt)
-  #text(size: 8pt)[I B requireth A and C. II The fruyt G had in the Store, made by E if possible, or brought from another Store. III R a token of kepyng; G hath tokens of H and I. IV G, H and I kept; M taken away if unkept. V G and another fruyt G′ examined by N. These figures ben diverse considerations of the art, not an assured order of alle actes.]
+  #text(size: 8pt)[I B requireth A and C. II The fruyt G had in the Store, made by E yf possible, or brought from another Store. III R a token of kepyng; G hath tokens of H and I. IV G, H and I kept; M taken away yf unkept. V G and another fruyt G′ examined by N. These figures ben diverse considerations of the art, not an assured order of alle actes.]
 ]
 ]
