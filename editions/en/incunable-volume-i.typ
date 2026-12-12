@@ -48,11 +48,12 @@
   [#para]
   parbreak()
 }
-#pagebreak(weak: true)
+#page(width: 170mm, height: 235mm, margin: (x: 35mm, top: 14mm, bottom: 20mm), fill: rgb("#F7EBD2"))[
 #align(center)[
   #text(fill: rgb("#A72D21"), size: 13pt)[The figure of the whole art.]
   #v(4pt)
   #image("/typesetting/plates/incunable/en/p032.svg", width: 93mm)
   #v(4pt)
-  #text(size: 8pt)[I Descripcion B with A and C requysyte. II D had, E makyng, F brought, by possible wayes. III G and his tokens H and I, with a token of kepyng. IV K and L kept; M taken away if unkept. V N the examination of fruytes. The lines shewe relations and possible wayes, not an assured order of alle actes.]
+  #text(size: 8pt)[I B requireth A and C. II The fruyt G had in the Store, made by E if possible, or brought from another Store. III R a token of kepyng; G hath tokens of H and I. IV G, H and I kept; M taken away if unkept. V G and another fruyt G′ examined by N. These figures ben diverse considerations of the art, not an assured order of alle actes.]
+]
 ]

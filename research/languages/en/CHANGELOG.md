@@ -8,3 +8,6 @@ Added E11–E21 (ten observed forms/features in edited text, one bibliographic q
 
 ## 0.3.0 — 2026-12-12
 Split build (makyng, E12) from realization (havynge of the werke, constructed candidate, no attestation). 21 candidate entries. No new historical attestations; four proof drafts use the provisional vocabulary and require linguistic review. D019.
+
+## 0.4.0
+Eight manuscript-derived candidate terms: store-reference-closure, gc-root, garbage-collection, profile-generation, rollback, sandbox, revision, content-hash. Existing closure ID retained for proper build antecedents in P012; distinct reflexive store closure in P014. No new historical attestations claimed; all candidates pending verification.

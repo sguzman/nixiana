@@ -24,3 +24,5 @@ All three full-resolution files were recovered and their original bytes hashed; 
 
 ## P05B reference families
 Primary layout/technical: Ratdolt 1482 (L01–L03/L08). Regional composition and type: Nuremberg Chronicle 1493 (L04–L05). Vernacular comparanda: Pacioli 1494 and Caxton 1490 (L06–L07, leaf audit pending). Color only: Byrne 1847 and recovered generated pages. See design/layout-witnesses.md for evidence level and URLs. No new binary images stored.
+
+Renewed Library image search (Nix historical book cover/volume/title) returned unrelated images only; no new original artwork or title evidence. Keep P01 open; do not conflate generated interior examples with cover.

@@ -5,3 +5,5 @@ Full-page exception to the ordinary marginal-cut grammar, deliberately concentra
 P025–031 use compact marginal cuts and unchanged B3 grammar. P026 comparison manuscript retained verbatim; its historical cut shows conditional alternatives rather than forced fallback. P032 is not part of the earlier comparator. English interior target includes all 32 titles/claims/body paragraphs with strict extraction checks and exact P012/P021/P026 comparator equality. No forced page count. No cover yet; no release claim.
 
 First actual render succeeded; full leaf inspected. See reviews/volume-i-interior-01.md for required centering, numeral clearance and identity/edge semantic revisions. Not final plate approval.
+
+Revision 2: separated panels rather than a single process graph; repeated G/H/I labels retain identity, B→A/C requires direction, division numerals clear of routes, explicit root R and separate comparison of G and G′. Dedicated symmetric-margin physical page; ordinary B3 unchanged. Rendering and clearance review pending.

@@ -76,3 +76,5 @@ Technical references in volumes/v01/technical/proof-audit.md. Candidate English 
 | D037 | 2026-12-12 | Adopt compact B3 Books I–II visual direction as working baseline | User approved combined proof | design/reviews/incunable-03.md; release QA still pending |
 
 | D038 | 2026-12-12 | Reserve standalone concluding synoptic leaf for P032; retain ordinary B3 compact cuts | Delegated candidate, render pending | design/synoptic-plate.md |
+
+| D039 | 2026-12-12 | P032 separated conceptual panels, repeated object identities, symmetric physical page | Delegated correction, render pending | design/reviews/volume-i-interior-01.md |

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "edition": "en",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "status": "pilot-candidates-not-approved",
   "terms": [
     {
@@ -114,7 +114,7 @@
         "E14"
       ],
       "status": "candidate",
-      "notes": "Phrase built from observed thynges and requysyte; exact phrase not attested. Distinguish input dependencies from runtime references."
+      "notes": "Phrase built from observed thynges and requysyte; exact phrase not attested. Distinguish input dependencies from runtime references. Legacy concept ID for proper build antecedents in P012; not reflexive store-reference closure. New distinct term below."
     },
     {
       "concept_id": "reference",
@@ -237,6 +237,86 @@
       ],
       "status": "candidate",
       "notes": "Distinct from obtaining already-realized output; historical word evidenced, computing sense fictional."
+    },
+    {
+      "concept_id": "store-reference-closure",
+      "headword": "compasse of a werke",
+      "historical_gloss": "extent or compass of a work (proposed)",
+      "technical_gloss": "root-inclusive set reachable via store references",
+      "classification": "constructed",
+      "evidence_ids": [],
+      "status": "candidate",
+      "notes": "P014; distinct from proper build antecedents; no new historical attestation claimed."
+    },
+    {
+      "concept_id": "gc-root",
+      "headword": "token of kepyng",
+      "historical_gloss": "sign of keeping (proposed)",
+      "technical_gloss": "external garbage collection root",
+      "classification": "constructed",
+      "evidence_ids": [],
+      "status": "candidate",
+      "notes": "P028; distinct from a store reference; no new historical attestation claimed."
+    },
+    {
+      "concept_id": "garbage-collection",
+      "headword": "purgation of werkes unkept",
+      "historical_gloss": "removal of unkept works (proposed)",
+      "technical_gloss": "collection of eligible unreachable store objects",
+      "classification": "constructed",
+      "evidence_ids": [],
+      "status": "candidate",
+      "notes": "P029; not mutation; no new historical attestation claimed."
+    },
+    {
+      "concept_id": "profile-generation",
+      "headword": "former ordinaunce",
+      "historical_gloss": "earlier arrangement (proposed)",
+      "technical_gloss": "retained profile generation",
+      "classification": "constructed",
+      "evidence_ids": [],
+      "status": "candidate",
+      "notes": "P030; contextual phrase, not a claim of exact historical sense; no new historical attestation claimed."
+    },
+    {
+      "concept_id": "rollback",
+      "headword": "retourne unto a former werke",
+      "historical_gloss": "return to a former work (proposed)",
+      "technical_gloss": "selection of an earlier retained generation",
+      "classification": "constructed",
+      "evidence_ids": [],
+      "status": "candidate",
+      "notes": "P031; not full mutable state restoration; no new historical attestation claimed."
+    },
+    {
+      "concept_id": "sandbox",
+      "headword": "enclosure of the maker",
+      "historical_gloss": "enclosure of maker (proposed)",
+      "technical_gloss": "configured builder isolation",
+      "classification": "constructed",
+      "evidence_ids": [],
+      "status": "candidate",
+      "notes": "P018; not proof of reproducibility; no new historical attestation claimed."
+    },
+    {
+      "concept_id": "revision",
+      "headword": "marke of a revision",
+      "historical_gloss": "identifying mark of revision (proposed)",
+      "technical_gloss": "repository revision identifier",
+      "classification": "constructed",
+      "evidence_ids": [],
+      "status": "candidate",
+      "notes": "P022; distinct from content hash; no new historical attestation claimed."
+    },
+    {
+      "concept_id": "content-hash",
+      "headword": "marke of substance",
+      "historical_gloss": "mark of substance (proposed)",
+      "technical_gloss": "hash of a specified serialization/content domain",
+      "classification": "constructed",
+      "evidence_ids": [],
+      "status": "candidate",
+      "notes": "P022; domain must be stated; no new historical attestation claimed."
     }
   ]
 }
