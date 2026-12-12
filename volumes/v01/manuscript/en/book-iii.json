@@ -8,7 +8,7 @@
       "seq": 17,
       "title": "Of Thynges Declared and Thynges Without",
       "claim": "Not every thyng that hath power upon a makyng is for that cause named in the descripcion.",
-      "body": "Let the maker be charged with a descripcion naming A and B as thynges requysyte. Yet suppose he take also a measure C from without, of whiche the descripcion maketh no mention.\n\nYf C vary, the fruyt may vary, though A and B abide the same. It sufficeth not to shewe the accorde of the thynges named yf other thynges have power upon the makyng.\n\nWherefore let the thynges of whiche the fruyt dependeth be declared, and let heed be taken of the thynges without.",
+      "body": "Let the maker be charged with a descripcion naming A and B as thynges requysyte. Yet suppose he take also a measure C from without, of whiche the descripcion maketh no mention.\n\nYf C vary, the fruyt may vary, though A and B abide the same. It sufficeth not to shewe the accorde of the thynges named yf other thynges have power upon the makyng.\n\nWherfore let the thynges of whiche the fruyt dependeth be declared, and let heed be taken of the thynges without.",
       "gloss": "Declared inputs and actual causal influences differ. A build may depend on undeclared host state if accessible. Nix pure evaluation concerns evaluation inputs; build isolation is a separate control. This is a conceptual counterexample, not a claim that every Nix build can access arbitrary host files.",
       "sources": [
         "N01",
@@ -22,7 +22,7 @@
       "seq": 18,
       "title": "Of the Enclosure of the Maker",
       "claim": "By enclosing the maker may certain thynges without be forbidden unto his labour.",
-      "body": "Let a place be appointed wherein the maker shal labour, and let the thynges named in his descripcion be delivered unto him. Let other thynges be withheld save those whiche the ordynaunce of the place permitteth.\n\nThus may the maker be kept from taking a measure from every place at his pleasure. Yet the ordynaunce of the enclosure may differ, and the enclosure itself doth not appoint every act of the maker.\n\nWherefore the enclosure is an instrument for restraynyng certain influences, and not a surety that every fruyt shal accorde.",
+      "body": "Let a place be appointed wherein the maker shal labour, and let the thynges named in his descripcion be delivered unto him. Let other thynges be withheld save those whiche the ordynaunce of the place permitteth.\n\nThus may the maker be kept from taking a measure from every place at his pleasure. Yet the ordynaunce of the enclosure may differ, and the enclosure itself doth not appoint every act of the maker.\n\nWherfore by the enclosure may certaine thynges be withheld that else might have power upon the makyng; yet is it not sure therby that every fruyt shal accorde.",
       "gloss": "Nix sandboxing restricts access to the normal filesystem and other resources under configured rules. Linux and macOS differ; sandbox modes, explicitly allowed paths, and fixed-output derivation network exceptions matter. Sandboxing and pure evaluation are distinct. Isolation does not ensure deterministic output.",
       "sources": [
         "N08"
@@ -35,7 +35,7 @@
       "seq": 19,
       "title": "Of Instruments That Vary",
       "claim": "Though the descripcion and the thynges named abide, two fruytes may yet differ.",
-      "body": "Let two makers labour according to one descripcion and with like thynges requysyte. Suppose the first set within his fruyt the houre of his labour, and the seconde do likewise at another houre.\n\nYf those houres differ and their tokens be retained in the fruytes, thenne shal the fruytes differ in those tokens. The like may come of a choice made by lotte, yf the diverse choices be suffered to alter the fruyt.\n\nThis sheweth that the constancy of a descripcion is not alone the constancy of its fruyt.",
+      "body": "Let two makers labour according to one descripcion and with like thynges requysyte. Suppose the first set within his fruyt the houre of his labour, and the seconde do likewise at another houre.\n\nYf those houres differ and their tokens be retained in the fruytes, thenne shal the fruytes differ in those tokens. The like may come of a choice made by lotte, yf the diverse choices be suffered to alter the fruyt.\n\nThus may ye see that though the descripcion abide the same, the fruyt may yet varye.",
       "gloss": "A timestamp or random choice that affects output bytes can make builds nondeterministic even with the same declared inputs. These are conditional examples: clocks may be fixed or inaccessible and randomness may be seeded. A differing timestamp or random choice must actually affect output for a difference. Nix supports repeat-build comparison; no experiment run here.",
       "sources": [
         "N08",
@@ -49,7 +49,7 @@
       "seq": 20,
       "title": "Of the Accorde of Two Fruytes",
       "claim": "Two fruytes may be called accordant according to a measure declared before their comparison.",
-      "body": "Let two fruytes A and B be brought unto examination. Appoint first what shal be compared, whether their whole substaunce after one maner of reckenyng, or only some office that they both performe.\n\nYf the whole substaunce so reckened agree, thenne may they be called accordant after that measure. Yf only their office agree, it foloweth not that their whole substaunce agree also.\n\nLet the measure be the same in either examination. And let the accorde of these two fruytes not be taken for an accorde of alle fruytes that ever may be made.",
+      "body": "Let two fruytes A and B be brought unto examination. First appoint what shal be compared, whether their whole substaunce after one maner of reckenyng, or only some office that they both performe.\n\nYf the whole substaunce so reckened agree, thenne may they be called accordant after that measure. Yf only their office agree, it foloweth not that their whole substaunce agree also.\n\nLet the measure be the same in either examination. And let the accorde of these two fruytes not be taken for an accorde of alle fruytes that ever may be made.",
       "gloss": "Specify the comparison: exact serialized filesystem-object equality (including the modeled executable bit, directory names and symlink target strings, not arbitrary host metadata), versus functional equivalence under limited tests. They are not interchangeable. Matching repeated builds provides evidence under the tested conditions, not universal proof. Avoid equating path equality, hash equality and byte equality unconditionally.",
       "sources": [
         "N03",
@@ -63,7 +63,7 @@
       "book": 3,
       "title": "Of the Cours and the Fixyng of the Copye",
       "claim": "A name that abideth may signifie a copye that varyeth.",
-      "body": "Let there be a cours by whiche copyes of a werke ben brought at diverse tymes. The name of the cours may abide one, though the copye had by it at the first tyme differ from that had afterward.\n\nBut yf the copye be fixed by a certeyn marke of its identite, thenne is not every newe copye of that cours received in its stede. The marke appointeth whiche copye shal be had, yf it may be founde and examined.\n\nYet by the fixyng of the copye alone is not the accorde of alle fruytes assured. The other thynges requysyte and the maner of makyng must also be considered.",
+      "body": "Let there be a cours by whiche copyes of a werke ben brought at diverse tymes. The name of the cours may abide one, though the copye that is had therby at the first tyme differ from that whiche is had afterward.\n\nBut yf the copye be fixed by a certeyn marke of its identite, thenne is not every newe copye of that cours received in its stede. The marke appointeth whiche copye shal be had, yf it may be founde and examined.\n\nYet by the fixyng of the copye alone is not the accorde of alle fruytes assured. The other thynges requysyte and the maner of makyng must also be considered.",
       "gloss": "Channel updates can select new expression snapshots while the channel's name stays unchanged; updating is an explicit operation, not continuous mutation of the local snapshot. Pinning a source identity selects a particular source, subject to availability and integrity checks. Flake lock files pin inputs; they do not guarantee deterministic output. A revision identifier and content hash are distinct, deferred to P022.",
       "sources": [
         "N06",
@@ -129,7 +129,7 @@
       "seq": 22,
       "title": "Of Two Maners of Markes of a Copye",
       "claim": "The marke of a revision and the marke reckened of the copye ben to be distinguished.",
-      "body": "Let a copye A be appointed by a certeyn revision in the register of its makyng. By that marke may the revision be sought. And let another marke be reckened of the substaunce of the copye after an appointed maner.\n\nThe first marke nameth the revision in its register; the seconde serveth to examine the copye so received. The reckenyng of the one is not of necessite the reckenyng of the other.\n\nYf the copye received agree not with the marke appointed for its substaunce, let it not be taken for the copye thus appointed. Yet by a marke alone is the havynge of a copye not assured.",
+      "body": "Let a copye A be appointed by a certeyn revision in the register of its makyng. By that marke may the revision be sought. And let another marke be reckened of the substaunce of the copye after an appointed maner.\n\nThe first marke nameth the revision in its register; the seconde serveth to examine the copye so received. The reckenyng of the one is not of necessite the reckenyng of the other.\n\nYf the copye received agree not with the marke appointed for its substaunce, let it not be taken for the copye thus appointed. Yet is it not sure by the marke alone that the copye may be had.",
       "gloss": "For a Git flake input, rev identifies a repository commit; narHash is SHA-256 over NAR serialization of the fetched source tree. These are different hash domains; a Git commit hash is not itself a NAR hash. Other fetcher types may lack a revision. The lock identifies and checks expected content, subject to availability and the integrity of the expected digest. Not all source pinning mechanisms are flakes.",
       "sources": [
         "N14"
@@ -142,7 +142,7 @@
       "seq": 23,
       "title": "Of the Constancy of a Descripcion",
       "claim": "By the fixyng of one copye is not the constancy of alle the fruytes assured.",
-      "body": "Let A be a copye fixed by its marke, and let the maker also require B and C. Yf B or C be received under a variable name, the fixyng of A restrayneth not their variation.\n\nAnd though alle these copyes abide, consider also the instruments, the maner of makyng, and the thynges without that may yet have power upon the fruyt. The fixyng of a copye is one provision among diverse provisions.\n\nWherefore let not the accorde of the named copyes be taken for an accorde of fruytes before the fruytes have been examined, or some sufficient reason therof shewed.",
+      "body": "Let A be a copye fixed by its marke, and let the maker also require B and C. Yf B or C be received under a variable name, B or C may yet varye though A be fixed.\n\nAnd though alle these copyes abide, consider also the instruments, the maner of makyng, and the thynges without that may yet have power upon the fruyt. The fixyng of a copye is one provision among diverse provisions.\n\nWherfore let not the accorde of the named copyes be taken for an accorde of fruytes before the fruytes have been examined, or some sufficient reason therof shewed.",
       "gloss": "Locking direct and transitive flake inputs constrains source identity, not all parameters: root source, platform, selected derivation, toolchain, accessible external state and nondeterministic processes can matter. A complete lock is not proof of reproducibility, and matching outputs require a specified comparison. Distinguish source availability from source identity.",
       "sources": [
         "N08",
@@ -157,7 +157,7 @@
       "seq": 24,
       "title": "Of the Examination of Fruytes",
       "claim": "By makyng a fruyt of newe may its accorde with a former fruyt be examined.",
-      "body": "Let A be a fruyt duly had of a certeyn descripcion. Let another makyng be attempted according to that descripcion, and let its fruyt B be examined against A by one appointed measure.\n\nYf A and B differ after that measure, thenne have we founde a difference in these two makynges. Yf they agree, we have founde their accorde in this examination, but not thereby the accorde of every makyng that may be done afterward.\n\nAnd yf the seconde makyng faile, let that failure be declared apart from an accorde or a difference of two fruytes. The examination hath its owne conditions.",
+      "body": "Let A be a fruyt duly had of a certeyn descripcion. Let another makyng be attempted according to that descripcion, and let its fruyt B be examined against A by one appointed measure.\n\nYf A and B differ after that measure, thenne have we founde a difference in these two makynges. Yf they agree, we have founde their accorde in this examination, but not thereby the accorde of every makyng that may be done afterward.\n\nAnd yf the seconde makyng faile, let that failure be declared apart from an accorde or a difference of two fruytes. These thynges it behoueth to distinguish in the examination.",
       "gloss": "Nix 2.31.6 documents spot-checking an already built derivation with --check, and an optional diff-hook invoked after a difference is detected. The check requires existing valid outputs. Match, mismatch and failure to complete are distinct outcomes; a finite set of successful checks cannot establish universal determinism. No runtime experiment performed for this proposition.",
       "sources": [
         "N13"
