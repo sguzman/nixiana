@@ -1,0 +1,414 @@
+{
+  "schema_version": 1,
+  "volume": "v01",
+  "status": "planned",
+  "source_numbering_reconciliation": "pending",
+  "propositions": [
+    {
+      "id": "V01-B01-P001",
+      "sequence": 1,
+      "book": 1,
+      "title": "Of Works and Their Descriptions",
+      "objective": "Distinguish specification from execution; introduce the vocabulary.",
+      "figure": "Side-by-side work and prescription",
+      "prerequisites": [],
+      "status": "planned"
+    },
+    {
+      "id": "V01-B01-P002",
+      "sequence": 2,
+      "book": 1,
+      "title": "Of the Store and Its Objects",
+      "objective": "Describe the store as a collection of objects and references, not merely a directory.",
+      "figure": "Store compartments and referenced objects",
+      "prerequisites": [
+        1
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "V01-B01-P003",
+      "sequence": 3,
+      "book": 1,
+      "title": "Of the Identity of Store Paths",
+      "objective": "Distinguish path identity from content identity; introduce input- and content-addressed cases.",
+      "figure": "Two path schemes contrasted",
+      "prerequisites": [
+        2
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "V01-B01-P004",
+      "sequence": 4,
+      "book": 1,
+      "title": "Of Derivations and the Store",
+      "objective": "Explain the builder specification and realization into store outputs; distinguish derivation from result.",
+      "figure": "Source → derivation → realization → store",
+      "prerequisites": [
+        1,
+        2,
+        3
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "V01-B01-P005",
+      "sequence": 5,
+      "book": 1,
+      "title": "Of the Several Fruits of a Work",
+      "objective": "Introduce multiple named outputs and their independent references.",
+      "figure": "One derivation branching to outputs",
+      "prerequisites": [
+        4
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "V01-B01-P006",
+      "sequence": 6,
+      "book": 1,
+      "title": "Of Immutable Works",
+      "objective": "Explain immutability of registered store objects; distinguish deletion from mutation.",
+      "figure": "Fixed objects and newly realized alternatives",
+      "prerequisites": [
+        2,
+        3
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "V01-B01-P007",
+      "sequence": 7,
+      "book": 1,
+      "title": "Of Works Existing Together",
+      "objective": "Explain coexistence of different store paths and why this differs from overwriting.",
+      "figure": "Two versions side by side",
+      "prerequisites": [
+        3,
+        6
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "V01-B01-P008",
+      "sequence": 8,
+      "book": 1,
+      "title": "Of the Passage from Description to Reality",
+      "objective": "Distinguish evaluation, realization, and use; defer Nix language mechanics to V02.",
+      "figure": "Three-phase diagram",
+      "prerequisites": [
+        4,
+        5
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "V01-B02-P009",
+      "sequence": 9,
+      "book": 2,
+      "title": "Of Antecedents",
+      "objective": "Introduce direct input dependencies.",
+      "figure": "Two predecessors and one work",
+      "prerequisites": [
+        4
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "V01-B02-P010",
+      "sequence": 10,
+      "book": 2,
+      "title": "Of the Order of Construction",
+      "objective": "Show a topological construction order for an acyclic dependency graph.",
+      "figure": "DAG with valid build orders",
+      "prerequisites": [
+        9
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "V01-B02-P011",
+      "sequence": 11,
+      "book": 2,
+      "title": "Of Common Antecedents",
+      "objective": "Show shared inputs and avoid the implication that shared inputs are necessarily rebuilt.",
+      "figure": "Diamond DAG",
+      "prerequisites": [
+        9,
+        10
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "V01-B02-P012",
+      "sequence": 12,
+      "book": 2,
+      "title": "Of the Totality of Antecedents",
+      "objective": "Define transitive reachability in a graph.",
+      "figure": "Highlighted transitive closure",
+      "prerequisites": [
+        9,
+        11
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "V01-B02-P013",
+      "sequence": 13,
+      "book": 2,
+      "title": "Of the References of Realized Works",
+      "objective": "Distinguish output references from derivation inputs.",
+      "figure": "Two overlaid but distinct graphs",
+      "prerequisites": [
+        4,
+        9
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "V01-B02-P014",
+      "sequence": 14,
+      "book": 2,
+      "title": "Of the Closure of a Work",
+      "objective": "Define runtime/store closure using references.",
+      "figure": "Reachable subgraph from output",
+      "prerequisites": [
+        13
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "V01-B02-P015",
+      "sequence": 15,
+      "book": 2,
+      "title": "Of Missing and Available Antecedents",
+      "objective": "Distinguish absent objects from available inputs; introduce realization planning.",
+      "figure": "Availability states on graph",
+      "prerequisites": [
+        10,
+        14
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "V01-B02-P016",
+      "sequence": 16,
+      "book": 2,
+      "title": "Of the Economy of Common Works",
+      "objective": "Explain reuse of shared objects without equating deduplication and determinism.",
+      "figure": "Shared closure vs duplicated conceptual tree",
+      "prerequisites": [
+        11,
+        14,
+        15
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "V01-B03-P017",
+      "sequence": 17,
+      "book": 3,
+      "title": "Of Declared and Extrinsic Influence",
+      "objective": "Distinguish declared inputs from untracked influences.",
+      "figure": "Boundary with declared and extrinsic arrows",
+      "prerequisites": [
+        4,
+        9
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "V01-B03-P018",
+      "sequence": 18,
+      "book": 3,
+      "title": "Of the Enclosure of the Builder",
+      "objective": "Explain sandboxing as a constraint, not an absolute reproducibility guarantee; qualify platform differences.",
+      "figure": "Builder enclosure and permitted inputs",
+      "prerequisites": [
+        17
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "V01-B03-P019",
+      "sequence": 19,
+      "book": 3,
+      "title": "Of Uncertain Instruments",
+      "objective": "Show clocks, randomness and other nondeterminism as counterexamples.",
+      "figure": "Identical input, unequal outputs",
+      "prerequisites": [
+        17,
+        18
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "V01-B03-P020",
+      "sequence": 20,
+      "book": 3,
+      "title": "Of the Concordance of Two Works",
+      "objective": "Define agreement of outputs under stated comparison assumptions.",
+      "figure": "Two builders and comparison",
+      "prerequisites": [
+        19
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "V01-B03-P021",
+      "sequence": 21,
+      "book": 3,
+      "title": "Of Channels, Pinning, and Drift",
+      "objective": "Adapt the recovered Prop. V as a source-identity lesson; do not equate channel and derivation.",
+      "figure": "Pinned and moving source identities across time",
+      "prerequisites": [
+        3,
+        17
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "V01-B03-P022",
+      "sequence": 22,
+      "book": 3,
+      "title": "Of Seals and the Identity of Sources",
+      "objective": "Explain fixed revisions and content hashes; distinguish revision identifiers from hashes.",
+      "figure": "Revision vs content identity",
+      "prerequisites": [
+        21
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "V01-B03-P023",
+      "sequence": 23,
+      "book": 3,
+      "title": "Of the Constancy of a Prescription",
+      "objective": "Explain why pinning inputs alone is insufficient; relate declared sources, environment and builders.",
+      "figure": "Multiple conditions for reproducibility",
+      "prerequisites": [
+        19,
+        20,
+        22
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "V01-B03-P024",
+      "sequence": 24,
+      "book": 3,
+      "title": "Of the Examination of Fruits",
+      "objective": "Describe rebuild comparison as evidence rather than proof of universal determinism.",
+      "figure": "Independent outputs with match/mismatch",
+      "prerequisites": [
+        20,
+        23
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "V01-B04-P025",
+      "sequence": 25,
+      "book": 4,
+      "title": "Of the Availability of Works",
+      "objective": "Distinguish already-present output, buildable output and absent output.",
+      "figure": "Three availability states",
+      "prerequisites": [
+        15
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "V01-B04-P026",
+      "sequence": 26,
+      "book": 4,
+      "title": "Of Binary Caches and Substitution",
+      "objective": "Adapt recovered Prop. VI; contrast local realization and obtaining a store object from a configured substituter.",
+      "figure": "Local and substitute routes",
+      "prerequisites": [
+        4,
+        25
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "V01-B04-P027",
+      "sequence": 27,
+      "book": 4,
+      "title": "Of the Testimony of Distant Archives",
+      "objective": "Introduce trust policy and verification; defer signing mechanics and administration.",
+      "figure": "Trusted/untrusted source boundary",
+      "prerequisites": [
+        26
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "V01-B04-P028",
+      "sequence": 28,
+      "book": 4,
+      "title": "Of the Preservation of Necessary Works",
+      "objective": "Explain reachability from GC roots; distinguish roots and closure.",
+      "figure": "Root and reachable objects",
+      "prerequisites": [
+        14
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "V01-B04-P029",
+      "sequence": 29,
+      "book": 4,
+      "title": "Of the Purgation of Unclaimed Works",
+      "objective": "Explain collection of unreachable objects; no destructive commands in facsimile proof.",
+      "figure": "Before/after graph",
+      "prerequisites": [
+        28
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "V01-B04-P030",
+      "sequence": 30,
+      "book": 4,
+      "title": "Of Former Generations",
+      "objective": "Explain retained roots/generations as a means of preserving earlier states; defer NixOS specifics to V04.",
+      "figure": "Earlier/current roots sharing objects",
+      "prerequisites": [
+        7,
+        28
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "V01-B04-P031",
+      "sequence": 31,
+      "book": 4,
+      "title": "Of the Return to a Former Work",
+      "objective": "Explain reuse of preserved earlier outputs and limits when objects have been removed.",
+      "figure": "Return path through retained output",
+      "prerequisites": [
+        25,
+        30
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "V01-B04-P032",
+      "sequence": 32,
+      "book": 4,
+      "title": "Of the Whole Art in Brief",
+      "objective": "Synthesize specification, dependency, realization, preservation and reuse with conditions clearly stated.",
+      "figure": "Full-page synoptic plate",
+      "prerequisites": [
+        8,
+        14,
+        23,
+        26,
+        29
+      ],
+      "status": "planned"
+    }
+  ]
+}

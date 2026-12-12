@@ -26,3 +26,7 @@ Use one conceptual outline, stable proposition IDs such as V01-B01-P004, and dis
 Eight historical witnesses of one shared intellectual tradition: en, de, it, nl, fr, es, da, la. For each maintain a dated regional source dossier, linguistic decisions and attested/constructed lexicon, proposition text and glosses, figure labels, font/orthography support and editorial/visual checks. English is the first full reference edition; Latin is a planned scholarly witness, not a claim about the recovered meme. Do not describe unreviewed historical reconstructions as authentically attested language.
 
 Implement future package targets as volume + edition, e.g. nix build .#v01-en, nix build .#v01-de; current en-proof target remains unchanged. Isolate locale inputs and volume content in Nix derivations when practical. A series-wide schema and shared components should not require unfinished books to build. Version each release with historical canon and conceptual schema revisions, independently of other volumes.
+
+## Approved scope refinement
+
+User explicitly approved detailed internal planning for all volumes and parking II–VI. See ../volumes/parked.md for internal divisions and ../volumes/v01/outline.md for the active 32-proposition plan. Only V01 may advance. A later volume requires explicit reopening after Volume I. The original cover remains the source of truth for final scope/title; recovered generated page numbering must be reconciled with production numbering.

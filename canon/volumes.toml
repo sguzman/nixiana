@@ -5,36 +5,36 @@ initial_editions = ["en", "de", "it", "nl", "fr", "es", "da", "la"]
 [[volume]]
 id = "v01"
 working_subtitle = "The Foundations of Nix"
-status = "initial-release-planned"
+status = "active"
 title_status = "awaiting-original-cover"
 topics = ["store", "derivation", "dependencies", "purity", "pinning", "substitution"]
 
 [[volume]]
 id = "v02"
 working_subtitle = "The Language of Nix"
-status = "future-candidate"
+status = "parked"
 topics = ["expressions", "values", "functions", "sets", "lists", "scope", "laziness", "recursion"]
 
 [[volume]]
 id = "v03"
 working_subtitle = "The Art of Construction"
-status = "future-candidate"
+status = "parked"
 topics = ["builders", "packaging", "stdenv", "dependency-classes", "cross-compilation"]
 
 [[volume]]
 id = "v04"
 working_subtitle = "The Ordering of Systems"
-status = "future-candidate"
+status = "parked"
 topics = ["nixos", "modules", "options", "services", "generations", "rollback"]
 
 [[volume]]
 id = "v05"
 working_subtitle = "The Concordance of Works"
-status = "future-candidate"
+status = "parked"
 topics = ["flakes", "locked-inputs", "overlays", "composition", "reproducibility"]
 
 [[volume]]
 id = "v06"
 working_subtitle = "The Commonwealth of Builders"
-status = "future-candidate"
+status = "parked"
 topics = ["distributed-builds", "caches", "trust", "roots", "garbage-collection", "maintenance"]
