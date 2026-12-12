@@ -48,3 +48,6 @@ Technical references in volumes/v01/technical/proof-audit.md. Candidate English 
 | D023 | 2026-12-12 | Reusable Typst layout reads structured manuscript; English SVG plates as first proof | Delegated pilot, visual QA pending | typesetting/style.typ and plates; embedded labels to be localized later |
 
 | D024 | 2026-12-12 | Enlarge body and hierarchy, framed initials, double rules, Roman proposition headings; preserve semantic diagram colors | Delegated visual pilot, re-render pending | design/reviews/visual-01.md; no final visual approval |
+
+| D025 | 2026-12-12 | Initial four-page visual direction approved, final book still subject to review | User approved initial direction | design/reviews/visual-02.md; second render not approved |
+| D026 | 2026-12-12 | Moderate typography and make CI structural checks diagnostic after failed refinement | Delegated recovery | design/reviews/visual-02.md; next build pending |

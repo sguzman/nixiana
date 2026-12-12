@@ -8,8 +8,8 @@
 
 #let leaf(body) = {
   set page(width: 170mm, height: 235mm, margin: (top: 14mm, bottom: 16mm, x: 16mm), fill: paper)
-  set text(font: "Libertinus Serif", size: 12.5pt, fill: ink)
-  set par(justify: true, leading: 0.78em, spacing: 1.12em)
+  set text(font: "Libertinus Serif", size: 11.5pt, fill: ink)
+  set par(justify: true, leading: 0.64em, spacing: 0.95em)
   body
 }
 
@@ -34,16 +34,16 @@
   ]
   v(2mm)
   block(inset: (left: 3mm, right: 3mm, top: 1mm, bottom: 1mm))[
-    #set text(size: 14pt, style: "italic")
+    #set text(size: 13pt, style: "italic")
     #box(inset: 2.5pt, fill: ink, stroke: 0.8pt + gold)[#text(fill: paper, size: 24pt, weight: "bold", style: "normal")[#p.claim.slice(0, 1)]]#h(1.5pt)#p.claim.slice(1)
   ]
   v(2mm)
   let paragraphs = p.body.split("\n\n")
   [#paragraphs.at(0)]
-  v(2mm)
+  v(1mm)
   align(center)[#image(plate, width: 100%)]
   v(1mm)
-  align(center)[#text(size: 10.5pt, style: "italic")[#caption]]
+  align(center)[#text(size: 9.5pt, style: "italic")[#caption]]
   v(2mm)
   for paragraph in paragraphs.slice(1) {
     [#paragraph]

@@ -21,13 +21,21 @@
             typst compile --root ${self} --ignore-system-fonts --creation-timestamp 0 ${self}/editions/en/proof.typ "$out/nixiana-v01-en-proof.pdf"
             test -s "$out/nixiana-v01-en-proof.pdf"
             pdfinfo "$out/nixiana-v01-en-proof.pdf" > "$out/pdfinfo.txt"
-            test "$(awk '/^Pages:/ {print $2}' "$out/pdfinfo.txt")" = 4
+            cat "$out/pdfinfo.txt"
+            pages=$(awk '/^Pages:/ {print $2}' "$out/pdfinfo.txt")
+            if [ "$pages" != 4 ]; then echo "Expected 4 pages, got $pages" >&2; exit 1; fi
             for page in 1 2 3 4; do
               id=$(jq -r ".proofs[$((page-1))].id" ${self}/volumes/v01/proofs/en/drafts.json)
-              pdftotext -f "$page" -l "$page" "$out/nixiana-v01-en-proof.pdf" - | grep -Fq "$id"
+              pdftotext -f "$page" -l "$page" "$out/nixiana-v01-en-proof.pdf" "$TMPDIR/leaf-$page.txt"
+              if ! grep -Fq "$id" "$TMPDIR/leaf-$page.txt"; then
+                echo "Missing expected ID $id on page $page" >&2
+                cat "$TMPDIR/leaf-$page.txt" >&2
+                exit 1
+              fi
             done
             pdftoppm -r 144 -png "$out/nixiana-v01-en-proof.pdf" "$out/pages/leaf"
-            test "$(find "$out/pages" -type f -name '*.png' | wc -l)" = 4
+            count=$(find "$out/pages" -type f -name '*.png' | wc -l)
+            if [ "$count" != 4 ]; then echo "Expected 4 PNGs, got $count" >&2; exit 1; fi
             typst --version > "$out/typst-version.txt"
           '';
         in { v01-en-proof = proof; en-proof = proof; default = proof; });

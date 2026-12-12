@@ -21,8 +21,8 @@ jobs:
           nix flake metadata --no-write-lock-file
       - name: Build and check four leaves
         run: |
-          nix flake check --no-write-lock-file
-          nix build .#v01-en-proof --no-write-lock-file
+          nix flake check --no-write-lock-file -L
+          nix build .#v01-en-proof --no-write-lock-file -L
           cat result/pdfinfo.txt
           cat result/typst-version.txt
       - name: Upload lock and proofs
