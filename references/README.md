@@ -17,3 +17,7 @@ The examples vary color-role assignments and page numbers; use proposition IDs a
 - Public Domain Review, Byrne collection: https://publicdomainreview.org/collection/the-first-six-books-of-the-elements-of-euclid-1847 — secondary visual overview; per-source digital rights vary.
 
 For each binary retained, record origin URL or user-provided provenance, creator, date, rights, filename, checksum and purpose. Keep reference assets out of publication until reviewed.
+
+## Transfer status
+
+All three full-resolution files were recovered and their original bytes hashed; a ZIP of the three PNGs passed archive integrity verification. See manifest.tsv. The binary files are not yet committed. Import the unchanged files into `references/generated/` and verify with `sha256sum -c` from that directory using the checksum file below. No original meme artwork has been recovered.
