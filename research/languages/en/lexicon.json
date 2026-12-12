@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "edition": "en",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "status": "pilot-candidates-not-approved",
   "terms": [
     {
@@ -14,7 +14,17 @@
         "E01"
       ],
       "status": "candidate",
-      "notes": "Keep distinct from the act of making."
+      "notes": "Keep distinct from the act of making.",
+      "manuscript_usage": {
+        "propositions": [
+          1,
+          2,
+          6,
+          7
+        ],
+        "forms": "werke; werkes",
+        "qualification": "Keep broad work/object metaphor; context distinguishes specification from realized object."
+      }
     },
     {
       "concept_id": "source",
@@ -27,7 +37,17 @@
         "E41"
       ],
       "status": "candidate",
-      "notes": "For source code as exemplar, not every input. See source-audit-04.md for actual historical senses; no automatic spelling substitution."
+      "notes": "For source code as exemplar, not every input. See source-audit-04.md for actual historical senses; no automatic spelling substitution.",
+      "manuscript_usage": {
+        "propositions": [
+          4,
+          21,
+          22,
+          23
+        ],
+        "forms": "copye; copyes",
+        "qualification": "A source exemplar, not every dependency."
+      }
     },
     {
       "concept_id": "dependency",
@@ -40,7 +60,18 @@
         "E14"
       ],
       "status": "candidate",
-      "notes": "Proposed singular phrase; requysyte and thynges occur together in Caxton but this word order is editorial."
+      "notes": "Proposed singular phrase; requysyte and thynges occur together in Caxton but this word order is editorial.",
+      "manuscript_usage": {
+        "propositions": [
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "forms": "thyng requysyte; thynges requysyte",
+        "qualification": "Declared build input, not every runtime reference."
+      }
     },
     {
       "concept_id": "derivation",
@@ -53,7 +84,17 @@
         "E40"
       ],
       "status": "candidate",
-      "notes": "Preferred pilot label over declaracion: direct Caxton witness; formal builder specification is a fictional semantic extension. Must not imply a complete executable description by historical sense alone. See source-audit-04.md for actual historical senses; no automatic spelling substitution."
+      "notes": "Preferred pilot label over declaracion: direct Caxton witness; formal builder specification is a fictional semantic extension. Must not imply a complete executable description by historical sense alone. See source-audit-04.md for actual historical senses; no automatic spelling substitution.",
+      "manuscript_usage": {
+        "propositions": [
+          1,
+          4,
+          5,
+          8
+        ],
+        "forms": "descripcion",
+        "qualification": "Preserve distinction from maker and fruyt."
+      }
     },
     {
       "concept_id": "store",
@@ -66,7 +107,17 @@
         "E39"
       ],
       "status": "candidate",
-      "notes": "Historical form/sense needs direct dictionary verification. Search recovered secondary dictionary pointers but not direct MED entry; do not count as validated. Dictionary evidence supports the listed base form/sense only; see source-audit-03.md. Computing use remains an editorial extension. See source-audit-04.md for actual historical senses; no automatic spelling substitution."
+      "notes": "Historical form/sense needs direct dictionary verification. Search recovered secondary dictionary pointers but not direct MED entry; do not count as validated. Dictionary evidence supports the listed base form/sense only; see source-audit-03.md. Computing use remains an editorial extension. See source-audit-04.md for actual historical senses; no automatic spelling substitution.",
+      "manuscript_usage": {
+        "propositions": [
+          2,
+          3,
+          6,
+          7
+        ],
+        "forms": "Store; Stores",
+        "qualification": "Capitalized defined term in prose; historical stock metaphor."
+      }
     },
     {
       "concept_id": "realization",
@@ -76,7 +127,18 @@
       "classification": "constructed",
       "evidence_ids": [],
       "status": "candidate",
-      "notes": "Editorial candidate only; broader availability operation, not directly attested phrase. Avoid using makyng as synonym. Does not imply every realization succeeds."
+      "notes": "Editorial candidate only; broader availability operation, not directly attested phrase. Avoid using makyng as synonym. Does not imply every realization succeeds.",
+      "manuscript_usage": {
+        "propositions": [
+          8,
+          15,
+          25,
+          26,
+          32
+        ],
+        "forms": "have the fruyt; fruyt ... be had; havynge",
+        "qualification": "Phrase family for obtaining requested output, not necessarily construction."
+      }
     },
     {
       "concept_id": "builder",
@@ -88,7 +150,17 @@
         "E31"
       ],
       "status": "candidate",
-      "notes": "Candidate; not necessarily human. See source-audit-04.md for actual historical senses; no automatic spelling substitution."
+      "notes": "Candidate; not necessarily human. See source-audit-04.md for actual historical senses; no automatic spelling substitution.",
+      "manuscript_usage": {
+        "propositions": [
+          4,
+          9,
+          10,
+          18
+        ],
+        "forms": "maker",
+        "qualification": "May denote executable builder, not necessarily person."
+      }
     },
     {
       "concept_id": "output",
@@ -101,17 +173,37 @@
         "E32"
       ],
       "status": "candidate",
-      "notes": "Candidate spelling and sense not yet verified. Dictionary evidence supports the listed base form/sense only; see source-audit-03.md. Computing use remains an editorial extension. See source-audit-04.md for actual historical senses; no automatic spelling substitution."
+      "notes": "Candidate spelling and sense not yet verified. Dictionary evidence supports the listed base form/sense only; see source-audit-03.md. Computing use remains an editorial extension. See source-audit-04.md for actual historical senses; no automatic spelling substitution.",
+      "manuscript_usage": {
+        "propositions": [
+          4,
+          5,
+          8,
+          20
+        ],
+        "forms": "fruyt; fruytes",
+        "qualification": "Named output, or realized output object as context indicates."
+      }
     },
     {
       "concept_id": "store-path",
-      "headword": "marke of the werke",
+      "headword": "marke of a werke",
       "historical_gloss": "identifying mark",
       "technical_gloss": "store path",
       "classification": "constructed",
       "evidence_ids": [],
       "status": "candidate",
-      "notes": "Do not imply hash of content in ordinary input-addressed mode."
+      "notes": "Do not imply hash of content in ordinary input-addressed mode. Prior glossary headword: marke of the werke. Selected manuscript-aligned label; this is editorial, not a new attestation.",
+      "manuscript_usage": {
+        "propositions": [
+          3,
+          5,
+          6,
+          7
+        ],
+        "forms": "marke of a werke; marke",
+        "qualification": "Opaque identity, not always a content hash; use full label in definitions."
+      }
     },
     {
       "concept_id": "closure",
@@ -124,7 +216,14 @@
         "E14"
       ],
       "status": "candidate",
-      "notes": "Phrase built from observed thynges and requysyte; exact phrase not attested. Distinguish input dependencies from runtime references. Legacy concept ID for proper build antecedents in P012; not reflexive store-reference closure. New distinct term below."
+      "notes": "Phrase built from observed thynges and requysyte; exact phrase not attested. Distinguish input dependencies from runtime references. Legacy concept ID for proper build antecedents in P012; not reflexive store-reference closure. New distinct term below.",
+      "manuscript_usage": {
+        "propositions": [
+          12
+        ],
+        "forms": "alle thynges requysyte",
+        "qualification": "Proper build antecedents; P012 excludes starting vertex."
+      }
     },
     {
       "concept_id": "reference",
@@ -137,7 +236,16 @@
         "E24"
       ],
       "status": "candidate",
-      "notes": "Phrase not attested; token is candidate. Dictionary evidence supports the listed base form/sense only; see source-audit-03.md. Computing use remains an editorial extension."
+      "notes": "Phrase not attested; token is candidate. Dictionary evidence supports the listed base form/sense only; see source-audit-03.md. Computing use remains an editorial extension.",
+      "manuscript_usage": {
+        "propositions": [
+          2,
+          13,
+          14
+        ],
+        "forms": "token of B; token of C; tokens that abide",
+        "qualification": "Recorded store reference, not GC root or actual runtime execution."
+      }
     },
     {
       "concept_id": "pinning",
@@ -149,7 +257,15 @@
         "E06"
       ],
       "status": "candidate",
-      "notes": "Phrase not attested; distinguish source pinning from reproducibility."
+      "notes": "Phrase not attested; distinguish source pinning from reproducibility.",
+      "manuscript_usage": {
+        "propositions": [
+          21,
+          23
+        ],
+        "forms": "fixyng of the copye; copye fixed",
+        "qualification": "Immutable identity selection, not determinism."
+      }
     },
     {
       "concept_id": "channel",
@@ -162,7 +278,14 @@
         "E33"
       ],
       "status": "candidate",
-      "notes": "Candidate; no equation with derivation. Dictionary evidence supports the listed base form/sense only; see source-audit-03.md. Computing use remains an editorial extension. See source-audit-04.md for actual historical senses; no automatic spelling substitution."
+      "notes": "Candidate; no equation with derivation. Dictionary evidence supports the listed base form/sense only; see source-audit-03.md. Computing use remains an editorial extension. See source-audit-04.md for actual historical senses; no automatic spelling substitution.",
+      "manuscript_usage": {
+        "propositions": [
+          21
+        ],
+        "forms": "cours",
+        "qualification": "P008 generic course of works is ordinary use, not channel."
+      }
     },
     {
       "concept_id": "drift",
@@ -174,7 +297,15 @@
         "E04"
       ],
       "status": "candidate",
-      "notes": "E04 attests varyeth, not varyenge."
+      "notes": "E04 attests varyeth, not varyenge.",
+      "manuscript_usage": {
+        "propositions": [
+          21,
+          23
+        ],
+        "forms": "copye that varyeth; may yet varye",
+        "qualification": "Verb family; varyenge remains optional glossary nominalization, not attested exact noun."
+      }
     },
     {
       "concept_id": "substitution",
@@ -187,7 +318,15 @@
         "E34"
       ],
       "status": "candidate",
-      "notes": "Phrase proposed; historical evidence pending. Dictionary evidence supports the listed base form/sense only; see source-audit-03.md. Computing use remains an editorial extension. See source-audit-04.md for actual historical senses; no automatic spelling substitution."
+      "notes": "Phrase proposed; historical evidence pending. Dictionary evidence supports the listed base form/sense only; see source-audit-03.md. Computing use remains an editorial extension. See source-audit-04.md for actual historical senses; no automatic spelling substitution.",
+      "manuscript_usage": {
+        "propositions": [
+          15,
+          26
+        ],
+        "forms": "takynge in stede; brought thens",
+        "qualification": "Conditional transfer from accepted store."
+      }
     },
     {
       "concept_id": "binary-cache",
@@ -200,7 +339,16 @@
         "E23"
       ],
       "status": "candidate",
-      "notes": "Phrase proposed; no implied trust guarantee. Dictionary evidence supports the listed base form/sense only; see source-audit-03.md. Computing use remains an editorial extension."
+      "notes": "Phrase proposed; no implied trust guarantee. Dictionary evidence supports the listed base form/sense only; see source-audit-03.md. Computing use remains an editorial extension.",
+      "manuscript_usage": {
+        "propositions": [
+          15,
+          26,
+          27
+        ],
+        "forms": "another Store; distant Store",
+        "qualification": "Full glossary phrase store of werkes made is not literal manuscript label; not every other Store is a configured cache."
+      }
     },
     {
       "concept_id": "reproducibility",
@@ -212,7 +360,17 @@
         "E13"
       ],
       "status": "candidate",
-      "notes": "Prefer directly attested accorde to unsupported concordaunce for the pilot. Define agreement of independently realized outputs under stated conditions; not universal determinism."
+      "notes": "Prefer directly attested accorde to unsupported concordaunce for the pilot. Define agreement of independently realized outputs under stated conditions; not universal determinism.",
+      "manuscript_usage": {
+        "propositions": [
+          19,
+          20,
+          23,
+          24
+        ],
+        "forms": "accorde; accordant",
+        "qualification": "Agreement under specified measure; finite comparison not proof."
+      }
     },
     {
       "concept_id": "purity",
@@ -222,17 +380,34 @@
       "classification": "constructed",
       "evidence_ids": [],
       "status": "candidate",
-      "notes": "Metaphor; not moral virtue."
+      "notes": "Metaphor; not moral virtue.",
+      "manuscript_usage": {
+        "propositions": [
+          17,
+          18,
+          23
+        ],
+        "forms": "thynges without; thynges named",
+        "qualification": "Glossary phrase clennesse of makyng not literal; do not conflate pure evaluation and sandbox."
+      }
     },
     {
       "concept_id": "trust",
-      "headword": "credyble testimony",
+      "headword": "ordynaunce of testimony",
       "historical_gloss": "credible testimony",
       "technical_gloss": "trust policy for substitute",
       "classification": "constructed",
       "evidence_ids": [],
       "status": "candidate",
-      "notes": "Candidate; do not equate trust with truth."
+      "notes": "Candidate; do not equate trust with truth. Prior glossary headword: credyble testimony. Selected manuscript-aligned label; this is editorial, not a new attestation.",
+      "manuscript_usage": {
+        "propositions": [
+          26,
+          27
+        ],
+        "forms": "ordynaunce of testimony; testimony ... admitted",
+        "qualification": "Policy and examination, not proof of safety."
+      }
     },
     {
       "concept_id": "proposition",
@@ -242,7 +417,15 @@
       "classification": "semantic-extension",
       "evidence_ids": [],
       "status": "candidate",
-      "notes": "Candidate; mathematical witness pending."
+      "notes": "Candidate; mathematical witness pending.",
+      "manuscript_usage": {
+        "propositions": [
+          1,
+          32
+        ],
+        "forms": "roman numbered rubric",
+        "qualification": "Metadata term proposicion not literal historical prose; do not claim attested spelling."
+      }
     },
     {
       "concept_id": "build",
@@ -255,7 +438,18 @@
         "E42"
       ],
       "status": "candidate",
-      "notes": "Distinct from obtaining already-realized output; historical word evidenced, computing sense fictional. See source-audit-04.md for actual historical senses; no automatic spelling substitution."
+      "notes": "Distinct from obtaining already-realized output; historical word evidenced, computing sense fictional. See source-audit-04.md for actual historical senses; no automatic spelling substitution.",
+      "manuscript_usage": {
+        "propositions": [
+          1,
+          4,
+          9,
+          10,
+          26
+        ],
+        "forms": "makyng; make ... of newe",
+        "qualification": "Local execution distinct from reuse or substitution."
+      }
     },
     {
       "concept_id": "store-reference-closure",
@@ -268,7 +462,15 @@
         "E38"
       ],
       "status": "candidate",
-      "notes": "P014; distinct from proper build antecedents; no new historical attestation claimed. Dictionary evidence supports the listed base form/sense only; see source-audit-03.md. Computing use remains an editorial extension. See source-audit-04.md for actual historical senses; no automatic spelling substitution."
+      "notes": "P014; distinct from proper build antecedents; no new historical attestation claimed. Dictionary evidence supports the listed base form/sense only; see source-audit-03.md. Computing use remains an editorial extension. See source-audit-04.md for actual historical senses; no automatic spelling substitution.",
+      "manuscript_usage": {
+        "propositions": [
+          14,
+          28
+        ],
+        "forms": "compasse of a werke; compasse",
+        "qualification": "Reflexive store reference closure, includes starting object."
+      }
     },
     {
       "concept_id": "gc-root",
@@ -281,7 +483,16 @@
         "E35"
       ],
       "status": "candidate",
-      "notes": "P028; distinct from a store reference; no new historical attestation claimed. Dictionary evidence supports the listed base form/sense only; see source-audit-03.md. Computing use remains an editorial extension. See source-audit-04.md for actual historical senses; no automatic spelling substitution."
+      "notes": "P028; distinct from a store reference; no new historical attestation claimed. Dictionary evidence supports the listed base form/sense only; see source-audit-03.md. Computing use remains an editorial extension. See source-audit-04.md for actual historical senses; no automatic spelling substitution.",
+      "manuscript_usage": {
+        "propositions": [
+          28,
+          29,
+          30
+        ],
+        "forms": "token of kepyng; tokens of kepyng",
+        "qualification": "External starting link, not reference within object."
+      }
     },
     {
       "concept_id": "garbage-collection",
@@ -291,7 +502,14 @@
       "classification": "constructed",
       "evidence_ids": [],
       "status": "candidate",
-      "notes": "P029; not mutation; no new historical attestation claimed."
+      "notes": "P029; not mutation; no new historical attestation claimed.",
+      "manuscript_usage": {
+        "propositions": [
+          29
+        ],
+        "forms": "purgation of werkes unkept; taken away",
+        "qualification": "Eligibility is conditional, not instantaneous deletion."
+      }
     },
     {
       "concept_id": "profile-generation",
@@ -304,7 +522,14 @@
         "E36"
       ],
       "status": "candidate",
-      "notes": "P030; contextual phrase, not a claim of exact historical sense; no new historical attestation claimed. Dictionary evidence supports the listed base form/sense only; see source-audit-03.md. Computing use remains an editorial extension. See source-audit-04.md for actual historical senses; no automatic spelling substitution."
+      "notes": "P030; contextual phrase, not a claim of exact historical sense; no new historical attestation claimed. Dictionary evidence supports the listed base form/sense only; see source-audit-03.md. Computing use remains an editorial extension. See source-audit-04.md for actual historical senses; no automatic spelling substitution.",
+      "manuscript_usage": {
+        "propositions": [
+          30
+        ],
+        "forms": "former ordynaunce; former ordynaunces",
+        "qualification": "Retained generation distinct from current selection."
+      }
     },
     {
       "concept_id": "rollback",
@@ -316,7 +541,14 @@
         "E37"
       ],
       "status": "candidate",
-      "notes": "P031; not full mutable state restoration; no new historical attestation claimed. See source-audit-04.md for actual historical senses; no automatic spelling substitution."
+      "notes": "P031; not full mutable state restoration; no new historical attestation claimed. See source-audit-04.md for actual historical senses; no automatic spelling substitution.",
+      "manuscript_usage": {
+        "propositions": [
+          31
+        ],
+        "forms": "retourne unto a former werke; retournyng unto A",
+        "qualification": "Title uses noun candidate; body uses verbal construction. Noun evidence unresolved."
+      }
     },
     {
       "concept_id": "sandbox",
@@ -326,7 +558,14 @@
       "classification": "constructed",
       "evidence_ids": [],
       "status": "candidate",
-      "notes": "P018; not proof of reproducibility; no new historical attestation claimed."
+      "notes": "P018; not proof of reproducibility; no new historical attestation claimed.",
+      "manuscript_usage": {
+        "propositions": [
+          18
+        ],
+        "forms": "enclosure of the maker; enclosure",
+        "qualification": "Configured restrictions, not complete isolation or determinism."
+      }
     },
     {
       "concept_id": "revision",
@@ -336,11 +575,18 @@
       "classification": "constructed",
       "evidence_ids": [],
       "status": "candidate",
-      "notes": "P022; distinct from content hash; no new historical attestation claimed."
+      "notes": "P022; distinct from content hash; no new historical attestation claimed.",
+      "manuscript_usage": {
+        "propositions": [
+          22
+        ],
+        "forms": "marke of a revision",
+        "qualification": "Revision identifier distinct from hash of serialization."
+      }
     },
     {
       "concept_id": "content-hash",
-      "headword": "marke of substaunce",
+      "headword": "marke reckened of the copye",
       "historical_gloss": "mark of substance (proposed)",
       "technical_gloss": "hash of a specified serialization/content domain",
       "classification": "constructed",
@@ -348,7 +594,14 @@
         "E36"
       ],
       "status": "candidate",
-      "notes": "P022; domain must be stated; no new historical attestation claimed. See source-audit-04.md for actual historical senses; no automatic spelling substitution."
+      "notes": "P022; domain must be stated; no new historical attestation claimed. See source-audit-04.md for actual historical senses; no automatic spelling substitution. Prior glossary headword: marke of substaunce. Selected manuscript-aligned label; this is editorial, not a new attestation.",
+      "manuscript_usage": {
+        "propositions": [
+          22
+        ],
+        "forms": "marke reckened of the copye; marke ... of the substaunce",
+        "qualification": "Hash of specified serialization, not arbitrary substance or revision identity."
+      }
     }
   ]
 }

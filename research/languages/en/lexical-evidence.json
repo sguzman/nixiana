@@ -1,5 +1,5 @@
 {
-  "version": "0.7.0",
+  "version": "0.8.0",
   "counts": {
     "period-form": 9,
     "constituent-only": 11,
@@ -92,7 +92,7 @@
     },
     {
       "concept_id": "store-path",
-      "headword": "marke of the werke",
+      "headword": "marke of a werke",
       "evidence_level": "unverified",
       "evidence_ids": [],
       "computing_sense": "editorial invention",
@@ -193,7 +193,7 @@
     },
     {
       "concept_id": "trust",
-      "headword": "credyble testimony",
+      "headword": "ordynaunce of testimony",
       "evidence_level": "unverified",
       "evidence_ids": [],
       "computing_sense": "editorial invention",
@@ -287,7 +287,7 @@
     },
     {
       "concept_id": "content-hash",
-      "headword": "marke of substaunce",
+      "headword": "marke reckened of the copye",
       "evidence_level": "constituent-only",
       "evidence_ids": [
         "E36"

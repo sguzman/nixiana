@@ -1,0 +1,545 @@
+{
+  "source": "eff839e8aa3c39a6546065726d6767cb490f222d",
+  "lexicon_version": "0.8.0",
+  "counts": {
+    "exact": 23,
+    "contextual": 6
+  },
+  "records": [
+    {
+      "concept_id": "work",
+      "headword": "werke",
+      "exact_propositions": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        16,
+        21,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "review_propositions": [
+        1,
+        2,
+        6,
+        7
+      ],
+      "forms": "werke; werkes",
+      "qualification": "Keep broad work/object metaphor; context distinguishes specification from realized object.",
+      "status": "literal-label-present"
+    },
+    {
+      "concept_id": "source",
+      "headword": "copye",
+      "exact_propositions": [
+        4,
+        21,
+        22,
+        23,
+        25,
+        31,
+        32
+      ],
+      "review_propositions": [
+        4,
+        21,
+        22,
+        23
+      ],
+      "forms": "copye; copyes",
+      "qualification": "A source exemplar, not every dependency.",
+      "status": "literal-label-present"
+    },
+    {
+      "concept_id": "dependency",
+      "headword": "thyng requysyte",
+      "exact_propositions": [
+        12
+      ],
+      "review_propositions": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "forms": "thyng requysyte; thynges requysyte",
+      "qualification": "Declared build input, not every runtime reference.",
+      "status": "literal-label-present"
+    },
+    {
+      "concept_id": "derivation",
+      "headword": "descripcion",
+      "exact_propositions": [
+        1,
+        3,
+        4,
+        5,
+        8,
+        9,
+        11,
+        12,
+        15,
+        16,
+        17,
+        18,
+        19,
+        23,
+        24,
+        25,
+        26,
+        32
+      ],
+      "review_propositions": [
+        1,
+        4,
+        5,
+        8
+      ],
+      "forms": "descripcion",
+      "qualification": "Preserve distinction from maker and fruyt.",
+      "status": "literal-label-present"
+    },
+    {
+      "concept_id": "store",
+      "headword": "store",
+      "exact_propositions": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        11,
+        14,
+        15,
+        16,
+        25,
+        26,
+        27,
+        28,
+        29,
+        31,
+        32
+      ],
+      "review_propositions": [
+        2,
+        3,
+        6,
+        7
+      ],
+      "forms": "Store; Stores",
+      "qualification": "Capitalized defined term in prose; historical stock metaphor.",
+      "status": "literal-label-present"
+    },
+    {
+      "concept_id": "realization",
+      "headword": "havynge of the werke",
+      "exact_propositions": [],
+      "review_propositions": [
+        8,
+        15,
+        25,
+        26,
+        32
+      ],
+      "forms": "have the fruyt; fruyt ... be had; havynge",
+      "qualification": "Phrase family for obtaining requested output, not necessarily construction.",
+      "status": "contextual-or-editorial-label"
+    },
+    {
+      "concept_id": "builder",
+      "headword": "maker",
+      "exact_propositions": [
+        1,
+        4,
+        5,
+        8,
+        9,
+        10,
+        17,
+        18,
+        19,
+        23,
+        26,
+        27,
+        32
+      ],
+      "review_propositions": [
+        4,
+        9,
+        10,
+        18
+      ],
+      "forms": "maker",
+      "qualification": "May denote executable builder, not necessarily person.",
+      "status": "literal-label-present"
+    },
+    {
+      "concept_id": "output",
+      "headword": "fruyt",
+      "exact_propositions": [
+        1,
+        4,
+        5,
+        8,
+        10,
+        13,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        23,
+        24,
+        25,
+        26,
+        31,
+        32
+      ],
+      "review_propositions": [
+        4,
+        5,
+        8,
+        20
+      ],
+      "forms": "fruyt; fruytes",
+      "qualification": "Named output, or realized output object as context indicates.",
+      "status": "literal-label-present"
+    },
+    {
+      "concept_id": "store-path",
+      "headword": "marke of a werke",
+      "exact_propositions": [
+        3
+      ],
+      "review_propositions": [
+        3,
+        5,
+        6,
+        7
+      ],
+      "forms": "marke of a werke; marke",
+      "qualification": "Opaque identity, not always a content hash; use full label in definitions.",
+      "status": "literal-label-present"
+    },
+    {
+      "concept_id": "closure",
+      "headword": "alle thynges requysyte",
+      "exact_propositions": [
+        12
+      ],
+      "review_propositions": [
+        12
+      ],
+      "forms": "alle thynges requysyte",
+      "qualification": "Proper build antecedents; P012 excludes starting vertex.",
+      "status": "literal-label-present"
+    },
+    {
+      "concept_id": "reference",
+      "headword": "token of another werke",
+      "exact_propositions": [],
+      "review_propositions": [
+        2,
+        13,
+        14
+      ],
+      "forms": "token of B; token of C; tokens that abide",
+      "qualification": "Recorded store reference, not GC root or actual runtime execution.",
+      "status": "contextual-or-editorial-label"
+    },
+    {
+      "concept_id": "pinning",
+      "headword": "fixyng of the copye",
+      "exact_propositions": [
+        21
+      ],
+      "review_propositions": [
+        21,
+        23
+      ],
+      "forms": "fixyng of the copye; copye fixed",
+      "qualification": "Immutable identity selection, not determinism.",
+      "status": "literal-label-present"
+    },
+    {
+      "concept_id": "channel",
+      "headword": "cours",
+      "exact_propositions": [
+        8,
+        21
+      ],
+      "review_propositions": [
+        21
+      ],
+      "forms": "cours",
+      "qualification": "P008 generic course of works is ordinary use, not channel.",
+      "status": "literal-label-present"
+    },
+    {
+      "concept_id": "drift",
+      "headword": "varyenge",
+      "exact_propositions": [],
+      "review_propositions": [
+        21,
+        23
+      ],
+      "forms": "copye that varyeth; may yet varye",
+      "qualification": "Verb family; varyenge remains optional glossary nominalization, not attested exact noun.",
+      "status": "contextual-or-editorial-label"
+    },
+    {
+      "concept_id": "substitution",
+      "headword": "takynge in stede",
+      "exact_propositions": [
+        26
+      ],
+      "review_propositions": [
+        15,
+        26
+      ],
+      "forms": "takynge in stede; brought thens",
+      "qualification": "Conditional transfer from accepted store.",
+      "status": "literal-label-present"
+    },
+    {
+      "concept_id": "binary-cache",
+      "headword": "store of werkes made",
+      "exact_propositions": [],
+      "review_propositions": [
+        15,
+        26,
+        27
+      ],
+      "forms": "another Store; distant Store",
+      "qualification": "Full glossary phrase store of werkes made is not literal manuscript label; not every other Store is a configured cache.",
+      "status": "contextual-or-editorial-label"
+    },
+    {
+      "concept_id": "reproducibility",
+      "headword": "accorde",
+      "exact_propositions": [
+        4,
+        17,
+        18,
+        20,
+        21,
+        23,
+        24,
+        32
+      ],
+      "review_propositions": [
+        19,
+        20,
+        23,
+        24
+      ],
+      "forms": "accorde; accordant",
+      "qualification": "Agreement under specified measure; finite comparison not proof.",
+      "status": "literal-label-present"
+    },
+    {
+      "concept_id": "purity",
+      "headword": "clennesse of makyng",
+      "exact_propositions": [],
+      "review_propositions": [
+        17,
+        18,
+        23
+      ],
+      "forms": "thynges without; thynges named",
+      "qualification": "Glossary phrase clennesse of makyng not literal; do not conflate pure evaluation and sandbox.",
+      "status": "contextual-or-editorial-label"
+    },
+    {
+      "concept_id": "trust",
+      "headword": "ordynaunce of testimony",
+      "exact_propositions": [
+        27
+      ],
+      "review_propositions": [
+        26,
+        27
+      ],
+      "forms": "ordynaunce of testimony; testimony ... admitted",
+      "qualification": "Policy and examination, not proof of safety.",
+      "status": "literal-label-present"
+    },
+    {
+      "concept_id": "proposition",
+      "headword": "proposicion",
+      "exact_propositions": [],
+      "review_propositions": [
+        1,
+        32
+      ],
+      "forms": "roman numbered rubric",
+      "qualification": "Metadata term proposicion not literal historical prose; do not claim attested spelling.",
+      "status": "contextual-or-editorial-label"
+    },
+    {
+      "concept_id": "build",
+      "headword": "makyng",
+      "exact_propositions": [
+        1,
+        3,
+        4,
+        5,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        31,
+        32
+      ],
+      "review_propositions": [
+        1,
+        4,
+        9,
+        10,
+        26
+      ],
+      "forms": "makyng; make ... of newe",
+      "qualification": "Local execution distinct from reuse or substitution.",
+      "status": "literal-label-present"
+    },
+    {
+      "concept_id": "store-reference-closure",
+      "headword": "compasse of a werke",
+      "exact_propositions": [
+        14
+      ],
+      "review_propositions": [
+        14,
+        28
+      ],
+      "forms": "compasse of a werke; compasse",
+      "qualification": "Reflexive store reference closure, includes starting object.",
+      "status": "literal-label-present"
+    },
+    {
+      "concept_id": "gc-root",
+      "headword": "token of kepyng",
+      "exact_propositions": [
+        28,
+        29
+      ],
+      "review_propositions": [
+        28,
+        29,
+        30
+      ],
+      "forms": "token of kepyng; tokens of kepyng",
+      "qualification": "External starting link, not reference within object.",
+      "status": "literal-label-present"
+    },
+    {
+      "concept_id": "garbage-collection",
+      "headword": "purgation of werkes unkept",
+      "exact_propositions": [
+        29
+      ],
+      "review_propositions": [
+        29
+      ],
+      "forms": "purgation of werkes unkept; taken away",
+      "qualification": "Eligibility is conditional, not instantaneous deletion.",
+      "status": "literal-label-present"
+    },
+    {
+      "concept_id": "profile-generation",
+      "headword": "former ordynaunce",
+      "exact_propositions": [
+        30
+      ],
+      "review_propositions": [
+        30
+      ],
+      "forms": "former ordynaunce; former ordynaunces",
+      "qualification": "Retained generation distinct from current selection.",
+      "status": "literal-label-present"
+    },
+    {
+      "concept_id": "rollback",
+      "headword": "retourne unto a former werke",
+      "exact_propositions": [
+        31
+      ],
+      "review_propositions": [
+        31
+      ],
+      "forms": "retourne unto a former werke; retournyng unto A",
+      "qualification": "Title uses noun candidate; body uses verbal construction. Noun evidence unresolved.",
+      "status": "literal-label-present"
+    },
+    {
+      "concept_id": "sandbox",
+      "headword": "enclosure of the maker",
+      "exact_propositions": [
+        18
+      ],
+      "review_propositions": [
+        18
+      ],
+      "forms": "enclosure of the maker; enclosure",
+      "qualification": "Configured restrictions, not complete isolation or determinism.",
+      "status": "literal-label-present"
+    },
+    {
+      "concept_id": "revision",
+      "headword": "marke of a revision",
+      "exact_propositions": [
+        22
+      ],
+      "review_propositions": [
+        22
+      ],
+      "forms": "marke of a revision",
+      "qualification": "Revision identifier distinct from hash of serialization.",
+      "status": "literal-label-present"
+    },
+    {
+      "concept_id": "content-hash",
+      "headword": "marke reckened of the copye",
+      "exact_propositions": [
+        22
+      ],
+      "review_propositions": [
+        22
+      ],
+      "forms": "marke reckened of the copye; marke ... of the substaunce",
+      "qualification": "Hash of specified serialization, not arbitrary substance or revision identity.",
+      "status": "literal-label-present"
+    }
+  ]
+}
