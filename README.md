@@ -16,7 +16,7 @@ See [roadmap](ROADMAP.md), [state](STATE.md), [historical canon](canon/world.md)
 
 ## Prototype
 
-`nix build .#en-proof` builds an English interior proof (not a complete book or a finished cover). `nix flake check` checks the current prototype. The initial flake still needs a committed lock and actual build verification; see STATE.md.
+`nix build .#v01-en-proof` (alias `.#en-proof`) is the four-leaf English interior proof target (not a complete book or finished cover). It is designed to produce a PDF and four rendered page images; `nix flake check` validates structural invariants. Build and lock remain unverified; see [publishing pipeline](docs/publishing.md) and STATE.md.
 
 ## Series
 

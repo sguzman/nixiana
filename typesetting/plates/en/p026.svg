@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="186" viewBox="0 0 440 186">
+<rect x="7" y="6" width="426" height="173" fill="none" stroke="#211C16" stroke-width="1.15" />
+<rect x="10" y="9" width="420" height="167" fill="none" stroke="#211C16" stroke-width="1.15" />
+<rect x="161" y="16" width="118" height="27" fill="#D92F24" stroke="#211C16" stroke-width="1.15" />
+<text x="220" y="33" text-anchor="middle" font-family="Libertinus Serif, serif" font-size="12" fill="#211C16" style="fill:#fff">Sought fruyt</text>
+<path d="M180 43L88.7863782055889 70.55411491706168" fill="none" stroke="#211C16" stroke-width="1.25" /><path d="M84 72L89.59607385203437 73.23448671219147L87.97668255914344 67.8737431219319Z" fill="#211C16"/>
+<path d="M220 43L220 67" fill="none" stroke="#211C16" stroke-width="1.25" /><path d="M220 72L222.8 67L217.2 67Z" fill="#211C16"/>
+<path d="M260 43L351.2136217944111 70.55411491706168" fill="none" stroke="#211C16" stroke-width="1.25" /><path d="M356 72L352.02331744085654 67.8737431219319L350.40392614796565 73.23448671219147Z" fill="#211C16"/>
+<rect x="32" y="72" width="104" height="32" fill="#075A95" stroke="#211C16" stroke-width="1.15" />
+<text x="84" y="92" text-anchor="middle" font-family="Libertinus Serif, serif" font-size="12" fill="#211C16" style="fill:#fff">In Store</text>
+<rect x="168" y="72" width="104" height="32" fill="#075A95" stroke="#211C16" stroke-width="1.15" />
+<text x="220" y="92" text-anchor="middle" font-family="Libertinus Serif, serif" font-size="12" fill="#211C16" style="fill:#fff">Another Store</text>
+<circle cx="356" cy="88" r="21" fill="#F8C21D" stroke="#211C16" stroke-width="1.15"/>
+<text x="356" y="92" text-anchor="middle" font-family="Libertinus Serif, serif" font-size="10" fill="#211C16" >Makyng</text>
+<path d="M84 104L175.27156700347567 135.37460115744477" fill="none" stroke="#211C16" stroke-width="1.25" /><path d="M180 137L176.1817903553066 132.72667867939114L174.36134365164475 138.0225236354984Z" fill="#211C16"/>
+<path d="M220 104L220 132" fill="none" stroke="#211C16" stroke-width="1.25" /><path d="M220 137L222.8 132L217.2 132Z" fill="#211C16"/>
+<path d="M356 109L264.8 135.6" fill="none" stroke="#211C16" stroke-width="1.25" /><path d="M260 137L265.584 138.28799999999998L264.016 132.912Z" fill="#211C16"/>
+<text x="135" y="124" text-anchor="middle" font-family="Libertinus Serif, serif" font-size="10" fill="#211C16" >reuse</text>
+<text x="261" y="119" text-anchor="middle" font-family="Libertinus Serif, serif" font-size="10" fill="#211C16" >if admitted</text>
+<rect x="161" y="137" width="118" height="26" fill="#075A95" stroke="#211C16" stroke-width="1.15" />
+<text x="220" y="154" text-anchor="middle" font-family="Libertinus Serif, serif" font-size="12" fill="#211C16" style="fill:#fff">Fruyt had</text>
+<text x="220" y="174" text-anchor="middle" font-family="Libertinus Serif, serif" font-size="10" fill="#211C16" font-style="italic">Either route may faile.</text>
+</svg>

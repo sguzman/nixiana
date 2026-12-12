@@ -1,0 +1,43 @@
+name: Volume I English proof
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: cachix/install-nix-action@3dc140bfc76c49fbd4dd958429132e3746bcb086 # v31
+      - name: Bootstrap lock only if missing
+        run: |
+          if [ ! -f flake.lock ]; then
+            nix flake lock
+          fi
+          echo 'NIXIANA_LOCK_BEGIN'
+          cat flake.lock
+          echo 'NIXIANA_LOCK_END'
+      - name: Build and check four leaves
+        run: |
+          nix flake check --no-write-lock-file
+          nix build .#v01-en-proof --no-write-lock-file
+          cat result/pdfinfo.txt
+          cat result/typst-version.txt
+      - name: Upload lock and proofs
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: nixiana-v01-en-proof
+          path: |
+            flake.lock
+            result/nixiana-v01-en-proof.pdf
+            result/pages/*.png
+            result/pdfinfo.txt
+            result/typst-version.txt
+          if-no-files-found: warn

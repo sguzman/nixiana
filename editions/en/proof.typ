@@ -1,23 +1,14 @@
-#import "../../typesetting/style.typ": leaf, process-diagram, scarlet
+#import "../../typesetting/style.typ": leaf, proposition
 #show: leaf
-
-#align(center)[
-  #text(size: 11pt, style: "italic")[BOOK I. · PROP. IV.]
-  #v(4mm)
-  #text(size: 18pt, weight: "bold")[OF DERIVATIONS AND THE STORE.]
-]
-#v(3mm)
-#text(size: 32pt, weight: "bold", fill: scarlet)[A] #emph[derivation in the Art of Nix is a certain prescription of a work, wherein the instruments and antecedents thereof are declared.]
-
-When a work is required, let the prescription first be known, together with those works upon which it dependeth. The builder then performeth the appointed labour, and the fruit thereof is received into the Store.
-
-#v(4mm)
-#process-diagram
-#align(center)[#emph[Fig. 1. — The course of a work from its source unto the Store.]]
-#v(4mm)
-
-Yet let no man infer from the agreement of prescriptions alone that their fruits must in all circumstances agree: for a builder may admit uncertainty into the work. It is therefore requisite to examine the fruits themselves.
-
-The Store preserveth the works already received, that they may be employed again without needless repetition.
-
-#align(right)[_Q. E. D._]
+#let data = json("../../volumes/v01/proofs/en/drafts.json")
+#let plates = (
+  (path: "../../typesetting/plates/en/p004.svg", caption: "Fig. IV. — Of the makyng of a werke."),
+  (path: "../../typesetting/plates/en/p012.svg", caption: "Fig. XII. — Of the thynges requysyte."),
+  (path: "../../typesetting/plates/en/p021.svg", caption: "Fig. XXI. — The copye fixed and the copye varyenge."),
+  (path: "../../typesetting/plates/en/p026.svg", caption: "Fig. XXVI. — The wayes by which a fruyt may be had."),
+)
+#assert.eq(data.proofs.len(), plates.len())
+#for (i, p) in data.proofs.enumerate() {
+  if i > 0 { pagebreak() }
+  proposition(p, plates.at(i).path, plates.at(i).caption)
+}

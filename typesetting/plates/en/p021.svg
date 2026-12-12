@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="166" viewBox="0 0 440 166">
+<rect x="7" y="6" width="426" height="153" fill="none" stroke="#211C16" stroke-width="1.15" />
+<rect x="10" y="9" width="420" height="147" fill="none" stroke="#211C16" stroke-width="1.15" />
+<text x="182" y="29" text-anchor="middle" font-family="Libertinus Serif, serif" font-size="12" fill="#211C16" font-style="italic">First tyme</text>
+<text x="346" y="29" text-anchor="middle" font-family="Libertinus Serif, serif" font-size="12" fill="#211C16" font-style="italic">Second tyme</text>
+<path d="M16 36L424 36" fill="none" stroke="#211C16" stroke-width="1.25" />
+<path d="M16 91L424 91" fill="none" stroke="#211C16" stroke-width="1.25" />
+<path d="M105 36L105 150" fill="none" stroke="#211C16" stroke-width="1.25" />
+<text x="60" y="62" text-anchor="middle" font-family="Libertinus Serif, serif" font-size="12" fill="#211C16" >Course</text>
+<text x="60" y="119" text-anchor="middle" font-family="Libertinus Serif, serif" font-size="12" fill="#211C16" >Fixed copye</text>
+<rect x="151" y="46" width="62" height="28" fill="#075A95" stroke="#211C16" stroke-width="1.15" /><text x="182" y="64" text-anchor="middle" font-family="Libertinus Serif, serif" font-size="11" fill="#211C16" style="fill:#fff">Copye A</text>
+<rect x="315" y="46" width="62" height="28" fill="#D92F24" stroke="#211C16" stroke-width="1.15" /><text x="346" y="64" text-anchor="middle" font-family="Libertinus Serif, serif" font-size="11" fill="#211C16" style="fill:#fff">Copye B</text>
+<path d="M213 60L310 60" fill="none" stroke="#211C16" stroke-width="1.25" /><path d="M315 60L310 57.2L310 62.8Z" fill="#211C16"/>
+<text x="264" y="50" text-anchor="middle" font-family="Libertinus Serif, serif" font-size="10" fill="#211C16" >new copye</text>
+<rect x="151" y="105" width="62" height="28" fill="#075A95" stroke="#211C16" stroke-width="1.15" /><text x="182" y="123" text-anchor="middle" font-family="Libertinus Serif, serif" font-size="11" fill="#211C16" style="fill:#fff">Copye A</text>
+<rect x="315" y="105" width="62" height="28" fill="#075A95" stroke="#211C16" stroke-width="1.15" /><text x="346" y="123" text-anchor="middle" font-family="Libertinus Serif, serif" font-size="11" fill="#211C16" style="fill:#fff">Copye A</text>
+<path d="M213 119L310 119" fill="none" stroke="#211C16" stroke-width="1.25" stroke-dasharray="3 3"/><path d="M315 119L310 116.2L310 121.8Z" fill="#211C16"/>
+<text x="264" y="108" text-anchor="middle" font-family="Libertinus Serif, serif" font-size="10" fill="#211C16" >same marke</text>
+<text x="264" y="147" text-anchor="middle" font-family="Libertinus Serif, serif" font-size="10" fill="#211C16" font-style="italic">The name of the course abideth.</text>
+</svg>

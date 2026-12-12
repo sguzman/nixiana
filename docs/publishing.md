@@ -1,0 +1,14 @@
+# Publishing pipeline — P04
+
+Current target is **interior proof only**, four sample leaves, no cover or title page. The data source is volumes/v01/proofs/en/drafts.json. The Typst entrypoint reads the JSON at compile time; layout lives in typesetting/style.typ. Four English vector plates are stored under typesetting/plates/en. Their geometry is original and their labels currently embedded in SVG; later locale-aware generation is a future requirement, not implemented. Plates are prototypes; P004 includes a dotted store membership relation, P012 a diamond of prerequisites, P021 source identity in two time columns, P026 availability routes. P026 is a simplified conceptual diagram, not an exhaustive failure/fallback flowchart; it needs visual/semantic inspection before approval.
+
+## Commands
+
+- `nix flake lock` — bootstrap missing lock; review and commit the generated lock, never fabricate narHash.
+- `nix build .#v01-en-proof` — four-leaf PDF, PNGs and metadata in result.
+- `nix flake check` — exact four-page count, expected IDs on each page, four PNGs, nonempty PDF and structured draft sanity check.
+- `nix develop` — Typst/Poppler/jq shell.
+
+Pinned nixpkgs commit b6018f87da91d19d0ab4cf979885689b469cdd41 (nixos-25.11 branch GitHub API returned June 30, 2026 committer date). The input is fixed by revision but lock and actual evaluation are not yet verified. Typst bundled fonts only; --ignore-system-fonts, Libertinus Serif. Timestamp zero is an editorial build setting. Byte reproducibility across multiple builds/architectures remains untested. CI x86_64 Linux only; aarch64 target declared, not exercised. Actions pinned to fetched commit SHAs; read-only checkout, no repository write, no secrets.
+
+CI emits the generated lock to logs, then checks and builds. When successful, inspect artifact pages at reading scale for overflow, text/figure alignment, glyphs, line direction, source resemblance and typographic quality. Automated page count and text extraction are not a substitute for visual QA. No user QA request until successful build and internal inspection. If CI workflow creation or execution fails, record exact error and recover. Original cover and reference binary transfer are separate outstanding work.

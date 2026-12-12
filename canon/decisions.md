@@ -43,3 +43,6 @@ See research/languages/en/source-audit-02.md for alternatives, source URLs and r
 | D021 | 2026-12-12 | Labeled geometry and edge direction, no Q.E.D. on contingent engineering claims | Delegated pilot design | design/diagram-grammar.md and four-proof audit; visual QA pending |
 
 Technical references in volumes/v01/technical/proof-audit.md. Candidate English phrases and titles remain subject to linguistic review.
+
+| D022 | 2026-12-12 | Exact nixpkgs revision and volume-aware four-leaf target; read-only CI | Delegated implementation, runtime unverified | docs/publishing.md; existing en-proof alias retained |
+| D023 | 2026-12-12 | Reusable Typst layout reads structured manuscript; English SVG plates as first proof | Delegated pilot, visual QA pending | typesetting/style.typ and plates; embedded labels to be localized later |
