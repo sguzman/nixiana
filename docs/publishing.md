@@ -18,3 +18,6 @@ Run 49008857323 generated the lock successfully, then failed evaluation because 
 
 ## Successful build and review
 Run 49009143740 passed all stages, artifact 16630704817 downloaded and SHA-256 verified. Typst 0.14.2, four pages and four PNGs. See design/reviews/visual-01.md for visual findings and unverified second iteration. CI still checks page count and ID placement. No full release or cover.
+
+## Recovery run 05
+Run 49014959654, commit ca6f365dd28536ea91231ad9c8fd99ecaadfb728, passed lock verification, build/check and artifact upload. Artifact 16634147127 (GitHub digest sha256:0d174e90370f74c01104adc538977a0142dc43cf9b5e04fe23acfdae014b204f) downloaded via connector. Revised pages not yet visually inspected. Book I text expansion is independent of the four-leaf proof target.

@@ -51,3 +51,5 @@ Technical references in volumes/v01/technical/proof-audit.md. Candidate English 
 
 | D025 | 2026-12-12 | Initial four-page visual direction approved, final book still subject to review | User approved initial direction | design/reviews/visual-02.md; second render not approved |
 | D026 | 2026-12-12 | Moderate typography and make CI structural checks diagnostic after failed refinement | Delegated recovery | design/reviews/visual-02.md; next build pending |
+
+| D027 | 2026-12-12 | Preserve separate four-leaf proof while completing Book I manuscript; unify source before release | Delegated implementation | volumes/v01/manuscript/en/README.md; duplicate P004 currently synchronized |
