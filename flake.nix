@@ -80,7 +80,28 @@
             cat "$out/pdfinfo.txt"
             typst --version > "$out/typst-version.txt"
           '';
-        in { v01-en-incunable-proof = incunable; v01-en-proof = proof; en-proof = proof; v01-en-book-i = bookI; default = proof; });
+          incunableBookI = pkgs.runCommand "nixiana-v01-en-incunable-book-i" {
+            nativeBuildInputs = [ pkgs.typst pkgs.poppler-utils pkgs.jq pkgs.libxml2 pkgs.python3 ];
+          } ''
+            mkdir -p "$out/pages"
+            for plate in ${self}/typesetting/plates/incunable/en/*.svg ${self}/typesetting/ornaments/*.svg; do
+              xmllint --noout "$plate"
+            done
+            typst fonts --ignore-system-fonts --font-path ${pkgs.texlive.pkgs.missaali.tex} > "$out/fonts.txt"
+            grep -Fi Missaali "$out/fonts.txt"
+            typst compile --root ${self} --ignore-system-fonts --font-path ${pkgs.texlive.pkgs.missaali.tex} --creation-timestamp 0 ${self}/editions/en/incunable-book-i.typ "$out/nixiana-v01-en-incunable-book-i.pdf"
+            pdfinfo "$out/nixiana-v01-en-incunable-book-i.pdf" > "$out/pdfinfo.txt"
+            pdffonts "$out/nixiana-v01-en-incunable-book-i.pdf" > "$out/pdffonts.txt"
+            grep -Fi Missaali "$out/pdffonts.txt"
+            jq '.propositions | map({id,seq,title,claim,body})' ${self}/volumes/v01/manuscript/en/book-i.json > "$out/trace.json"
+            jq -e '[.[].seq] == [1,2,3,4,5,6,7,8]' "$out/trace.json"
+            pdftotext -raw "$out/nixiana-v01-en-incunable-book-i.pdf" "$out/extracted.txt"
+            python3 ${self}/scripts/check-incunable-text.py "$out/trace.json" "$out/extracted.txt"
+            pdftoppm -r 144 -png "$out/nixiana-v01-en-incunable-book-i.pdf" "$out/pages/leaf"
+            cat "$out/pdfinfo.txt"
+            typst --version > "$out/typst-version.txt"
+          '';
+        in { v01-en-incunable-book-i = incunableBookI; v01-en-incunable-proof = incunable; v01-en-proof = proof; en-proof = proof; v01-en-book-i = bookI; default = proof; });
       checks = forSystems (pkgs: {
         v01-en-proof = self.packages.${pkgs.stdenv.hostPlatform.system}.v01-en-proof;
         v01-en-book-i = self.packages.${pkgs.stdenv.hostPlatform.system}.v01-en-book-i;

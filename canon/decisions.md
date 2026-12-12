@@ -68,3 +68,5 @@ Technical references in volumes/v01/technical/proof-audit.md. Candidate English 
 | D033 | 2026-12-12 | Missaali 2.0 textura as temporary historically sourced proxy, not final English bâtarde | Delegated comparator | design/typefaces.md; CI and actual glyph review pending |
 
 | D034 | 2026-12-12 | Adopt Prototype B visual direction and preserve Missaali as approved baseline | User approved | First B render; further period/locale research and final design review remain open |
+
+| D035 | 2026-12-12 | Preserve B1 baseline; test B2 mirrored page margin with anchored opening and independently flowing remainder; original opening H | Delegated implementation, unrendered | design/incunable-flow.md |

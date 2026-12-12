@@ -28,3 +28,5 @@ Run 49014959654, commit ca6f365dd28536ea91231ad9c8fd99ecaadfb728, passed lock ve
 Run 49016921043 passed both build targets. Book I artifact 16634614510 SHA-256 independently verified; eight pages confirmed and contact sheet inspected. See design/reviews/book-i-01.md. Full-size visual QA pending.
 
 Historical B target: `nix build .#v01-en-incunable-proof` (separate workflow and artifact). Uses pinned TeX Live Missaali dependency, XML validation, font inventory and embedding checks, source trace and title extraction. No fixed page count; check prose/figure completeness and actual page parity visually. First build pending.
+
+`nix build .#v01-en-incunable-book-i` is B2 full Book I. Separate historical artifact; exact page count not imposed. Adds strict normalized extraction checks for all 8 titles, claims and paragraphs, using a small Python build-only verifier. B1 and A remain available. First CI run pending.

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="100" viewBox="0 0 132 100"><circle cx="24" cy="31" r="17" fill="#F8C21D" stroke="#211C16" stroke-width="1.5"/>
+<circle cx="66" cy="31" r="17" fill="#F8C21D" stroke="#211C16" stroke-width="1.5"/>
+<circle cx="108" cy="31" r="17" fill="#F8C21D" stroke="#211C16" stroke-width="1.5"/>
+<text x="24" y="35" font-family="Libertinus Serif, serif" font-size="12" text-anchor="middle" fill="#211C16">I</text>
+<text x="66" y="35" font-family="Libertinus Serif, serif" font-size="12" text-anchor="middle" fill="#211C16">II</text>
+<text x="108" y="35" font-family="Libertinus Serif, serif" font-size="12" text-anchor="middle" fill="#211C16">III</text>
+<path d="M41 31L49 31" fill="none" stroke="#211C16" stroke-width="1.5" stroke-dasharray="3 3"/>
+<path d="M83 31L91 31" fill="none" stroke="#211C16" stroke-width="1.5" stroke-dasharray="3 3"/>
+<rect x="13" y="63" width="22" height="22" fill="#D92F24" stroke="#211C16" stroke-width="1.5"/>
+<rect x="55" y="63" width="22" height="22" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
+<path d="M24 48L24 63" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<path d="M66 48L66 63" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<path d="M108 48L108 67" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<path d="M102 67L114 67" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<path d="M102 67L102 83" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<path d="M114 67L114 83" fill="none" stroke="#211C16" stroke-width="1.5"/></svg>

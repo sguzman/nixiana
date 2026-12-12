@@ -9,3 +9,5 @@ B implementation now separate `v01-en-incunable-proof` target: P001–P004 and P
 B first render verified at 70be87a; CI 49019127544, artifact 16635916454. Two pages; see reviews/incunable-01.md. Await directional user feedback before rollout.
 
 2026-12-12: user approved B direction, explicitly praised typography. B is now the active visual baseline; A remains archival. Final layout, figures, exact regional type choice and release remain open.
+
+B2: separate full Book I target v01-en-incunable-book-i; B1 remains the approved five-proposition comparator. See incunable-flow.md. First build pending.
