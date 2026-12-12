@@ -7,3 +7,5 @@ B: controlled incunable grammar candidate, evidence ledger L01–L08. Separate t
 B implementation now separate `v01-en-incunable-proof` target: P001–P004 and P012, compact diagrams, Missaali proxy and continuous proposition blocks. CI and visual evaluation pending; no A changes.
 
 B first render verified at 70be87a; CI 49019127544, artifact 16635916454. Two pages; see reviews/incunable-01.md. Await directional user feedback before rollout.
+
+2026-12-12: user approved B direction, explicitly praised typography. B is now the active visual baseline; A remains archival. Final layout, figures, exact regional type choice and release remain open.

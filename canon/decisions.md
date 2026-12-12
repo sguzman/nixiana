@@ -66,3 +66,5 @@ Technical references in volumes/v01/technical/proof-audit.md. Candidate English 
 
 | D032 | 2026-12-12 | Test 170×235 mm sheet with 100mm text measure and 40mm exterior lane; catalog benchmarks not scan measurements | Delegated B pilot | design/layout-metrics.md |
 | D033 | 2026-12-12 | Missaali 2.0 textura as temporary historically sourced proxy, not final English bâtarde | Delegated comparator | design/typefaces.md; CI and actual glyph review pending |
+
+| D034 | 2026-12-12 | Adopt Prototype B visual direction and preserve Missaali as approved baseline | User approved | First B render; further period/locale research and final design review remain open |
