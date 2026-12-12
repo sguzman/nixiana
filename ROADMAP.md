@@ -9,8 +9,8 @@
 | P04 | Reproducible Nix publishing pipeline, lock, checks, fonts, PDF and page rendering | First x86_64 CI build passed; lock and artifact verified; repeat-build/other architecture pending |
 | P05 | Cover recreation and 3-5 visually polished English proof leaves; no title page | Prototype A superseded by user critique; freeze as comparison; P05B active |
 | P05B | Historical layout grammar, witness measurements, licensed type proxies, 2–4 page B proof, user comparison gate | B1 approved; continuous Book I B2 source and plates committed; CI/visual inspection, scan measurements and refinements pending |
-| P06 | Volume I English manuscript outline, technical fact check, proposition sequence and diagram grammar | 32 outlined; 14 drafted (Book I complete and four Book II propositions); source verification pending for desk-reviewed drafts; 18 unwritten |
-| P07 | Volume I English complete draft and editorial review | Book I eight-leaf CI passed and contact sheet inspected; Book II 4/8 drafted; Books III/IV one proof each; editorial and final layout pending |
+| P06 | Volume I English manuscript outline, technical fact check, proposition sequence and diagram grammar | 32 outlined; 18 drafted (Books I and II complete; one each III/IV); source and linguistic review pending; 14 unwritten |
+| P07 | Volume I English complete draft and editorial review | Book I eight-leaf CI passed and contact sheet inspected; Book II 8/8 first-pass draft; Books III/IV one proof each; editorial and final layout pending |
 | P08 | German, Italian, Dutch, French, Spanish, Danish and Latin pilot leaves with independent research dossiers | Pending |
 | P09 | Complete Volume I in reviewed editions; common proposition IDs, locale-specific typography and diagrams | Pending |
 | P10 | Cross-edition visual QA, print and digital outputs, provenance and release | Pending |
