@@ -1,4 +1,4 @@
-// First layout proof; not a claim of a historically exact typeface.
+// Second layout proof: bolder period-inspired hierarchy; not a historically exact typeface.
 #let ink = rgb("#211C16")
 #let paper = rgb("#F4E5C7")
 #let scarlet = rgb("#D92F24")
@@ -8,8 +8,8 @@
 
 #let leaf(body) = {
   set page(width: 170mm, height: 235mm, margin: (top: 14mm, bottom: 16mm, x: 16mm), fill: paper)
-  set text(font: "Libertinus Serif", size: 11pt, fill: ink)
-  set par(justify: true, leading: 0.62em, spacing: 0.95em)
+  set text(font: "Libertinus Serif", size: 12.5pt, fill: ink)
+  set par(justify: true, leading: 0.78em, spacing: 1.12em)
   body
 }
 
@@ -22,26 +22,28 @@
 
 #let proposition(p, plate, caption) = {
   align(center)[
-    #text(size: 9pt, tracking: 1pt)[BOOK #romans.at(p.book - 1) · PROP. #p.seq]
-    #v(1.5mm)
+    #text(size: 10pt, tracking: 0.8pt)[BOOK #romans.at(p.book - 1) · PROP. #numbering("I", p.seq)]
+    #v(1.8mm)
     #rule()
-    #v(2mm)
-    #text(size: 17pt, weight: "bold")[#p.title]
+    #v(0.8mm)
+    #line(length: 100%, stroke: 1.3pt + ink)
+    #v(3mm)
+    #text(size: 18pt, weight: "bold")[#p.title]
     #v(1mm)
     #ornament()
   ]
   v(2mm)
   block(inset: (left: 3mm, right: 3mm, top: 1mm, bottom: 1mm))[
-    #set text(size: 13pt, style: "italic")
-    #text(fill: scarlet, size: 23pt, weight: "bold")[#p.claim.slice(0, 1)]#p.claim.slice(1)
+    #set text(size: 14pt, style: "italic")
+    #box(inset: 2.5pt, fill: ink, stroke: 0.8pt + gold)[#text(fill: paper, size: 24pt, weight: "bold", style: "normal")[#p.claim.slice(0, 1)]]#h(1.5pt)#p.claim.slice(1)
   ]
   v(2mm)
   let paragraphs = p.body.split("\n\n")
   [#paragraphs.at(0)]
-  v(1mm)
+  v(2mm)
   align(center)[#image(plate, width: 100%)]
   v(1mm)
-  align(center)[#text(size: 9pt, style: "italic")[#caption]]
+  align(center)[#text(size: 10.5pt, style: "italic")[#caption]]
   v(2mm)
   for paragraph in paragraphs.slice(1) {
     [#paragraph]

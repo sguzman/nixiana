@@ -15,3 +15,6 @@ CI emits the generated lock to logs, then checks and builds. When successful, in
 
 ## CI recovery 01
 Run 49008857323 generated the lock successfully, then failed evaluation because poppler_utils was renamed to poppler-utils. Genuine generated lock recovered from job 150742854208 logs and committed. CI now requires the committed lock. Actual PDF compilation remains pending.
+
+## Successful build and review
+Run 49009143740 passed all stages, artifact 16630704817 downloaded and SHA-256 verified. Typst 0.14.2, four pages and four PNGs. See design/reviews/visual-01.md for visual findings and unverified second iteration. CI still checks page count and ID placement. No full release or cover.

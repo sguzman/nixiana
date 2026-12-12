@@ -46,3 +46,5 @@ Technical references in volumes/v01/technical/proof-audit.md. Candidate English 
 
 | D022 | 2026-12-12 | Exact nixpkgs revision and volume-aware four-leaf target; read-only CI | Delegated implementation, runtime unverified | docs/publishing.md; existing en-proof alias retained |
 | D023 | 2026-12-12 | Reusable Typst layout reads structured manuscript; English SVG plates as first proof | Delegated pilot, visual QA pending | typesetting/style.typ and plates; embedded labels to be localized later |
+
+| D024 | 2026-12-12 | Enlarge body and hierarchy, framed initials, double rules, Roman proposition headings; preserve semantic diagram colors | Delegated visual pilot, re-render pending | design/reviews/visual-01.md; no final visual approval |
