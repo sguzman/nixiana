@@ -1,4 +1,4 @@
-# English dossier — v0.1
+# English dossier — v0.2
 
 Status: pilot house style, not authenticated period reconstruction. D009–D011. Region Westminster/London; linguistic horizon 1475–1500; intended speaker a learned vernacular translator addressing technically literate readers. Fictional origin 1495 Nuremberg; English witness publication date not set. Genre: mathematical/artisanal treatise with numbered propositions and explanatory examples.
 
@@ -35,3 +35,7 @@ Generic Shakespearean register (too late and nonspecific); random final e and y 
 ## Pilot workflow
 
 Write normalized modern semantic gloss → consult attestation ledger → choose/record terms → compose localized prose → back-check meaning → inspect typography. No historical-language specialist review has occurred. The first four propositions remain technical-audit pending; no claim of release-ready historical English. Lexicon candidates must not be treated as final and should be revised with primary attestations. Record each change in canon/decisions.md and the lexicon version log.
+
+## Audit 02 addendum
+
+See [source audit 02](source-audit-02.md) for precise source locations, new attestations and rejected alternatives. The 1486 Boke of Saint Albans supplies independently authored/compiled figure-based technical prose, not Westminster orthographic authority. Adopt figure-reference and contrastive definitions as a pilot rhetorical structure. Caxton's descripcion, makyng and accorde now have direct transcription evidence. Direct MED validation and independent general prose still pending. Prior 1481 Mirrour text remains unrecovered; later bibliographic description is not a leaf inspection.

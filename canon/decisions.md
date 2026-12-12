@@ -21,3 +21,15 @@ This ledger is a public project deliverable, not merely build documentation. Rec
 ## Change procedure
 
 Add a new row or detailed decision record, not silent revisions. For language decisions, cite attestation IDs, affected concept IDs and edition(s); list rejected alternatives. Mark claims as verified-source, provisional, fictional or deliberate anachronism. A policy may be adopted for a pilot without claiming the historical reconstruction is validated. Keep public editorial exposition separate from internal handoff; no invented quotations or bibliographic details.
+
+## Audit 02 decisions
+
+| ID | Date | Decision | Status / authority | Rationale |
+|---|---|---|---|---|
+| D014 | 2026-12-12 | descripcion replaces declaracion in English pilot | Delegated, provisional | E11 direct Caxton form, constructed technical extension |
+| D015 | 2026-12-12 | accorde replaces concordaunce in English pilot | Delegated, provisional | E13 direct Caxton agreement sense |
+| D016 | 2026-12-12 | makyng denotes local construction, not all realization | Delegated, technical clarification | E12; realization can include substitution |
+| D017 | 2026-12-12 | Figure-reference, contrastive definitions and multilingual glosses as rhetorical model | Delegated, provisional | E17–E20; independent 1486 technical prose, not Westminster dialect authority |
+| D018 | 2026-12-12 | Preserve diplomatic source forms separately from house spelling | Delegated, provisional | State Library Victoria spelling discussion; no arbitrary final e |
+
+See research/languages/en/source-audit-02.md for alternatives, source URLs and remaining gaps.

@@ -5,7 +5,7 @@
 | P00 | Repository scaffold, state, canonical constraints, initial Typst proof | In progress: source authored; build unverified |
 | P01 | Recover original title and cover, archive three generated pages, source provenance and rights | Pending; three library images located |
 | P02 | Research and settle year, region, material culture, chronology, language family and permitted visual anachronisms | Working anchor and source map committed; material/typographic evidence pending |
-| P03 | English register/orthography guide, source corpus and versioned conceptual lexicon | In progress: pilot house style, 7 observed forms, 20 candidate terms; direct dictionary and prose validation pending |
+| P03 | English register/orthography guide, source corpus and versioned conceptual lexicon | In progress: pilot house style, 17 observed forms/features, 1 later bibliographic quotation, 20 candidate terms v0.2; independent technical witness inspected, dictionary/general prose validation pending |
 | P04 | Reproducible Nix publishing pipeline, lock, checks, fonts, PDF and page rendering | Pending |
 | P05 | Cover recreation and 3-5 visually polished English proof leaves; no title page | Pending |
 | P06 | Volume I English manuscript outline, technical fact check, proposition sequence and diagram grammar | Outline authored (32 propositions); source verification and diagram grammar pending |

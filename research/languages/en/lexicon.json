@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "edition": "en",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "status": "pilot-candidates-not-approved",
   "terms": [
     {
@@ -35,20 +35,23 @@
       "technical_gloss": "declared build input",
       "classification": "constructed",
       "evidence_ids": [
-        "E03"
+        "E03",
+        "E14"
       ],
       "status": "candidate",
-      "notes": "Phrase proposed; only requysyte attested in E03."
+      "notes": "Proposed singular phrase; requysyte and thynges occur together in Caxton but this word order is editorial."
     },
     {
       "concept_id": "derivation",
-      "headword": "declaracion",
-      "historical_gloss": "declaration or description",
+      "headword": "descripcion",
+      "historical_gloss": "description or exposition",
       "technical_gloss": "formal builder specification",
       "classification": "semantic-extension",
-      "evidence_ids": [],
+      "evidence_ids": [
+        "E11"
+      ],
       "status": "candidate",
-      "notes": "Candidate; historical entry and exact sense pending."
+      "notes": "Preferred pilot label over declaracion: direct Caxton witness; formal builder specification is a fictional semantic extension. Must not imply a complete executable description by historical sense alone."
     },
     {
       "concept_id": "store",
@@ -58,7 +61,7 @@
       "classification": "semantic-extension",
       "evidence_ids": [],
       "status": "candidate",
-      "notes": "Historical form/sense needs direct dictionary verification."
+      "notes": "Historical form/sense needs direct dictionary verification. Search recovered secondary dictionary pointers but not direct MED entry; do not count as validated."
     },
     {
       "concept_id": "realization",
@@ -66,9 +69,11 @@
       "historical_gloss": "making",
       "technical_gloss": "realization of a derivation",
       "classification": "semantic-extension",
-      "evidence_ids": [],
+      "evidence_ids": [
+        "E12"
+      ],
       "status": "candidate",
-      "notes": "Candidate spelling and sense not yet verified."
+      "notes": "Attested makyng in Caxton; historical making is narrower than Nix realization, which can include substitution. Define realization as broader act of making a work available; use makyng for local construction and obtaining for substitution."
     },
     {
       "concept_id": "builder",
@@ -107,10 +112,11 @@
       "technical_gloss": "transitive input dependency closure",
       "classification": "constructed",
       "evidence_ids": [
-        "E03"
+        "E03",
+        "E14"
       ],
       "status": "candidate",
-      "notes": "Distinguish runtime store closure; phrase not attested."
+      "notes": "Phrase built from observed thynges and requysyte; exact phrase not attested. Distinguish input dependencies from runtime references."
     },
     {
       "concept_id": "reference",
@@ -182,13 +188,15 @@
     },
     {
       "concept_id": "reproducibility",
-      "headword": "concordaunce",
+      "headword": "accorde",
       "historical_gloss": "agreement",
       "technical_gloss": "output agreement under defined comparison",
       "classification": "semantic-extension",
-      "evidence_ids": [],
+      "evidence_ids": [
+        "E13"
+      ],
       "status": "candidate",
-      "notes": "Candidate form and sense need verification."
+      "notes": "Prefer directly attested accorde to unsupported concordaunce for the pilot. Define agreement of independently realized outputs under stated conditions; not universal determinism."
     },
     {
       "concept_id": "purity",
