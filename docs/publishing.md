@@ -21,3 +21,6 @@ Run 49009143740 passed all stages, artifact 16630704817 downloaded and SHA-256 v
 
 ## Recovery run 05
 Run 49014959654, commit ca6f365dd28536ea91231ad9c8fd99ecaadfb728, passed lock verification, build/check and artifact upload. Artifact 16634147127 (GitHub digest sha256:0d174e90370f74c01104adc538977a0142dc43cf9b5e04fe23acfdae014b204f) downloaded via connector. Revised pages not yet visually inspected. Book I text expansion is independent of the four-leaf proof target.
+
+## Continuous Book I interior target
+`nix build .#v01-en-book-i` produces an eight-leaf draft PDF, PNGs and metadata. It uses canonical book-i.json; the four-leaf sample resolves P004 from that same source. Both targets use shared page-count, sequence, per-page ID and PNG checks. CI uploads separate artifacts. New target not yet tested; existing four-leaf layout unchanged. This is not the 60–100-page final Volume I. Seven new SVGs are authored, not visually approved; locale-specific label generation remains pending.

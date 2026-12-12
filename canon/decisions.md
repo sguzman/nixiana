@@ -53,3 +53,5 @@ Technical references in volumes/v01/technical/proof-audit.md. Candidate English 
 | D026 | 2026-12-12 | Moderate typography and make CI structural checks diagnostic after failed refinement | Delegated recovery | design/reviews/visual-02.md; next build pending |
 
 | D027 | 2026-12-12 | Preserve separate four-leaf proof while completing Book I manuscript; unify source before release | Delegated implementation | volumes/v01/manuscript/en/README.md; duplicate P004 currently synchronized |
+
+| D028 | 2026-12-12 | Book I JSON canonical; four-leaf proof refers to P004 rather than duplicating text; separate eight-leaf target | Delegated implementation, CI pending | editions/en/book-i.typ and proof.typ; shared flake build checks |

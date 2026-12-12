@@ -25,3 +25,5 @@ Volume I is the initial release, in eight historical language editions. See [ser
 ## Editorial research as a deliverable
 
 Browse the [decision ledger](canon/decisions.md), [historical setting](canon/world.md), [language research](research/languages/README.md), [English dossier](research/languages/en/README.md), [attestations](research/languages/en/attestations.tsv) and [versioned English lexicon](research/languages/en/lexicon.json). These document the choices and evidence behind the fiction; candidate language is not certified historical usage.
+
+`nix build .#v01-en-book-i` is the new continuous eight-proposition Book I draft target. Its first CI validation is pending; neither proof is a complete Volume I.

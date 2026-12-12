@@ -13,34 +13,50 @@
     in {
       packages = forSystems (pkgs:
         let
-          proof = pkgs.runCommand "nixiana-v01-en-proof" {
+          mkProof = { name, entry, manifest, key, expected }:
+            pkgs.runCommand name {
             nativeBuildInputs = [ pkgs.typst pkgs.poppler-utils pkgs.jq ];
           } ''
             mkdir -p "$out/pages"
-            jq -e '(.proofs | length) == 4 and ([.proofs[].seq] == [4,12,21,26])' ${self}/volumes/v01/proofs/en/drafts.json >/dev/null
-            typst compile --root ${self} --ignore-system-fonts --creation-timestamp 0 ${self}/editions/en/proof.typ "$out/nixiana-v01-en-proof.pdf"
-            test -s "$out/nixiana-v01-en-proof.pdf"
-            pdfinfo "$out/nixiana-v01-en-proof.pdf" > "$out/pdfinfo.txt"
+            jq -e --arg key "${key}" --argjson expected '${builtins.toJSON expected}' '[.[$key][].seq] == $expected' "${manifest}" >/dev/null
+            typst compile --root ${self} --ignore-system-fonts --creation-timestamp 0 ${entry} "$out/${name}.pdf"
+            test -s "$out/${name}.pdf"
+            pdfinfo "$out/${name}.pdf" > "$out/pdfinfo.txt"
             cat "$out/pdfinfo.txt"
             pages=$(awk '/^Pages:/ {print $2}' "$out/pdfinfo.txt")
-            if [ "$pages" != 4 ]; then echo "Expected 4 pages, got $pages" >&2; exit 1; fi
-            for page in 1 2 3 4; do
-              id=$(jq -r ".proofs[$((page-1))].id" ${self}/volumes/v01/proofs/en/drafts.json)
-              pdftotext -f "$page" -l "$page" "$out/nixiana-v01-en-proof.pdf" "$TMPDIR/leaf-$page.txt"
+            if [ "$pages" != ${toString (builtins.length expected)} ]; then echo "Expected ${toString (builtins.length expected)} pages, got $pages" >&2; exit 1; fi
+            for page in $(seq 1 ${toString (builtins.length expected)}); do
+              id=$(jq -r --arg key "${key}" --argjson i "$((page-1))" '.[$key][$i].id' "${manifest}")
+              pdftotext -f "$page" -l "$page" "$out/${name}.pdf" "$TMPDIR/leaf-$page.txt"
               if ! grep -Fq "$id" "$TMPDIR/leaf-$page.txt"; then
                 echo "Missing expected ID $id on page $page" >&2
                 cat "$TMPDIR/leaf-$page.txt" >&2
                 exit 1
               fi
             done
-            pdftoppm -r 144 -png "$out/nixiana-v01-en-proof.pdf" "$out/pages/leaf"
+            pdftoppm -r 144 -png "$out/${name}.pdf" "$out/pages/leaf"
             count=$(find "$out/pages" -type f -name '*.png' | wc -l)
-            if [ "$count" != 4 ]; then echo "Expected 4 PNGs, got $count" >&2; exit 1; fi
+            if [ "$count" != ${toString (builtins.length expected)} ]; then echo "Expected ${toString (builtins.length expected)} PNGs, got $count" >&2; exit 1; fi
             typst --version > "$out/typst-version.txt"
           '';
-        in { v01-en-proof = proof; en-proof = proof; default = proof; });
+          proof = mkProof {
+            name = "nixiana-v01-en-proof";
+            entry = ${self}/editions/en/proof.typ;
+            manifest = ${self}/volumes/v01/proofs/en/drafts.json;
+            key = "proofs";
+            expected = [ 4 12 21 26 ];
+          };
+          bookI = mkProof {
+            name = "nixiana-v01-en-book-i";
+            entry = ${self}/editions/en/book-i.typ;
+            manifest = ${self}/volumes/v01/manuscript/en/book-i.json;
+            key = "propositions";
+            expected = [ 1 2 3 4 5 6 7 8 ];
+          };
+        in { v01-en-proof = proof; en-proof = proof; v01-en-book-i = bookI; default = proof; });
       checks = forSystems (pkgs: {
         v01-en-proof = self.packages.${pkgs.stdenv.hostPlatform.system}.v01-en-proof;
+        v01-en-book-i = self.packages.${pkgs.stdenv.hostPlatform.system}.v01-en-book-i;
       });
       devShells = forSystems (pkgs: {
         default = pkgs.mkShell {

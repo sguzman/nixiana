@@ -9,7 +9,7 @@
 | P04 | Reproducible Nix publishing pipeline, lock, checks, fonts, PDF and page rendering | First x86_64 CI build passed; lock and artifact verified; repeat-build/other architecture pending |
 | P05 | Cover recreation and 3-5 visually polished English proof leaves; no title page | First proof direction user-approved; moderated layout CI passed, visual reinspection and cover pending |
 | P06 | Volume I English manuscript outline, technical fact check, proposition sequence and diagram grammar | 32 outlined; 11 drafted (including complete Book I); four new desk reviews pending final source verification; remaining 21 unwritten |
-| P07 | Volume I English complete draft and editorial review | Book I complete first-pass draft (8/8); other books have one proof each; figures, full render and editorial review pending |
+| P07 | Volume I English complete draft and editorial review | Book I first-pass draft (8/8), all eight plates authored; continuous build target implemented, CI and editorial review pending; other books one proof each |
 | P08 | German, Italian, Dutch, French, Spanish, Danish and Latin pilot leaves with independent research dossiers | Pending |
 | P09 | Complete Volume I in reviewed editions; common proposition IDs, locale-specific typography and diagrams | Pending |
 | P10 | Cross-edition visual QA, print and digital outputs, provenance and release | Pending |

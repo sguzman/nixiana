@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="164" viewBox="0 0 440 164">
+<rect x="7" y="6" width="426" height="151" fill="none" stroke="#211C16" stroke-width="1.25" />
+<rect x="10" y="9" width="420" height="145" fill="none" stroke="#211C16" stroke-width="1.25" />
+<circle cx="84" cy="62" r="25" fill="#F8C21D" stroke="#211C16" stroke-width="1.25"/>
+<circle cx="220" cy="62" r="25" fill="#F8C21D" stroke="#211C16" stroke-width="1.25"/>
+<circle cx="356" cy="62" r="25" fill="#F8C21D" stroke="#211C16" stroke-width="1.25"/>
+<text x="84" y="67" text-anchor="middle" font-family="Libertinus Serif, serif" font-size="16" fill="#211C16" >I</text>
+<text x="220" y="67" text-anchor="middle" font-family="Libertinus Serif, serif" font-size="16" fill="#211C16" >II</text>
+<text x="356" y="67" text-anchor="middle" font-family="Libertinus Serif, serif" font-size="16" fill="#211C16" >III</text>
+<path d="M109 62L189 62" fill="none" stroke="#211C16" stroke-width="1.3" stroke-dasharray="4 3"/><path d="M195 62L189 59L189 65Z" fill="#211C16"/>
+<path d="M245 62L325 62" fill="none" stroke="#211C16" stroke-width="1.3" stroke-dasharray="4 3"/><path d="M331 62L325 59L325 65Z" fill="#211C16"/>
+<text x="84" y="103" text-anchor="middle" font-family="Libertinus Serif, serif" font-size="13" fill="#211C16" >Knowe</text>
+<text x="220" y="103" text-anchor="middle" font-family="Libertinus Serif, serif" font-size="13" fill="#211C16" >Have</text>
+<text x="356" y="103" text-anchor="middle" font-family="Libertinus Serif, serif" font-size="13" fill="#211C16" >Use</text>
+<text x="84" y="120" text-anchor="middle" font-family="Libertinus Serif, serif" font-size="11" fill="#211C16" >Descripcion</text>
+<text x="220" y="120" text-anchor="middle" font-family="Libertinus Serif, serif" font-size="11" fill="#211C16" >Fruyt</text>
+<text x="356" y="120" text-anchor="middle" font-family="Libertinus Serif, serif" font-size="11" fill="#211C16" >Office</text>
+<text x="220" y="150" text-anchor="middle" font-family="Libertinus Serif, serif" font-size="11" fill="#211C16" font-style="italic">Actes distinct, not wholly severed.</text>
+</svg>

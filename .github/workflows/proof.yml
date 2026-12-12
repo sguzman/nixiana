@@ -25,6 +25,21 @@ jobs:
           nix build .#v01-en-proof --no-write-lock-file -L
           cat result/pdfinfo.txt
           cat result/typst-version.txt
+      - name: Build continuous Book I
+        run: |
+          nix build .#v01-en-book-i --out-link result-book-i --no-write-lock-file -L
+          cat result-book-i/pdfinfo.txt
+      - name: Upload Book I
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: nixiana-v01-en-book-i
+          path: |
+            result-book-i/nixiana-v01-en-book-i.pdf
+            result-book-i/pages/*.png
+            result-book-i/pdfinfo.txt
+            result-book-i/typst-version.txt
+          if-no-files-found: warn
       - name: Upload lock and proofs
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4

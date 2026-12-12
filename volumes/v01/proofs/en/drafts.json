@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "status": "source-audited-semantic-draft-linguistic-and-rendering-review-pending",
   "lexicon_version": "0.3.0",
   "proofs": [
@@ -7,81 +7,7 @@
       "id": "V01-B01-P004",
       "seq": 4,
       "book": 1,
-      "title": "Of the Descripcion and the Store",
-      "claim": "A descripcion of a werke is not the werke that cometh therof.",
-      "body": "In the descripcion ben declared the thynges requysyte, the maker, and the fruytes that ought to be made. Let the copye and the other thynges requysyte be had; then may the maker do the makyng according to the descripcion. The fruyt, whan it is received into the Store, is a werke distinct from the descripcion.\n\nBehold the figure folowyng. The descripcion may be had before the fruyt be made. Also a fruyt already made may be had from another Store, as shall be shewed in the fourth book.\n\nYet of one descripcion it foloweth not of necessite that alle makynges shall be of one accorde.",
-      "gloss": "A derivation specifies an executable, system, declared inputs and expected outputs. A stored derivation and its output objects are distinct. Realization can use existing objects or substitution rather than execute the builder. A specification alone does not imply deterministic output.",
-      "sources": [
-        "N01",
-        "N02",
-        "N03"
-      ],
-      "terms": [
-        "derivation",
-        "work",
-        "dependency",
-        "builder",
-        "output",
-        "source",
-        "build",
-        "store",
-        "reproducibility"
-      ],
-      "figure": {
-        "kind": "build-flow",
-        "labels": [
-          "Copye",
-          "Descripcion",
-          "Maker",
-          "Fruyt",
-          "Store"
-        ],
-        "nodes": [
-          [
-            "s",
-            "source"
-          ],
-          [
-            "d",
-            "derivation"
-          ],
-          [
-            "b",
-            "builder"
-          ],
-          [
-            "o",
-            "output"
-          ],
-          [
-            "store",
-            "store"
-          ]
-        ],
-        "edges": [
-          [
-            "s",
-            "d",
-            "declared input"
-          ],
-          [
-            "d",
-            "b",
-            "specifies local build"
-          ],
-          [
-            "b",
-            "o",
-            "produces"
-          ],
-          [
-            "o",
-            "store",
-            "registers output"
-          ]
-        ],
-        "note": "Local build branch only; caption states alternate availability routes. Store also holds derivation itself; show this using a dotted membership link, not a production arrow."
-      }
+      "source": "book-i.json"
     },
     {
       "id": "V01-B02-P012",
