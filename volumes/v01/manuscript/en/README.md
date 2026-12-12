@@ -9,3 +9,5 @@ Book II first-pass complete: book-ii.json and book-ii.md, 8/8; earlier draft ret
 B3 reads Book II canonical book-ii.json directly; P012 is deliberately retained as a frozen comparison copy in A/B1 and the new build asserts equality. Seven remaining Book II cuts authored; full rendering pending.
 
 Book III opening P017–020 in book-iii-draft-01.json/md; P021 remains separate proof. Five of eight drafted; plates pending.
+
+Book III complete first-pass: book-iii.json/md, P021 frozen comparator copy equal to canonical manuscript; eight historical cuts authored, new CI pending.

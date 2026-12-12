@@ -36,3 +36,10 @@ jobs:
           name: nixiana-v01-en-incunable-books-i-ii
           path: result-incunable-books/
           if-no-files-found: error
+      - name: Build historical Books I–III
+        run: nix build .#v01-en-incunable-books-i-iii --out-link result-incunable-three --no-write-lock-file -L
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: nixiana-v01-en-incunable-books-i-iii
+          path: result-incunable-three/
+          if-no-files-found: error

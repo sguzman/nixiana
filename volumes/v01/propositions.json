@@ -216,7 +216,7 @@
         4,
         9
       ],
-      "status": "first-pass-manuscript-drafted-limited-source-review-linguistic-figure-pending"
+      "status": "first-pass-manuscript-and-historical-plate-authored-render-linguistic-review-pending"
     },
     {
       "id": "V01-B03-P018",
@@ -228,7 +228,7 @@
       "prerequisites": [
         17
       ],
-      "status": "first-pass-manuscript-drafted-limited-source-review-linguistic-figure-pending"
+      "status": "first-pass-manuscript-and-historical-plate-authored-render-linguistic-review-pending"
     },
     {
       "id": "V01-B03-P019",
@@ -241,7 +241,7 @@
         17,
         18
       ],
-      "status": "first-pass-manuscript-drafted-limited-source-review-linguistic-figure-pending"
+      "status": "first-pass-manuscript-and-historical-plate-authored-render-linguistic-review-pending"
     },
     {
       "id": "V01-B03-P020",
@@ -253,7 +253,7 @@
       "prerequisites": [
         19
       ],
-      "status": "first-pass-manuscript-drafted-limited-source-review-linguistic-figure-pending"
+      "status": "first-pass-manuscript-and-historical-plate-authored-render-linguistic-review-pending"
     },
     {
       "id": "V01-B03-P021",
@@ -266,7 +266,7 @@
         3,
         17
       ],
-      "status": "pilot-drafted-source-audited-linguistic-render-qa-pending"
+      "status": "first-pass-manuscript-and-historical-plate-authored-render-linguistic-review-pending"
     },
     {
       "id": "V01-B03-P022",
@@ -278,7 +278,7 @@
       "prerequisites": [
         21
       ],
-      "status": "planned"
+      "status": "first-pass-manuscript-and-historical-plate-authored-render-linguistic-review-pending"
     },
     {
       "id": "V01-B03-P023",
@@ -292,7 +292,7 @@
         20,
         22
       ],
-      "status": "planned"
+      "status": "first-pass-manuscript-and-historical-plate-authored-render-linguistic-review-pending"
     },
     {
       "id": "V01-B03-P024",
@@ -305,7 +305,7 @@
         20,
         23
       ],
-      "status": "planned"
+      "status": "first-pass-manuscript-and-historical-plate-authored-render-linguistic-review-pending"
     },
     {
       "id": "V01-B04-P025",

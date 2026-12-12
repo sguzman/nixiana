@@ -17,3 +17,5 @@ B2 full Book I successful at ee92af1, run 49021128856/artifact 16636772887; 3 pa
 B3: combined Books I–II compact layout, separate target; B1/B2 unchanged. All 16 cuts authored; compilation and comparison pending.
 
 B3 verified, 4 pages, 16 propositions, artifact 16636933822; review incunable-03.md. Current working baseline.
+
+User approved B3 four-page proof; same baseline used for I–III combined target, eight new cuts, first build pending.

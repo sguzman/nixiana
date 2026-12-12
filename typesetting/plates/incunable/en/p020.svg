@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="91" viewBox="0 0 132 91"><rect x="16" y="7" width="28" height="24" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
+<rect x="88" y="7" width="28" height="24" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
+<text x="30" y="46" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">A</text>
+<text x="102" y="46" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">B</text>
+<path d="M44 31L53.42752122286237 46.712535371437276" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M56 51L55.571253537143726 45.42629598286846L51.28378890858101 47.99877476000609Z" fill="#211C16"/>
+<path d="M88 31L78.57247877713763 46.712535371437276" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M76 51L80.716211091419 47.99877476000609L76.42874646285627 45.42629598286846Z" fill="#211C16"/>
+<circle cx="66" cy="62" r="14" fill="#F8C21D" stroke="#211C16" stroke-width="1.5"/>
+<text x="66" y="67" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">M</text>
+<path d="M66 76L66 84" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<text x="49" y="89" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">=</text>
+<text x="83" y="89" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">≠</text></svg>

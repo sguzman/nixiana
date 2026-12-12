@@ -36,3 +36,5 @@ B2 run 49021128856 passed, artifact 16636772887 digest verified; 3 pages with al
 `nix build .#v01-en-incunable-books-i-ii` produces the compact B3 combined proof, separate artifact, strict 16-proposition text checks and P012 comparator equality. First build pending.
 
 B3 run 49022888051 passed, artifact 16636933822 digest verified; four pages and 16 propositions. See visual review incunable-03.md.
+
+`nix build .#v01-en-incunable-books-i-iii` extends approved B3 with Book III; strict extraction for 24 propositions and equality of P012/P021; CI pending.

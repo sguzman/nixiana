@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="108" viewBox="0 0 132 108"><rect x="10" y="5" width="24" height="23" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
+<text x="22" y="21" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">A</text>
+<rect x="98" y="5" width="24" height="23" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
+<text x="110" y="21" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">B</text>
+<path d="M34 28L52.1302135039834 42.833811048713684" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M56 46L53.713307979626556 40.898917800705384L50.54711902834024 44.768704296721985Z" fill="#211C16"/>
+<path d="M98 28L79.8697864960166 42.833811048713684" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M76 46L81.45288097165975 44.768704296721985L78.28669202037345 40.898917800705384Z" fill="#211C16"/>
+<circle cx="66" cy="56" r="14" fill="#F8C21D" stroke="#211C16" stroke-width="1.5"/>
+<text x="66" y="61" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">M</text>
+<path d="M56 66L28.12020962099684 85.16735588556467" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M24 88L29.5365316782145 87.22746069606309L26.703887563779176 83.10725107506626Z" fill="#211C16"/>
+<path d="M76 66L103.87979037900317 85.16735588556467" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M108 88L105.29611243622084 83.10725107506626L102.4634683217855 87.22746069606309Z" fill="#211C16"/>
+<text x="24" y="104" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">=</text>
+<text x="108" y="104" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">≠</text>
+<rect x="56" y="88" width="20" height="16" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<path d="M56 88L76 104" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<path d="M76 88L56 104" fill="none" stroke="#211C16" stroke-width="1.5"/></svg>
