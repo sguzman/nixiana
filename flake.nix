@@ -146,7 +146,31 @@
             cat "$out/pdfinfo.txt"
             typst --version > "$out/typst-version.txt"
           '';
-        in { v01-en-incunable-books-i-iii = incunableThree; v01-en-incunable-books-i-ii = incunableBooks; v01-en-incunable-book-i = incunableBookI; v01-en-incunable-proof = incunable; v01-en-proof = proof; en-proof = proof; v01-en-book-i = bookI; default = proof; });
+          incunableVolume = pkgs.runCommand "nixiana-v01-en-incunable-volume-i" {
+            nativeBuildInputs = [ pkgs.typst pkgs.poppler-utils pkgs.jq pkgs.libxml2 pkgs.python3 ];
+          } ''
+            mkdir -p "$out/pages"
+            for plate in ${self}/typesetting/plates/incunable/en/*.svg ${self}/typesetting/ornaments/*.svg; do
+              xmllint --noout "$plate"
+            done
+            typst fonts --ignore-system-fonts --font-path ${pkgs.texlive.pkgs.missaali.tex} > "$out/fonts.txt"
+            grep -Fi Missaali "$out/fonts.txt"
+            typst compile --root ${self} --ignore-system-fonts --font-path ${pkgs.texlive.pkgs.missaali.tex} --creation-timestamp 0 ${self}/editions/en/incunable-volume-i.typ "$out/nixiana-v01-en-incunable-volume-i.pdf"
+            pdfinfo "$out/nixiana-v01-en-incunable-volume-i.pdf" > "$out/pdfinfo.txt"
+            pdffonts "$out/nixiana-v01-en-incunable-volume-i.pdf" > "$out/pdffonts.txt"
+            grep -Fi Missaali "$out/pdffonts.txt"
+            jq -s ' .[0].propositions + .[1].propositions + .[2].propositions + .[3].propositions | map({id,seq,title,claim,body})' ${self}/volumes/v01/manuscript/en/book-i.json ${self}/volumes/v01/manuscript/en/book-ii.json ${self}/volumes/v01/manuscript/en/book-iii.json ${self}/volumes/v01/manuscript/en/book-iv.json > "$out/trace.json"
+            jq -e '[.[].seq] == [range(1;33)]' "$out/trace.json"
+            jq -e -s '(.[0].proofs[] | select(.seq == 12)) == (.[1].propositions[] | select(.seq == 12))' ${self}/volumes/v01/proofs/en/drafts.json ${self}/volumes/v01/manuscript/en/book-ii.json >/dev/null
+            jq -e -s '(.[0].proofs[] | select(.seq == 21)) == (.[1].propositions[] | select(.seq == 21))' ${self}/volumes/v01/proofs/en/drafts.json ${self}/volumes/v01/manuscript/en/book-iii.json >/dev/null
+            jq -e -s '(.[0].proofs[] | select(.seq == 26)) == (.[1].propositions[] | select(.seq == 26))' ${self}/volumes/v01/proofs/en/drafts.json ${self}/volumes/v01/manuscript/en/book-iv.json >/dev/null
+            pdftotext -raw "$out/nixiana-v01-en-incunable-volume-i.pdf" "$out/extracted.txt"
+            python3 ${self}/scripts/check-incunable-text.py "$out/trace.json" "$out/extracted.txt"
+            pdftoppm -r 144 -png "$out/nixiana-v01-en-incunable-volume-i.pdf" "$out/pages/leaf"
+            cat "$out/pdfinfo.txt"
+            typst --version > "$out/typst-version.txt"
+          '';
+        in { v01-en-incunable-volume-i = incunableVolume; v01-en-incunable-books-i-iii = incunableThree; v01-en-incunable-books-i-ii = incunableBooks; v01-en-incunable-book-i = incunableBookI; v01-en-incunable-proof = incunable; v01-en-proof = proof; en-proof = proof; v01-en-book-i = bookI; default = proof; });
       checks = forSystems (pkgs: {
         v01-en-proof = self.packages.${pkgs.stdenv.hostPlatform.system}.v01-en-proof;
         v01-en-book-i = self.packages.${pkgs.stdenv.hostPlatform.system}.v01-en-book-i;

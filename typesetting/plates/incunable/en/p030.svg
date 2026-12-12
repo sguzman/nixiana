@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="109" viewBox="0 0 132 109"><circle cx="30" cy="13" r="10" fill="#F8C21D" stroke="#211C16" stroke-width="1.5"/>
+<text x="30" y="18" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">I</text>
+<circle cx="102" cy="13" r="10" fill="#F8C21D" stroke="#211C16" stroke-width="1.5"/>
+<text x="102" y="18" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">II</text>
+<rect x="17" y="41" width="26" height="23" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
+<text x="30" y="57" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#F7EBD2">A</text>
+<rect x="89" y="41" width="26" height="23" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
+<text x="102" y="57" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#F7EBD2">B</text>
+<path d="M30 23L30 36" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M30 41L32.5 36L27.5 36Z" fill="#211C16"/>
+<path d="M102 23L102 36" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M102 41L104.5 36L99.5 36Z" fill="#211C16"/>
+<rect x="53" y="82" width="26" height="23" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
+<text x="66" y="98" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#F7EBD2">C</text>
+<path d="M43 64L50.57178534410684 77.62921361939232" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M53 82L52.757178534410684 76.41510629144574L48.386392153803 78.8433209473389Z" fill="#211C16"/>
+<path d="M89 64L81.42821465589316 77.62921361939232" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M79 82L83.613607846197 78.8433209473389L79.24282146558932 76.41510629144574Z" fill="#211C16"/></svg>

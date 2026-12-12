@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="127" viewBox="0 0 132 127"><rect x="52" y="5" width="28" height="23" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<text x="66" y="22" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">A</text>
+<rect x="8" y="46" width="28" height="22" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
+<text x="22" y="62" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#F7EBD2">I</text>
+<rect x="52" y="46" width="28" height="22" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
+<text x="66" y="62" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#F7EBD2">II</text>
+<circle cx="110" cy="57" r="13" fill="#F8C21D" stroke="#211C16" stroke-width="1.5"/>
+<text x="110" y="62" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">III</text>
+<path d="M52 26L26.160251471689218 43.22649901887385" fill="none" stroke="#211C16" stroke-width="1.5" stroke-dasharray="3 3"/><path d="M22 46L27.547001962252292 45.30662475471846L24.773500981126144 41.14637328302924Z" fill="#211C16"/>
+<path d="M66 28L66 41" fill="none" stroke="#211C16" stroke-width="1.5" stroke-dasharray="3 3"/><path d="M66 46L68.5 41L63.5 41Z" fill="#211C16"/>
+<path d="M80 26L105.71253537143728 41.42752122286237" fill="none" stroke="#211C16" stroke-width="1.5" stroke-dasharray="3 3"/><path d="M110 44L106.9987747600061 39.28378890858101L104.42629598286847 43.571253537143726Z" fill="#211C16"/>
+<path d="M22 68L50.46446609406726 96.46446609406726" fill="none" stroke="#211C16" stroke-width="1.5" stroke-dasharray="3 3"/><path d="M54 100L52.23223304703363 94.6966991411009L48.69669914110089 98.23223304703363Z" fill="#211C16"/>
+<path d="M66 68L66 95" fill="none" stroke="#211C16" stroke-width="1.5" stroke-dasharray="3 3"/><path d="M66 100L68.5 95L63.5 95Z" fill="#211C16"/>
+<path d="M110 70L81.64768602070042 96.58029435559335" fill="none" stroke="#211C16" stroke-width="1.5" stroke-dasharray="3 3"/><path d="M78 100L83.35753884290375 98.40413736594357L79.93783319849709 94.75645134524314Z" fill="#211C16"/>
+<rect x="52" y="100" width="28" height="23" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
+<text x="66" y="116" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#F7EBD2">A</text></svg>

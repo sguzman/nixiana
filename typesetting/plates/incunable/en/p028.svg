@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="117" viewBox="0 0 132 117"><circle cx="39" cy="14" r="11" fill="#F8C21D" stroke="#211C16" stroke-width="1.5"/>
+<text x="39" y="19" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">R</text>
+<circle cx="93" cy="14" r="11" fill="#F8C21D" stroke="#211C16" stroke-width="1.5"/>
+<text x="93" y="19" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">S</text>
+<path d="M39 25L39 38" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M39 43L41.5 38L36.5 38Z" fill="#211C16"/>
+<rect x="7" y="43" width="87" height="68" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<rect x="25" y="49" width="28" height="21" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
+<text x="39" y="64" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#F7EBD2">A</text>
+<rect x="25" y="83" width="28" height="21" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
+<text x="39" y="98" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#F7EBD2">B</text>
+<path d="M39 70L39 78" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M39 83L41.5 78L36.5 78Z" fill="#211C16"/>
+<rect x="61" y="83" width="25" height="21" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
+<text x="73" y="98" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#F7EBD2">C</text>
+<path d="M53 93L56 93" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M61 93L56 90.5L56 95.5Z" fill="#211C16"/>
+<path d="M93 25L55.6499947000159 84.76000847997456" fill="none" stroke="#211C16" stroke-width="1.5" stroke-dasharray="3 3"/><path d="M53 89L57.76999046002862 86.0850058299825L53.52999894000318 83.43501112996661Z" fill="#211C16"/>
+<rect x="101" y="60" width="23" height="22" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<text x="112" y="76" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">D</text></svg>

@@ -74,3 +74,5 @@ Technical references in volumes/v01/technical/proof-audit.md. Candidate English 
 | D036 | 2026-12-12 | Test bounded 32mm figures and conditional paragraph packing in B3; preserve verified B2 | Delegated experiment; visual check pending | design/incunable-compact.md |
 
 | D037 | 2026-12-12 | Adopt compact B3 Books I–II visual direction as working baseline | User approved combined proof | design/reviews/incunable-03.md; release QA still pending |
+
+| D038 | 2026-12-12 | Reserve standalone concluding synoptic leaf for P032; retain ordinary B3 compact cuts | Delegated candidate, render pending | design/synoptic-plate.md |
