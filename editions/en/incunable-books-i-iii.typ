@@ -3,7 +3,7 @@
 #let one = json("../../volumes/v01/manuscript/en/book-i.json")
 #let two = json("../../volumes/v01/manuscript/en/book-ii.json")
 #let keys-one = ("A descripcion. B werke.", "A and B in the Store; the line betokeneth a token.", "Two maners of markes.", "A copye. B descripcion. C maker. D fruyt.", "A and B fruytes; the broken line sheweth a possible token.", "A not altered; the broken line beneath sheweth taking away.", "C hath A; D hath B.", "I knowe. II have. III use. Actes distinct.",)
-#let keys-two = ("A requireth B and C.", "Two possible orders of makyng; B and C may also be made togeder.", "D serveth unto A and B.", "B, C, and D ben requysyte.", "I whole lines: thynges requysyte. II broken line: token that abideth.", "A, B and C within the compasse; D without.", "B had; C wantynge; A may be brought from another Store.", "A and B have C and D in comyn.",)
+#let keys-two = ("A requireth B and C.", "Read from left unto right: two orders of makyng; B and C may also be made togeder.", "D serveth unto A and B.", "B, C, and D ben requysyte.", "I whole lines: thynges requysyte. II broken line: token that abideth.", "A, B and C within the compasse; D without.", "B had; C wantynge; A may be brought from another Store.", "A and B have C and D in comyn.",)
 #assert.eq(one.propositions.len(), keys-one.len())
 #assert.eq(two.propositions.len(), keys-two.len())
 #incipit()
