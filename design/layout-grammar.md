@@ -13,3 +13,6 @@ Rules, severity, evidence and test geometry in layout-grammar.json. Test dimensi
 ## Prototype B acceptance
 
 Compose P001–P004 in continuous sequence and P012 as a complex-figure stress test. Aim for 2–4 natural proof pages, not fixed one-page-per-proposition. Keep A targets and fonts unchanged, use separate B target. Compare matched content and actual spreads, inspect full-scale figures and type. Verify text preservation using a trace manifest and extracted text, not exact per-page ID positions. Require no overlaps, legible labels, figure-to-text correspondence, period-looking composition and documented font evidence. Only after user approves B, migrate the rest. Manuscript expansion remains independent but pause visual expansion under A.
+
+## Book-object architecture (D044/D045, superseding earlier title-page constraint)
+See design/book-anatomy.md and design/book-anatomy.json. Original cover remains binding requirement; a separate short-title leaf, facing frontispiece and opening/closing/binding matter are now mandatory. Where earlier text says no additional title page, this decision supersedes it. Preserve restrained period layout and separate exterior/binding surfaces from printed text block.

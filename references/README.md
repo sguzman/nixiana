@@ -1,7 +1,7 @@
 # Visual and textual reference register
 
 ## Original meme
-Status: cover and exact title unresolved. Do not guess. User prefers the cover, not a separate title page. Preserve source attribution and rights before public redistribution.
+Status: cover and exact title unresolved. Do not guess. User requires the original cover and now also a separate historical title leaf. Preserve source attribution and rights before public redistribution.
 
 ## Recovered generated concept pages (2026-12-12)
 These were located in the user's ChatGPT Library and visually inspected. Binary transfer to GitHub is pending.

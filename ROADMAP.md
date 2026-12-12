@@ -7,7 +7,7 @@
 | P02 | Research and settle year, region, material culture, chronology, language family and permitted visual anachronisms | Working anchor and source map committed; material/typographic evidence pending |
 | P03 | English register/orthography guide, source corpus and versioned conceptual lexicon | In progress: pilot house style, 17 observed forms/features, 1 later bibliographic quotation, 21 candidate terms v0.3; independent technical witness inspected, dictionary/general prose validation pending |
 | P04 | Reproducible Nix publishing pipeline, lock, checks, fonts, PDF and page rendering | First x86_64 CI build passed; lock and artifact verified; repeat-build/other architecture pending |
-| P05 | Cover recreation and 3-5 visually polished English proof leaves; no title page | Prototype A superseded by user critique; freeze as comparison; P05B active |
+| P05 | Cover recovery and complete book-object design; historic title leaf and paratext now required | Prototype A superseded by user critique; freeze as comparison; P05B active |
 | P05B | Historical layout grammar, witness measurements, licensed type proxies, 2–4 page B proof, user comparison gate | B1 approved; B3 four-page proof user-approved; Books I–III source and plates authored; Complete English interior CI passed; synoptic revision verified except small M-mark correction pending; documentary technical audit 32/32 complete; linguistic and full-size figure QA pending |
 | P06 | Volume I English manuscript outline, technical fact check, proposition sequence and diagram grammar | 32 outlined; 32/32 first-pass drafted and illustrated; comprehensive source and linguistic review pending |
 | P07 | Volume I English complete draft and editorial review | Book I eight-leaf CI passed and contact sheet inspected; Book II 8/8 first-pass draft; Books III/IV 8/8 drafted; editorial and final layout pending |
@@ -28,3 +28,10 @@ Full 1481 keyed scientific witness recovered; lexical v0.6 and paired orthograph
 English house orthography pass 01A/B committed, 134 manuscript substitutions, lexicon v0.7.0; grammar and render checks pending.
 
 Orthography CI passed; Book I first-pass grammatical review 8/32, new CI pending.
+
+## P05C — Complete book-object campaign (user-approved)
+- P05C0 anatomy and physical/digital output contract: committed.
+- P05C1 finish interior semantic figure/spacing refinements and render regression.
+- P05C2 original cover reconciliation; frontispiece, short-title, preface, table prototype. Cover still unresolved; use provisional title only in clearly marked proofs.
+- P05C3 closing explicit/colophon, original printer device and binding surfaces (front/rear pastedowns, flyleaves, rear board; spine separate).
+- P05C4 integrated English complete book proof, leaf parity and completeness checks, user visual QA. No release until original cover resolved or user approves replacement. P08 follows settled English reference. See design/book-anatomy.json.

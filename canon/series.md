@@ -1,6 +1,6 @@
 # Series architecture — editorial decision, 2026-12-12
 
-The user enthusiastically approved all eight proposed historical language registers and delegated the series scope and planning. The series format is adopted. The original meme cover identifies Volume I and has a stated scope; its exact title and wording remain unrecovered. Use that cover as primary evidence. Do not canonize the working subtitles below as titles or replace the cover. Reconcile Volume I with the original scope before manuscript freeze; if the scope must change, record why. No separate title page.
+The user enthusiastically approved all eight proposed historical language registers and delegated the series scope and planning. The series format is adopted. The original meme cover identifies Volume I and has a stated scope; its exact title and wording remain unrecovered. Use that cover as primary evidence. Do not canonize the working subtitles below as titles or replace the cover. Reconcile Volume I with the original scope before manuscript freeze; if the scope must change, record why. A separate short-title leaf is now required as part of the user-approved complete book-object architecture.
 
 ## Proposed volumes
 
@@ -17,7 +17,7 @@ Volumes II–VI are candidate future works, not authorized production scope. Tre
 
 ## Form and length
 
-Each volume has one decorated cover, books or divisions, numbered propositions, diagrams, definitions, examples, demonstrations where justified, corollaries and occasional scholia. Avoid inventing mathematical proofs for empirical engineering claims. Candidate Volume I size: 24–40 substantive propositions, approximately 60–100 interior pages; these are planning ranges, not quotas. Let the original cover and readable page designs control the final scope and length. Start with three to five visually polished proof leaves before the full manuscript. Keep the cover visually dominant, without an interior title page. Editorial provenance and modern technical notes can live in an appendix or companion edition.
+Each volume has one decorated cover, books or divisions, numbered propositions, diagrams, definitions, examples, demonstrations where justified, corollaries and occasional scholia. Avoid inventing mathematical proofs for empirical engineering claims. Candidate Volume I size: 24–40 substantive propositions, approximately 60–100 interior pages; these are planning ranges, not quotas. Let the original cover and readable page designs control the final scope and length. Start with three to five visually polished proof leaves before the full manuscript. Keep the original cover visually dominant, with a historically restrained interior short-title leaf. Editorial provenance and modern technical notes can live in an appendix or companion edition.
 
 Use one conceptual outline, stable proposition IDs such as V01-B01-P004, and distinct locale-specific texts. Folio/page numbers, pagination, line breaks and chapter titles are not cross-edition identifiers. References use stable IDs resolved to the relevant edition. Art carries technical meaning through consistent shape/color grammar; labels must be localized independently of geometry.
 
@@ -30,3 +30,6 @@ Implement future package targets as volume + edition, e.g. nix build .#v01-en, n
 ## Approved scope refinement
 
 User explicitly approved detailed internal planning for all volumes and parking II–VI. See ../volumes/parked.md for internal divisions and ../volumes/v01/outline.md for the active 32-proposition plan. Only V01 may advance. A later volume requires explicit reopening after Volume I. The original cover remains the source of truth for final scope/title; recovered generated page numbering must be reconciled with production numbering.
+
+## Book-object completion refinement
+See design/book-anatomy.md and design/book-anatomy.json. All eight V01 editions must include the agreed book anatomy; exterior cover, binding leaves, frontispiece, title, preface, table, interior, explicit/colophon and rear surfaces. Locale-specific design, no later-volume production.

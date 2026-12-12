@@ -1,0 +1,184 @@
+{
+  "version": "1.0.0",
+  "volume": "V01",
+  "authority": "User approved full book-object completion requirement and separate title page, superseding prior prohibition, 2026-12-12",
+  "historical_anchor": {
+    "fictional": "Nuremberg 1495",
+    "evidence_window": [
+      1475,
+      1500
+    ],
+    "english_witness": "Westminster/London",
+    "note": "Date of English witness publication remains provisional; original title/scope must be reconciled."
+  },
+  "sequence": [
+    {
+      "id": "front-board",
+      "role": "Original exterior cover",
+      "kind": "binding-surface",
+      "required": true,
+      "status": "original-unrecovered",
+      "side": "outside-front",
+      "note": "Original title/artwork governs; temporary prototype only, no silent substitution."
+    },
+    {
+      "id": "front-pastedown",
+      "role": "Inside front board",
+      "kind": "binding-surface",
+      "required": true,
+      "status": "planned",
+      "side": "left",
+      "note": "Quiet plain paper or restrained parchment-toned lining; no unsupported marbling."
+    },
+    {
+      "id": "front-flyleaf",
+      "role": "Protective flyleaf",
+      "kind": "binding-leaf",
+      "required": true,
+      "status": "planned",
+      "side": "recto-verso",
+      "note": "Both faces normally blank; part of binding not printed collation."
+    },
+    {
+      "id": "opening-image",
+      "role": "Frontispiece",
+      "kind": "printed-leaf",
+      "required": true,
+      "status": "planned",
+      "side": "verso",
+      "note": "First printed leaf recto protective blank, verso original relief-cut-style allegory facing title recto; editorial synthesis, not universal incunable convention."
+    },
+    {
+      "id": "title",
+      "role": "Short-title leaf",
+      "kind": "printed-leaf",
+      "required": true,
+      "status": "awaiting-title-recovery",
+      "side": "recto",
+      "note": "Title and volume designation; spare incunable label-title, imprint primarily at end. Localized exact title only after recovery."
+    },
+    {
+      "id": "preface",
+      "role": "Address to reader",
+      "kind": "printed-text",
+      "required": true,
+      "status": "planned",
+      "side": "title-verso-or-following-leaf",
+      "note": "Short period-register explanation of foundations and figures; no new technical guarantees."
+    },
+    {
+      "id": "table",
+      "role": "Table of rubrics",
+      "kind": "printed-text",
+      "required": true,
+      "status": "planned",
+      "side": "after-preface",
+      "note": "Four internal books and 32 proposition titles; stable IDs outside visible page; no invented foliation."
+    },
+    {
+      "id": "interior",
+      "role": "Books I–IV",
+      "kind": "printed-text",
+      "required": true,
+      "status": "compiled-refinement-pending",
+      "side": "start-recto",
+      "note": "Preserve current compact layout, 32 propositions; parity recomputed in assembly, not flattened PDF concatenation."
+    },
+    {
+      "id": "synopsis",
+      "role": "Concluding synoptic figure",
+      "kind": "printed-leaf",
+      "required": true,
+      "status": "compiled",
+      "side": "after-P032",
+      "note": "Existing symmetric dedicated leaf; check facing relationship after assembly."
+    },
+    {
+      "id": "explicit",
+      "role": "Closing explicit",
+      "kind": "printed-text",
+      "required": true,
+      "status": "planned",
+      "side": "after-synopsis",
+      "note": "Integrate a brief closing formula with colophon on a coherent final leaf; avoid repeating P032 ending without purpose."
+    },
+    {
+      "id": "colophon",
+      "role": "Colophon and printer's device",
+      "kind": "printed-text",
+      "required": true,
+      "status": "planned",
+      "side": "final-printed-leaf",
+      "note": "Fictional date/place context clearly identified as fictional in companion metadata; original device, no impersonation of historical printers."
+    },
+    {
+      "id": "rear-flyleaf",
+      "role": "Rear flyleaf",
+      "kind": "binding-leaf",
+      "required": true,
+      "status": "planned",
+      "side": "recto-verso",
+      "note": "Plain protective leaf; intentional blanks and parity recorded."
+    },
+    {
+      "id": "rear-pastedown",
+      "role": "Inside rear board",
+      "kind": "binding-surface",
+      "required": true,
+      "status": "planned",
+      "side": "right",
+      "note": "Match front lining."
+    },
+    {
+      "id": "rear-board",
+      "role": "Rear cover",
+      "kind": "binding-surface",
+      "required": true,
+      "status": "planned",
+      "side": "outside-back",
+      "note": "Coherent with original front cover and researched binding proxy; no invented provenance."
+    }
+  ],
+  "physical_model": {
+    "binding_surfaces_not_printed_leaves": true,
+    "frontispiece_faces_title": true,
+    "main_text_starts_recto": true,
+    "printed_leaf_recto_verso_tracking": true,
+    "signatures": "defer until print imposition",
+    "spine": "design separate from PDF page sequence; actual width depends on stock and binding",
+    "page_count": "derive from content, leaf parity and binding representation, no forced count"
+  },
+  "outputs": [
+    {
+      "id": "reading-pdf",
+      "description": "Sequential complete digital book including exterior and inside boards, intentional blanks, title and complete text."
+    },
+    {
+      "id": "print-interior",
+      "description": "Trim-sized printed block, excludes outer boards and pastedowns; verify leaf parity and intentional blanks, no claimed imposition until tested."
+    },
+    {
+      "id": "binding-art",
+      "description": "Front/rear boards and pastedown artwork, spine concept separate; physical specs provisional until stock and thickness chosen."
+    },
+    {
+      "id": "companion",
+      "description": "Modern edition metadata, source/rights, historical decisions, technical audit and stable proposition trace; explicit fictional construction."
+    }
+  ],
+  "release_gate": {
+    "original_cover": "recover and reconcile, or obtain explicit user decision on substitute; unresolved",
+    "requirements": [
+      "all required components authored, rendered, checked and present in assembly manifest",
+      "original title and scope reconciled",
+      "cover identity consistent with title/colophon",
+      "frontispiece faces title, main text begins recto, mirrored figures correctly follow actual page parity",
+      "all 32 propositions and plates preserved; source and figure audit",
+      "no modern publication furniture in historical reading block",
+      "intentional blanks distinguishable from errors in trace",
+      "no claim of physical binding fabrication or printer-ready imposition without validation",
+      "user reviews assembled complete book; multilingual release retains book anatomy with locale-specific variants"
+    ],
+    "later_volumes": "parked"
+  }
+}

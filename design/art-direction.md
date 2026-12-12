@@ -11,3 +11,6 @@ Provisional palette (not sampled from source): paper #F4E5C7, ink #211C16, scarl
 Cover is the first physical page. No separate title page. Preserve exact source title and cover composition pending source recovery and rights. Interior proof pages can be re-authored and corrected; reuse original generated leaves as references, not necessarily verbatim. Build clean vector illustrations and real selectable text rather than rasterized fake writing. Give each language appropriate page rhythm, line breaks and glyph support; use a consistent visual family across editions.
 
 QA: compare rendered page images at reading and full-spread scale; inspect ink contrast, geometry, alignment, typographic hierarchy, clipping, glyphs, visual coherence, technical accuracy and resemblance to the reference. No release until user accepts a representative cover and spread.
+
+## Book-object architecture (D044/D045, superseding earlier title-page constraint)
+See design/book-anatomy.md and design/book-anatomy.json. Original cover remains binding requirement; a separate short-title leaf, facing frontispiece and opening/closing/binding matter are now mandatory. Where earlier text says no additional title page, this decision supersedes it. Preserve restrained period layout and separate exterior/binding surfaces from printed text block.

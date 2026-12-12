@@ -86,3 +86,6 @@ Technical references in volumes/v01/technical/proof-audit.md. Candidate English 
 | D042 | 2026-12-12 | Apply selected Caxton orthography to English text and quoted keys, retain normalized u/v and i/j | Delegated editorial choice; render pending | research/languages/en/house-orthography.md |
 
 | D043 | 2026-12-12 | Contextual grammar review with attested reader-directed explanation, conditional/temporal/connective and necessity constructions; retain mathematical stipulations provisionally | Delegated editorial choice | research/languages/en/grammar-register.md |
+
+| D044 | 2026-12-12 | Full book-object completion including original cover and separate short-title leaf, frontispiece, preface, table of rubrics, explicit/colophon, binding leaves and rear board | User approved; supersedes earlier no-title-page constraint | design/book-anatomy.md; original cover still mandatory unless user approves substitute |
+| D045 | 2026-12-12 | Separate binding surfaces from printed block, facing frontispiece/title, track physical recto/verso; restrained plain linings and colophon-first imprint | Delegated editorial plan, not rendered | BA01–05; design/book-anatomy.json |
