@@ -1,0 +1,80 @@
+{
+  "source": "4422e69261818f932ffc9b16be9a518f65fdf229",
+  "scope": "Book I first-pass contextual grammar/register review",
+  "reviewed": 8,
+  "edits": [
+    {
+      "seq": 1,
+      "field": "body",
+      "from": "when the makyng is done. Nor is the mere presence of A a surety that B shal be had.",
+      "to": "whan the makyng is done. Yet by the havynge of A alone is it not sure that B shal be had."
+    },
+    {
+      "seq": 2,
+      "field": "body",
+      "from": "Each werke hath its owne substaunce and its tokens.",
+      "to": "Every werke hath his owne substaunce and his tokens."
+    },
+    {
+      "seq": 2,
+      "field": "body",
+      "from": "A Store is not only the place wherein things lie, but the collection of the werkes with their tokens.",
+      "to": "By the Store understonde ye not only the place wherein the thynges lie, but the werkes that ben therein with their tokens."
+    },
+    {
+      "seq": 3,
+      "field": "body",
+      "from": "Yet the other conditions of the Store must be regarded.",
+      "to": "Yet it behoueth to have regard unto the other condicions of the Store."
+    },
+    {
+      "seq": 3,
+      "field": "body",
+      "from": "Wherefore let no man",
+      "to": "Wherfore let no man"
+    },
+    {
+      "seq": 4,
+      "field": "body",
+      "from": "Behold the figure folowyng.",
+      "to": "As ye may see by the figure folowyng."
+    },
+    {
+      "seq": 5,
+      "field": "body",
+      "from": "their common makyng",
+      "to": "their comyn makyng"
+    },
+    {
+      "seq": 6,
+      "field": "body",
+      "from": "when it is no longer kept",
+      "to": "whan it is no longer kept"
+    },
+    {
+      "seq": 6,
+      "field": "body",
+      "from": "Wherefore distinguish the constancy of a werke from the length of its abiding.",
+      "to": "Wherfore it is one thyng that a werke be not altered, and another that it abide longe."
+    },
+    {
+      "seq": 7,
+      "field": "body",
+      "from": "Yet it is one thing to have both werkes",
+      "to": "Yet it is one thyng to have both werkes"
+    },
+    {
+      "seq": 8,
+      "field": "body",
+      "from": "These actes ben distinguished here for the clearer understanding of the art; they are not an ordynaunce that every cours of work must be divided in three wholly severed partes.",
+      "to": "These actes ben here distinguished that ye may the better understonde the art; they ben not an ordynaunce that every cours of werkes must be departed in thre partes wholly severed."
+    },
+    {
+      "seq": 4,
+      "field": "body",
+      "from": "As ye may see by the figure folowyng. The descripcion may be had before the fruyt be made.",
+      "to": "As ye may see by the figure folowyng, the descripcion may be had before the fruyt be made."
+    }
+  ],
+  "technical_glosses_changed": false
+}

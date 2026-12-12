@@ -84,3 +84,5 @@ Technical references in volumes/v01/technical/proof-audit.md. Candidate English 
 | D041 | 2026-12-12 | Use full 1481 Myrrour keyed witness for measured orthographic comparison, retaining other period sources | Editorial evidence, normalization pending | research/languages/en/source-audit-04.md |
 
 | D042 | 2026-12-12 | Apply selected Caxton orthography to English text and quoted keys, retain normalized u/v and i/j | Delegated editorial choice; render pending | research/languages/en/house-orthography.md |
+
+| D043 | 2026-12-12 | Contextual grammar review with attested reader-directed explanation, conditional/temporal/connective and necessity constructions; retain mathematical stipulations provisionally | Delegated editorial choice | research/languages/en/grammar-register.md |

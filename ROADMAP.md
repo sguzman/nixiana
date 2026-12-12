@@ -26,3 +26,5 @@ English lexical evidence v0.5.0: 29/29 entries classified, limited dictionary an
 Full 1481 keyed scientific witness recovered; lexical v0.6 and paired orthographic concordance committed. Targeted normalization and grammar review pending.
 
 English house orthography pass 01A/B committed, 134 manuscript substitutions, lexicon v0.7.0; grammar and render checks pending.
+
+Orthography CI passed; Book I first-pass grammatical review 8/32, new CI pending.

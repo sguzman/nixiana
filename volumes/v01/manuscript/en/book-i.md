@@ -8,7 +8,7 @@ Version 0.2.0. Eight propositions, original pilot prose; neither historical-lang
 
 Let a maker have a descripcion in whiche the thynges requysyte and the maner of makyng ben declared. Though this descripcion be written and kept, the fruyt therof is not therfore made.
 
-Behold A, whiche betokeneth the descripcion, and B, the werke made. The former appointeth a makyng; the latter is that whiche may be had when the makyng is done. Nor is the mere presence of A a surety that B shal be had.
+Behold A, whiche betokeneth the descripcion, and B, the werke made. The former appointeth a makyng; the latter is that whiche may be had whan the makyng is done. Yet by the havynge of A alone is it not sure that B shal be had.
 
 **Modern gloss:** A build specification can exist without successful execution or available outputs. The diagram illustrates the distinction, not a guarantee that a particular build succeeds.
 
@@ -20,9 +20,9 @@ Technical sources: N01, N02.
 
 *The Store holdeth werkes, and the tokens by whiche they referre unto other werkes.*
 
-Each werke hath its owne substaunce and its tokens. Let A be a werke in whiche is a token of B. Thenne must B also be had in the same Store, according to the ordynaunce therof.
+Every werke hath his owne substaunce and his tokens. Let A be a werke in whiche is a token of B. Thenne must B also be had in the same Store, according to the ordynaunce therof.
 
-A Store is not only the place wherein things lie, but the collection of the werkes with their tokens. Two Stores may differ in the multitude of their werkes.
+By the Store understonde ye not only the place wherein the thynges lie, but the werkes that ben therein with their tokens. Two Stores may differ in the multitude of their werkes.
 
 **Modern gloss:** A store object combines filesystem data with recorded references. A valid store is closed under these references; storage may be implemented differently from an ordinary local directory. Store membership can change. A reference need not be a build dependency.
 
@@ -36,9 +36,9 @@ Technical sources: N03.
 
 Unto a werke is assigned a marke, together with a name. By that marke and name may the werke be sought in its Store.
 
-In one maner the marke is reckened according to the descripcion of the makyng; in another maner the substaunce of the werke entereth into the reckenyng. Yet the other conditions of the Store must be regarded.
+In one maner the marke is reckened according to the descripcion of the makyng; in another maner the substaunce of the werke entereth into the reckenyng. Yet it behoueth to have regard unto the other condicions of the Store.
 
-Wherefore let no man take every marke for a reckenyng of the substaunce alone.
+Wherfore let no man take every marke for a reckenyng of the substaunce alone.
 
 **Modern gloss:** Store paths are opaque identifiers with a digest and readable name; addressing rules differ. Ordinary input-addressed derivation output paths derive from build specification rather than output bytes, while content-addressed methods incorporate content information; store directory and other metadata can matter. This introductory contrast is not a formula for computing digests.
 
@@ -52,7 +52,7 @@ Technical sources: N01, N03, N09.
 
 In the descripcion ben declared the thynges requysyte, the maker, and the fruytes that ought to be made. Let the copye and the other thynges requysyte be had; thenne may the maker do the makyng according to the descripcion. The fruyt, whan it is received into the Store, is a werke distinct from the descripcion.
 
-Behold the figure folowyng. The descripcion may be had before the fruyt be made. Also a fruyt already made may be had from another Store, as shal be shewed in the fourth book.
+As ye may see by the figure folowyng, the descripcion may be had before the fruyt be made. Also a fruyt already made may be had from another Store, as shal be shewed in the fourth book.
 
 Yet of one descripcion it foloweth not of necessite that alle makynges shal be of one accorde.
 
@@ -68,7 +68,7 @@ Technical sources: N01, N02, N03.
 
 Let the maker be charged by one descripcion to make two fruytes, A and B. These ben named severally in the descripcion, so that the one may be sought without confounding its name with the other.
 
-Yf A hath a token of B, thenne B must also be had in the Store with A. But yf A hath no such token, it foloweth not merely of their common makyng that B must abide with A.
+Yf A hath a token of B, thenne B must also be had in the Store with A. But yf A hath no such token, it foloweth not merely of their comyn makyng that B must abide with A.
 
 Thus the several fruytes of one makyng may have diverse tokens and diverse uses, though they come of one descripcion.
 
@@ -84,9 +84,9 @@ Technical sources: N01, N03, N02.
 
 Let A be a werke received into the Store. Yf another substaunce be desired, let another werke be provided according to the rules of the Store, rather than change that whiche is already received under the marke of A.
 
-This ordynaunce is not a promise that the werke shal abide for ever. A werke may be taken away when it is no longer kept by the ordynaunce of preservation; but taking away is not the same thing as altering its substaunce while it abideth.
+This ordynaunce is not a promise that the werke shal abide for ever. A werke may be taken away whan it is no longer kept by the ordynaunce of preservation; but taking away is not the same thing as altering its substaunce while it abideth.
 
-Wherefore distinguish the constancy of a werke from the length of its abiding.
+Wherfore it is one thyng that a werke be not altered, and another that it abide longe.
 
 **Modern gloss:** Registered valid store objects are treated as immutable. Modification in place violates the store model; a changed build normally yields a different object/path under applicable addressing rules, but an input-addressed nondeterministic rebuild may conflict with the same expected path. Immutability is not indefinite retention. Garbage collection can remove unreachable objects; repair/re-registration details are outside this proposition.
 
@@ -102,7 +102,7 @@ Let A and B be two werkes of like name, but of diverse markes. For that the whol
 
 And let C bear a token of A, and D a token of B. Thenne may C and D be served by their several werkes, so that the receiving of B need not undo the service of A.
 
-Yet it is one thing to have both werkes in the Store, and another to appoint whiche of them shal be used in a certain office.
+Yet it is one thyng to have both werkes in the Store, and another to appoint whiche of them shal be used in a certain office.
 
 **Modern gloss:** Distinct valid store paths can coexist, including versions with the same readable name and different digest. Different dependents can refer to their intended versions. Coexistence does not automatically select one for the user's PATH, activation, or other runtime resolution; retention depends on roots and references. No guarantee of collision-free hashes or universal side-by-side compatibility.
 
@@ -118,7 +118,7 @@ First may the descripcion be gathered by the reckenyng and exposition of the wri
 
 Afterward may the werke so had be used for the office unto whiche it is appointed. A descripcion may be knowen and yet its fruyt not had; and a fruyt may be had and yet not used.
 
-These actes ben distinguished here for the clearer understanding of the art; they are not an ordynaunce that every cours of work must be divided in three wholly severed partes.
+These actes ben here distinguished that ye may the better understonde the art; they ben not an ordynaunce that every cours of werkes must be departed in thre partes wholly severed.
 
 **Modern gloss:** The Nix derivation builtin returns an attribute set and creates a stored derivation as a side effect of evaluation; realization makes requested outputs available if possible; use is a separate operation. Not every expression yields a derivation. Evaluation can itself cause realization (import-from-derivation) and other store effects in permitted contexts, so this is a conceptual distinction rather than an absolute chronological separation. Details deferred to Volume II.
 
