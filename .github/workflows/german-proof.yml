@@ -4,6 +4,9 @@ on:
     branches: [main]
     paths:
       - 'editions/de/**'
+      - 'volumes/v01/manuscript/de/**'
+      - 'typesetting/plates/incunable/de/**'
+      - 'scripts/check-incunable-text.py'
       - 'research/languages/de/**'
       - 'scripts/check-de-font.py'
       - 'flake.nix'
@@ -12,6 +15,9 @@ on:
   pull_request:
     paths:
       - 'editions/de/**'
+      - 'volumes/v01/manuscript/de/**'
+      - 'typesetting/plates/incunable/de/**'
+      - 'scripts/check-incunable-text.py'
       - 'research/languages/de/**'
       - 'scripts/check-de-font.py'
       - 'flake.nix'
@@ -35,4 +41,11 @@ jobs:
         with:
           name: nixiana-v01-de-font-proof
           path: result-de-font/
+          if-no-files-found: error
+      - name: Build German manuscript proof
+        run: nix build .#v01-de-manuscript-proof --out-link result-de-manuscript --no-write-lock-file -L
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: nixiana-v01-de-manuscript-proof
+          path: result-de-manuscript/
           if-no-files-found: error
