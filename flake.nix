@@ -224,7 +224,23 @@
             pdfinfo "$out/nixiana-v01-en-binding-proof.pdf" > "$out/pdfinfo.txt"
             pdftoppm -r 144 -png "$out/nixiana-v01-en-binding-proof.pdf" "$out/pages/face"
           '';
-        in { v01-en-binding-proof = binding; v01-en-printed-block-proof = printedBlock; v01-en-closing-proof = closing; v01-en-opening-proof = opening; v01-en-incunable-volume-i = incunableVolume; v01-en-incunable-books-i-iii = incunableThree; v01-en-incunable-books-i-ii = incunableBooks; v01-en-incunable-book-i = incunableBookI; v01-en-incunable-proof = incunable; v01-en-proof = proof; en-proof = proof; v01-en-book-i = bookI; default = proof; });
+          reading = pkgs.runCommand "nixiana-v01-en-reading-proof" {
+            nativeBuildInputs = [ pkgs.typst pkgs.poppler-utils pkgs.python3 pkgs.libxml2 ];
+          } ''
+            mkdir -p "$out/pages"
+            cover=${self}/typesetting/covers/1495/en/front-approved.png
+            if [ ! -f "$cover" ]; then
+              echo "Approved cover missing. See references/cover-1495.md and scripts/import-cover-1495.sh." >&2
+              exit 1
+            fi
+            printf '%s  %s\n' '84bed062e412279d61e704e5d1468ec0c2425798dc286f5a31e37824d1242e52' "$cover" | sha256sum -c -
+            xmllint --noout ${self}/typesetting/ornaments/rear-board-1495.svg
+            typst compile --root ${self} --ignore-system-fonts --creation-timestamp 0 ${self}/editions/en/boards-proof.typ "$out/boards.pdf"
+            python3 ${self}/scripts/assemble-reading-proof.py "$out/boards.pdf" ${binding}/nixiana-v01-en-binding-proof.pdf ${printedBlock}/nixiana-v01-en-printed-block-proof.pdf ${binding}/roles.json ${printedBlock}/page-roles.json "$out/nixiana-v01-en-reading-proof.pdf" "$out/page-roles.json"
+            pdfinfo "$out/nixiana-v01-en-reading-proof.pdf" > "$out/pdfinfo.txt"
+            pdftoppm -r 144 -png "$out/nixiana-v01-en-reading-proof.pdf" "$out/pages/face"
+          '';
+        in { v01-en-reading-proof = reading; v01-en-binding-proof = binding; v01-en-printed-block-proof = printedBlock; v01-en-closing-proof = closing; v01-en-opening-proof = opening; v01-en-incunable-volume-i = incunableVolume; v01-en-incunable-books-i-iii = incunableThree; v01-en-incunable-books-i-ii = incunableBooks; v01-en-incunable-book-i = incunableBookI; v01-en-incunable-proof = incunable; v01-en-proof = proof; en-proof = proof; v01-en-book-i = bookI; default = proof; });
       checks = forSystems (pkgs: {
         v01-en-proof = self.packages.${pkgs.stdenv.hostPlatform.system}.v01-en-proof;
         v01-en-book-i = self.packages.${pkgs.stdenv.hostPlatform.system}.v01-en-book-i;

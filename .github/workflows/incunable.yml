@@ -78,3 +78,12 @@ jobs:
           name: nixiana-v01-en-binding-proof
           path: result-binding/
           if-no-files-found: error
+      - name: Build complete reading proof if approved cover is present
+        if: ${{ hashFiles('typesetting/covers/1495/en/front-approved.png') != '' }}
+        run: nix build .#v01-en-reading-proof --out-link result-reading --no-write-lock-file -L
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: ${{ hashFiles('typesetting/covers/1495/en/front-approved.png') != '' }}
+        with:
+          name: nixiana-v01-en-reading-proof
+          path: result-reading/
+          if-no-files-found: error
