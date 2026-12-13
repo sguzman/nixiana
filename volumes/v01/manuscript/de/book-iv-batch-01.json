@@ -1,0 +1,61 @@
+{
+  "version": "0.1.0",
+  "source": {
+    "path": "volumes/v01/manuscript/en/book-iv.json",
+    "blob_sha": "c5c913baa9108be8c2fd0643803d71d152d31553"
+  },
+  "propositions": [
+    {
+      "id": "V01-B04-P025",
+      "seq": 25,
+      "book": 4,
+      "title": "Von den wercken die man hat vnd die man bekommen mag",
+      "claim": "Die beschreibung eins wercks ist nit das haben desselben.",
+      "body": "Man such ein gemacht werck A. So A recht in der statt der wercke vorhanden ist, so mag es nach seinem dienst gebraucht werden. So A nit vorhanden ist, so frag man ob es von einer andern statt gebracht oder nach einer beschreibung die man vollbringen mag gemacht werden möge.\n\nAber der nam oder das gemercke von A allein bringt A nit in die statt. So man weder ein zugelassene abschrift noch ein genügsame weisz der machung haben mag, so mag das suchen vergebens sein.\n\nDarumb vnderscheide man das werck das man hat, das werck das man bekommen mag, vnd das werck zu welchem man yetz keinen solchen weg weiß.",
+      "back_gloss": "A valid available work can serve; an absent work might be obtained or built. Its identity alone does not make it available. Distinguish availability, possible acquisition and no known route.",
+      "figure_key": "I vorhanden. II mag bekommen werden. III kein weg bekannt.",
+      "gloss": "A valid local object, an absent but potentially obtainable object, and an absent object without a known usable realization route are distinct states. A store path alone need not identify a buildable derivation. Availability depends on current store, inputs, configured substituters, and policy.",
+      "sources": [
+        "N02",
+        "N03",
+        "N08"
+      ],
+      "figure": "Three conditions of A: solid local object, outlined object with possible route, outlined object with blocked route.",
+      "review_status": "first-pass author comparison; historical review pending; retention and testimony terminology provisional"
+    },
+    {
+      "id": "V01-B04-P027",
+      "seq": 27,
+      "book": 4,
+      "title": "Von dem zeugnuß der ferren stett",
+      "claim": "Ein werck das von außwendig gebracht wirt muß nach der ordnung des zeugnuß aufgenommen werden.",
+      "body": "Man biet ein werck von einer ferren statt vnder einem gewissen gemercke an. Vor seiner aufnemung prüf man das zeugnuß das der empfänger bestimmt hat, vnd auch die empfangene substanz nach dem notigen maß.\n\nSo das zeugnuß dessen der das sigel setzt nit zugelassen ist, so genügt das sigel allein nit. Vnd wo ein ander weisz der prüfung nach der ordnung zugelassen ist, da vnderscheide man dieselb weisz von dem zeugnuß durch ein sigel.\n\nDie aufnemung eins wercks nach disen regeln ist nit ein vrtayl, das ein yeder dienst desselben gut sey, noch das sein werckmeister on gebrechen gearbeitet hab.",
+      "back_gloss": "Admission depends on configured testimony and examination of received content. A seal by an unaccepted signer is insufficient; distinguish other permitted examinations. Acceptance is not a judgment of safety or flawless construction.",
+      "figure_key": "R zeugnuß zugelassen; S nit zugelassen; ander erlaubte prüfung.",
+      "gloss": "Nix substitution acceptance can depend on configured trusted keys, signatures, content-addressed status, and settings. Signature validation and content integrity do not prove software safety or reproducibility. The documented acceptance alternatives include a trusted signature, an explicitly trusted store, content-addressing, or disabled signature requirements; substituter authorization is separate. These are descriptions of policy, not recommendations to weaken checks.",
+      "sources": [
+        "N08",
+        "N03"
+      ],
+      "figure": "Two offered works with different seals approaching acceptance boundary; distinct content-check route, conditional acceptance.",
+      "review_status": "first-pass author comparison; historical review pending; retention and testimony terminology provisional"
+    },
+    {
+      "id": "V01-B04-P028",
+      "seq": 28,
+      "book": 4,
+      "title": "Von der behaltung der notigen wercke",
+      "claim": "Die behaltung eins wercks mag die behaltung aller wercke in seinem vmbkreiß erfordern.",
+      "body": "Man setz ein zeichen der behaltung auff A nach der ordnung der statt. A hab ein zeichen auff B, vnd B ein zeichen auff C.\n\nIn der rechnung dessen das umb dises zeichen der behaltung willen bleiben muß, heb an bey A vnd folg den zeichen der wercke. Also werden A, B vnd C miteinander gerechnet. So ein ander zeichen der behaltung zu B weist, so rechne B vnd C nit zweymal.\n\nDas erst zeichen der behaltung ist von den zeichen in den wercken zu vnderscheiden, wann dadurch wirt bestimmt wo die rechnung anheben soll.",
+      "back_gloss": "A retention root determines where reference traversal starts. Include A and its reachable B and C; deduplicate objects shared by multiple roots. Roots differ from recorded object references.",
+      "figure_key": "Zeichen der behaltung weisen zu A vnd B; A, B, C bleiben.",
+      "gloss": "Garbage collection roots identify starting objects. The reference closure of live roots must be retained by normal garbage collection; additional retention settings and temporary roots can keep other objects alive. Root links are distinct from recorded store-object references.",
+      "sources": [
+        "N03",
+        "N15"
+      ],
+      "figure": "Root symbol R points to A→B→C; optional second root toward B; D outside reachable set.",
+      "review_status": "first-pass author comparison; historical review pending; retention and testimony terminology provisional"
+    }
+  ]
+}
