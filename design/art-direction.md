@@ -8,7 +8,7 @@ Primary visual anchors: the meme's cover and the three generated interior propos
 
 Provisional palette (not sampled from source): paper #F4E5C7, ink #211C16, scarlet #D92F24, blue #075A95, yellow #F8C21D. Verify against reference images later.
 
-Cover is the first physical page. No separate title page. Preserve exact source title and cover composition pending source recovery and rights. Interior proof pages can be re-authored and corrected; reuse original generated leaves as references, not necessarily verbatim. Build clean vector illustrations and real selectable text rather than rasterized fake writing. Give each language appropriate page rhythm, line breaks and glyph support; use a consistent visual family across editions.
+Preserve the original exterior cover and exact source title pending recovery and rights. A separate short-title leaf and facing frontispiece were subsequently approved under D044/D046; the short-title leaf is intentionally spare and does not replace the original cover. Interior proof pages can be re-authored and corrected; reuse original generated leaves as references, not necessarily verbatim. Build clean vector illustrations and real selectable text rather than rasterized fake writing. Give each language appropriate page rhythm, line breaks and glyph support; use a consistent visual family across editions.
 
 QA: compare rendered page images at reading and full-spread scale; inspect ink contrast, geometry, alignment, typographic hierarchy, clipping, glyphs, visual coherence, technical accuracy and resemblance to the reference. No release until user accepts a representative cover and spread.
 

@@ -89,3 +89,5 @@ Technical references in volumes/v01/technical/proof-audit.md. Candidate English 
 
 | D044 | 2026-12-12 | Full book-object completion including original cover and separate short-title leaf, frontispiece, preface, table of rubrics, explicit/colophon, binding leaves and rear board | User approved; supersedes earlier no-title-page constraint | design/book-anatomy.md; original cover still mandatory unless user approves substitute |
 | D045 | 2026-12-12 | Separate binding surfaces from printed block, facing frontispiece/title, track physical recto/verso; restrained plain linings and colophon-first imprint | Delegated editorial plan, not rendered | BA01–05; design/book-anatomy.json |
+
+| D046 | 2026-12-13 | Separate short-title leaf and facing frontispiece retained alongside the mandatory original exterior cover | User-approved clarification; supersedes D003's no-title-page wording and stale README/art-direction statements | D044/D045; short-title leaf is not a cover substitute, and exact title remains unresolved until original cover recovered |
