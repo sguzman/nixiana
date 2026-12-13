@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0",
-  "status": "experimental first draft; author self-reviewed semantic correspondence; historical review and render pending",
+  "version": "0.1.1",
+  "status": "revised provisional historical pilot; author semantic review DE08; new render pending",
   "source": {
     "path": "volumes/v01/manuscript/en/book-ii.json",
     "blob_sha": "45e3a39b48eb9d74c2c263e7a7fae410c8d5d57a",
@@ -13,7 +13,7 @@
       "book": 2,
       "title": "Von allen dingen die zur machung not sein",
       "claim": "Ein ding das einem notigen ding not ist, das mag auch zur machung des ersten wercks not sein.",
-      "body": "Setz A für ein werck, zu dessen machung B vnd C not sein; vnd D sey zur machung B vnd auch C not. So ist D vnder den dingen die zur machung A not sein, wiewol D in der beschreibung A nit benent ist.\n\nIn der hernach folgenden pildnus heb an bey A vnd folg einer yeden linien biß zu dem ding das sie anzeigt. Also werden B, C vnd D gefunden. D wirt nit zweymal gerechnet, darumb das zwen weg dahin geen.\n\nDas ist gesagt von den dingen die zur machung not sein. Die zeichen aber die in den gemachten wercken bleiben haben ir aigen ordnung; vnd die zwo ordnungen sein nit von not wegen gleich.",
+      "body": "Setz A für ein werck, zu dessen machung B vnd C not sein; vnd D sey zur machung von B vnd auch von C not. So ist D vnder den dingen die zur machung von A not sein, wiewol D in der beschreibung von A nit benent ist.\n\nIn der hernach folgenden pildnus heb an bey A vnd folg einer yeden linien biß zu dem ding das sie anzeigt. Also werden B, C vnd D gefunden. D wirt nit zweymal gerechnet, darumb das zwen weg dahin geen.\n\nDas ist gesagt von den dingen die zur machung not sein. Die zeichen aber die in den gemachten wercken bleiben haben ir aigen ordnung; vnd die zwo ordnungen sein nit von not wegen gleich.",
       "gloss": "For the simplified declared build-dependency graph A→B, A→C, B→D, C→D, the strict reachable set from A is {B,C,D}. Counting unique vertices avoids double counting D. A full reflexive reachable set also includes A; we deliberately show proper antecedents. The graph of realized output references differs from the graph of declared build inputs. Not all antecedents need to be built when outputs are available.",
       "back_gloss": "Suppose A requires B and C for its making, and D is required for making both B and C. D is therefore among A’s requirements although not named in A’s specification. Follow each line from A to its indicated thing: B, C and D are found. D is not counted twice because two paths reach it. This concerns build requirements; signs remaining in completed works have their own order, which need not coincide.",
       "semantic_checks": [
@@ -83,7 +83,7 @@
           ]
         ],
         "note": "Arrow from dependent to requirement; not chronological construction arrows. Label strict reachable set B,C,D; show D once. Abstract works stand for build steps and declared input relationships, not realized output reference graph.",
-        "localization_status": "candidate labels only; no SVG modified"
+        "localization_status": "compact German plate and native Typst key implemented; visual review DE07; full semantic figure certification pending"
       },
       "sources": [
         "N01",
