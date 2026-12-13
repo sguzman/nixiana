@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="450" viewBox="0 0 280 450">
+<!-- Language-neutral English geometry retained; German key in Book IV manuscript. -->
+
+<rect x="15" y="12" width="250" height="424" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<rect x="20" y="17" width="240" height="414" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<text x="37" y="40" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">I</text>
+<rect x="65" y="44" width="36" height="25" fill="#D92F24" stroke="#211C16" stroke-width="1.5"/><text x="83" y="61" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">A</text>
+<rect x="122" y="44" width="36" height="25" fill="#D92F24" stroke="#211C16" stroke-width="1.5"/><text x="140" y="61" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">B</text>
+<rect x="179" y="44" width="36" height="25" fill="#D92F24" stroke="#211C16" stroke-width="1.5"/><text x="197" y="61" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">C</text>
+<path d="M122 56L106 56" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M101 56L106 58.5L106 53.5Z" fill="#211C16"/>
+<path d="M158 56L174 56" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M179 56L174 53.5L174 58.5Z" fill="#211C16"/>
+<path d="M30 83L250 83" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<text x="37" y="103" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">II</text>
+<rect x="55" y="110" width="36" height="25" fill="#075A95" stroke="#211C16" stroke-width="1.5"/><text x="73" y="127" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#F7EBD2">G</text>
+<circle cx="140" cy="122" r="12" fill="#F8C21D" stroke="#211C16" stroke-width="1.5"/><text x="140" y="127" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">E</text>
+<rect x="189" y="110" width="36" height="25" fill="#075A95" stroke="#211C16" stroke-width="1.5"/><text x="207" y="127" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#F7EBD2">G</text>
+<path d="M140 134L140 146" fill="none" stroke="#211C16" stroke-width="1.5" stroke-dasharray="3 3"/><path d="M140 151L142.5 146L137.5 146Z" fill="#211C16"/>
+<rect x="122" y="151" width="36" height="25" fill="#075A95" stroke="#211C16" stroke-width="1.5"/><text x="140" y="168" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#F7EBD2">G</text>
+<path d="M30 185L250 185" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<text x="37" y="206" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">III</text>
+<rect x="64" y="211" width="176" height="82" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<rect x="134" y="218" width="36" height="25" fill="#075A95" stroke="#211C16" stroke-width="1.5"/><text x="152" y="235" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#F7EBD2">G</text>
+<rect x="82" y="262" width="36" height="25" fill="#075A95" stroke="#211C16" stroke-width="1.5"/><text x="100" y="279" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#F7EBD2">H</text>
+<rect x="187" y="262" width="36" height="25" fill="#075A95" stroke="#211C16" stroke-width="1.5"/><text x="205" y="279" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#F7EBD2">I</text>
+<path d="M134 243L121.2206787289139 258.1754440094147" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M118 262L123.13295672420652 259.78578337387165L119.30840073362127 256.5651046449578Z" fill="#211C16"/>
+<path d="M170 243L183.66602570265087 258.2737934323745" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M187 262L185.52912898646363 256.60680628369994L181.8029224188381 259.940780581049Z" fill="#211C16"/>
+<circle cx="42" cy="231" r="12" fill="#F8C21D" stroke="#211C16" stroke-width="1.5"/><text x="42" y="236" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">R</text>
+<path d="M54 231L129 231" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M134 231L129 228.5L129 233.5Z" fill="#211C16"/>
+<path d="M30 301L250 301" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<text x="37" y="321" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">IV</text>
+<rect x="58" y="333" width="36" height="25" fill="#075A95" stroke="#211C16" stroke-width="1.5"/><text x="76" y="350" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#F7EBD2">G</text>
+<rect x="101" y="333" width="36" height="25" fill="#075A95" stroke="#211C16" stroke-width="1.5"/><text x="119" y="350" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#F7EBD2">H</text>
+<rect x="144" y="333" width="36" height="25" fill="#075A95" stroke="#211C16" stroke-width="1.5"/><text x="162" y="350" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#F7EBD2">I</text>
+<rect x="205" y="333" width="36" height="25" fill="none" stroke="#211C16" stroke-width="1.5"/><text x="223" y="350" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">M</text>
+<path d="M243 332L252 341" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<path d="M252 332L243 341" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<path d="M30 370L250 370" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<text x="37" y="391" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">V</text>
+<rect x="63" y="394" width="36" height="25" fill="#075A95" stroke="#211C16" stroke-width="1.5"/><text x="81" y="411" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#F7EBD2">G</text>
+<rect x="181" y="394" width="36" height="25" fill="#075A95" stroke="#211C16" stroke-width="1.5"/><text x="199" y="411" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#F7EBD2">G′</text>
+<circle cx="140" cy="406" r="12" fill="#F8C21D" stroke="#211C16" stroke-width="1.5"/><text x="140" y="411" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">N</text>
+<path d="M99 406L123 406" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M128 406L123 403.5L123 408.5Z" fill="#211C16"/>
+<path d="M181 406L157 406" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M152 406L157 408.5L157 403.5Z" fill="#211C16"/></svg>
