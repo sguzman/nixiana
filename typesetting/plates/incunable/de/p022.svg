@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="90" viewBox="0 0 132 90">
+<!-- Language-neutral English geometry retained; German key in Book III manuscript. -->
+<rect x="49" y="5" width="34" height="25" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
+<text x="66" y="22" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">A</text>
+<path d="M49 30L31.90619096859548 53.93133264396632" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M29 58L33.94052464661232 55.38442812826406L29.871857290578642 52.47823715966858Z" fill="#211C16"/>
+<path d="M83 30L100.09380903140452 53.93133264396633" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M103 58L102.12814270942135 52.47823715966859L98.05947535338768 55.38442812826407Z" fill="#211C16"/>
+<rect x="14" y="58" width="30" height="25" fill="#D92F24" stroke="#211C16" stroke-width="1.5"/>
+<rect x="88" y="58" width="30" height="25" fill="#F8C21D" stroke="#211C16" stroke-width="1.5"/>
+<text x="29" y="76" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">R</text>
+<text x="103" y="76" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">S</text></svg>
