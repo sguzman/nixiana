@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="92" viewBox="0 0 132 92">
+<!-- Geometry retained from English P021; German key is native Typst text, not baked into SVG. -->
+<text x="17" y="24" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">I</text>
+<rect x="35" y="5" width="24" height="23" fill="#D92F24" stroke="#211C16" stroke-width="1.5"/>
+<text x="47" y="21" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">A</text>
+<rect x="95" y="5" width="24" height="23" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
+<text x="107" y="21" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">B</text>
+<path d="M59 16L90 16" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M95 16L90 13.5L90 18.5Z" fill="#211C16"/>
+<path d="M8 45L124 45" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<text x="17" y="77" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">II</text>
+<rect x="35" y="61" width="24" height="23" fill="#D92F24" stroke="#211C16" stroke-width="1.5"/>
+<rect x="95" y="61" width="24" height="23" fill="#D92F24" stroke="#211C16" stroke-width="1.5"/>
+<text x="47" y="77" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">A</text>
+<text x="107" y="77" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">A</text>
+<path d="M59 73L95 73" fill="none" stroke="#211C16" stroke-width="1.5"/></svg>
