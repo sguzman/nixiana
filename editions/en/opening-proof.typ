@@ -5,19 +5,23 @@
 #leaf([])
 #leaf[
   #align(center + horizon)[
-    #image("/typesetting/ornaments/frontispiece-art.svg", width: 100mm)
+    #image("/typesetting/ornaments/frontispiece-art.svg", width: 108mm)
   ]
 ]
 #leaf[
-  #v(24mm)
-  #align(left)[
-    #text(size: 22pt)[#d.title.]
-    #v(4mm)
-    #text(size: 15pt, fill: rgb("#A72D21"))[#d.scope.]
+  #v(15mm)
+  #align(center)[
+    #text(size: 26pt)[#d.title.]
+    #v(6mm)
+    #text(size: 17pt, fill: rgb("#A72D21"))[#d.scope.]
+    #v(12mm)
+    #image("/typesetting/ornaments/printer-device.svg", width: 28mm)
   ]
 ]
 #leaf[
-  #text(size: 16pt, fill: rgb("#A72D21"))[#d.preface_heading.]
+  #text(size: 19pt, fill: rgb("#A72D21"))[#d.preface_heading.]
+  #set text(size: 13pt)
+  #set par(leading: 0.5em, spacing: 0.9em)
   #v(2mm)
   #for p in d.preface { [#p] ; parbreak() }
 ]
@@ -28,13 +32,13 @@
   json("../../volumes/v01/manuscript/en/book-iv.json").propositions,
 )
 #let rubric-table(start) = {
-  text(size: 14pt, fill: rgb("#A72D21"))[Here folowe the rubrices.]
+  text(size: 16pt, fill: rgb("#A72D21"))[Here folowe the rubrices.]
   v(2mm)
   for i in range(start, start + 2) {
     text(size: 12pt, fill: rgb("#A72D21"))[#d.books.at(i).]
     parbreak()
     for p in books.at(i) {
-      block(above: 0pt, below: 2pt)[#numbering("i", p.seq). #p.title.]
+      block(above: 0pt, below: 3pt)[#numbering("i", p.seq). #p.title.]
     }
     v(3mm)
   }
