@@ -1,0 +1,59 @@
+{
+  "version": "0.1.0",
+  "source": {
+    "path": "volumes/v01/manuscript/en/book-iii.json",
+    "blob_sha": "9ec53e009805a547edea451dae13750fed3984fa"
+  },
+  "propositions": [
+    {
+      "id": "V01-B03-P022",
+      "seq": 22,
+      "book": 3,
+      "title": "Von zweyerley gemercken einer abschrift",
+      "claim": "Das gemercke einer erneuerung im register vnd das gemercke das auß der abschrift gerechnet wirt sein zu vnderscheiden.",
+      "body": "Es sey ein abschrift A bestimmt durch ein gewiß gemercke im register irer machung. Bey disem gemercke mag man den bestimmten stand im register suchen. Vnd man rechne ein ander gemercke auß der substanz der abschrift nach einer bestimmten weisz.\n\nDas erst gemercke benennt den stand in seinem register; das ander dient zur prüfung der abschrift die man also bekommt. Die rechnung des einen ist nit von not wegen die rechnung des andern.\n\nSo die bekommene abschrift nit mit dem gemercke irer substanz gleich ist, so nem man sie nit für die also bestimmte abschrift. Doch ist allein durch das gemercke nit gewiß, das man die abschrift bekommen mag.",
+      "back_gloss": "The register mark selects a revision; a separately calculated mark of the substance checks the received copy. The calculations need not coincide. Reject a copy failing the expected content mark; the mark alone does not assure availability.",
+      "figure_key": "A abschrift; R gemercke im register; S auß der substanz gerechnet.",
+      "gloss": "For a Git flake input, rev identifies a repository commit; narHash is SHA-256 over NAR serialization of the fetched source tree. These are different hash domains; a Git commit hash is not itself a NAR hash. Other fetcher types may lack a revision. The lock identifies and checks expected content, subject to availability and the integrity of the expected digest. Not all source pinning mechanisms are flakes.",
+      "sources": [
+        "N14"
+      ],
+      "figure": "One source tree with two labeled marks: R from revision record, S from NAR content; distinct paths of reckoning.",
+      "review_status": "first-pass author comparison; historical review pending; register and comparison vocabulary provisional"
+    },
+    {
+      "id": "V01-B03-P023",
+      "seq": 23,
+      "book": 3,
+      "title": "Von der bestendigkeit einer beschreibung",
+      "claim": "Durch die bestimmung einer abschrift allein ist die gleichheit aller gemachten wercke nit gewiß.",
+      "body": "Es sey A ein abschrift durch ir gemercke bestimmt, vnd der werckmeister bedarf auch B vnd C. So B oder C vnder einem nam der mancherley abschriften bedeutet aufgenommen wirt, so mag sich B oder C endern, wiewol A bestimmt bleibt.\n\nVnd wiewol alle dise abschriften bleiben, so betrachte man auch das werckzewg, die weisz der machung vnd die ding außwendig die noch ein vermügen auff das gemacht werck haben mögen. Die bestimmung einer abschrift ist ein fürsorg vnder mancherley fürsorgen.\n\nDarumb soll man die gleichheit der benenten abschriften nit für die gleichheit der gemachten wercke halten, ee man die werck geprüft oder einen genügsamen grund darfür angezeigt hat.",
+      "back_gloss": "Fixing A does not fix other sources B and C. Even if all copies remain identical, tools, build method and accessible external influences may matter. Pinning is one precaution and does not prove output equality.",
+      "figure_key": "A bestimmt; B vnd C mögen sich endern; die gemachten werck mögen vnderschiden sein.",
+      "gloss": "Locking direct and transitive flake inputs constrains source identity, not all parameters: root source, platform, selected derivation, toolchain, accessible external state and nondeterministic processes can matter. A complete lock is not proof of reproducibility, and matching outputs require a specified comparison. Distinguish source availability from source identity.",
+      "sources": [
+        "N08",
+        "N14",
+        "N13"
+      ],
+      "figure": "Fixed A, variable B/C and maker; two possible outputs distinguished by marks; conditional branches.",
+      "review_status": "first-pass author comparison; historical review pending; register and comparison vocabulary provisional"
+    },
+    {
+      "id": "V01-B03-P024",
+      "seq": 24,
+      "book": 3,
+      "title": "Von der prüfung der gemachten wercke",
+      "claim": "Durch ein newe machung mag man die gleichheit eins wercks mit einem vorigen werck prüfen.",
+      "body": "Es sey A ein werck das nach einer gewissen beschreibung recht vorhanden ist. Man versuch ein ander machung nach derselben beschreibung vnd prüf das darauß gemacht werck B gegen A nach einem bestimmten maß.\n\nSo A vnd B nach disem maß vnderschiden sein, so hat man ein vnderscheid in disen zweyen machungen gefunden. So sie aber gleich sein, so hat man ir gleichheit in diser prüfung gefunden, vnd nit darumb die gleichheit aller machungen die hernach geschehen mögen.\n\nVnd so die ander machung mißlingt, so zeig man solch mißlingen sonderlich an, vnd nit als ein gleichheit oder vnderscheid zweyer wercke. Dise ding soll man in der prüfung vnderscheiden.",
+      "back_gloss": "Compare a new attempted build with an existing valid output under one declared measure. Difference, agreement and failure to complete are separate outcomes. Agreement in this examination is not universal determinism.",
+      "figure_key": "M das maß; gleichheit, vnderscheid, oder mißlingen der machung.",
+      "gloss": "Nix 2.31.6 documents spot-checking an already built derivation with --check, and an optional diff-hook invoked after a difference is detected. The check requires existing valid outputs. Match, mismatch and failure to complete are distinct outcomes; a finite set of successful checks cannot establish universal determinism. No runtime experiment performed for this proposition.",
+      "sources": [
+        "N13"
+      ],
+      "figure": "Two independently produced outputs compared under a declared measure; agreement, difference or absent second output distinguished.",
+      "review_status": "first-pass author comparison; historical review pending; register and comparison vocabulary provisional"
+    }
+  ]
+}
