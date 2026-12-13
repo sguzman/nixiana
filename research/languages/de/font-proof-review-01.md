@@ -1,0 +1,9 @@
+# DE03 — Compiled font specimen review (2026-12-13)
+
+Commit 3c4d11f691efcf258cae39dc533a32dea58783f9; German CI run 49126271524 succeeded, as did English 49126271599 and historical layout 49126271509. Artifact 16680354597 downloaded; locally calculated SHA-256 2234e24c8043d98c3bbf61a4d601579dafd23cdcb3e93f5587a5043b63f5b3bf matches GitHub. Actual leaf-1.png inspected. Red heading and black body clear, visibly distinctive Schwabacher; no visible missing characters. Embedded yswab CID Type 0C with Unicode mapping; required cmap missing list empty; text roundtrip true. GSUB features cv01 cv02 liga rlig salt ss11 present, not all independently exercised. Roman numerals visually highly stylized: use explicit numeral legibility checks at final body size. Sample has generous whitespace by design, not production pagination. Font accepted for pilot only, not certified as identical to 1493 printing. English unchanged.
+
+## DE02 follow-up
+Wikisource Rechenbücher index (https://de.wikisource.org/wiki/Rechenb%C3%BCcher) points to Bamberg 1482 Wagner, and a 1526 Widmann edition; the latter cannot stand in for 1489. Chronicle CXLVIII transcription (https://de.wikisource.org/wiki/Die_Schedelsche_Weltchronik_(deutsch):148) supplies contextual governance prose: 'ein solche weisz gehalten', 'ein yede stat', 'sunder', 'nit'. These support manner, distributive quantification and contrast as candidate constructions, not technical senses. No original scan or primary arithmetic prose directly inspected this iteration. DE02 still partial; no new translation claimed.
+
+## Resume
+Read canonical English pilot claims and German attestations; establish controlled concept distinctions (description vs realization, shared identity vs duplicate, build antecedent vs reference) before translating. Continue primary arithmetic witness retrieval and scan comparison. 1847 and V02–VI remain parked.
