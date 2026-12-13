@@ -1,0 +1,82 @@
+{
+  "version": "0.1.0",
+  "source": {
+    "path": "volumes/v01/manuscript/en/book-i.json",
+    "blob_sha": "0364c13e89af4f203c86d8c7722bbe27c514b555"
+  },
+  "propositions": [
+    {
+      "id": "V01-B01-P005",
+      "seq": 5,
+      "book": 1,
+      "title": "Von mancherley wercken auß einer machung",
+      "claim": "Ein beschreibung mag mer dann ein werck bestimmen, vnd ein yedes mag sein aigen gemercke haben.",
+      "body": "Ein werckmeister soll nach einer beschreibung zwey werck machen, A vnd B. Dise sein in der beschreibung mit vnderschiden namen benent, also das man eins suchen mag on seinen namen mit dem andern zu vermengen.\n\nSo A ein zeichen auff B hat, so muß B auch mit A in der statt der wercke vorhanden sein. So A aber kein solch zeichen hat, so folgt nit allein auß irer gemainsamen machung, das B mit A bleiben muß.\n\nAlso mögen die vnderschiden werck einer machung mancherley zeichen vnd mancherley gebrauch haben, wiewol sie auß einer beschreibung kommen.",
+      "back_gloss": "One specification declares several separately named outputs. A reference from A to B requires B in the store; common production alone does not require that B remain with A. Outputs may have different references and uses.",
+      "figure_key": "A vnd B gemacht werck; die gebrochen linie zeigt ein möglich zeichen.",
+      "gloss": "A derivation can declare several named outputs. Output names identify outputs within the derivation; realized output objects have store paths. Their store-reference closures are determined by recorded references, not simply common origin. A build may produce multiple outputs even when only one is requested. Do not imply every output is separately built or that absence of a direct reference excludes an indirect reference.",
+      "sources": [
+        "N01",
+        "N03",
+        "N02"
+      ],
+      "figure": "One specification branches via a single builder to A and B; optional reference A→B shown separately; distinguish production and reference lines.",
+      "review_status": "first-pass author comparison; historical review pending"
+    },
+    {
+      "id": "V01-B01-P006",
+      "seq": 6,
+      "book": 1,
+      "title": "Von der bestendigkeit der wercke in der statt",
+      "claim": "Ein werck das recht in die statt aufgenommen ist soll nit vnder seinem alten gemercke geendert werden.",
+      "body": "Es sey A ein werck das in die statt aufgenommen ist. So man ein ander substanz begert, so verschaffe man ein ander werck nach der ordnung der statt, sunder das man das schon aufgenommene werck vnder dem gemercke A ender.\n\nDise ordnung verheißt nit, das das werck ewiglich bleiben werd. Ein werck mag hinweg genommen werden, so es nach der ordnung der behaltung nit mer behalten wirt. Aber das hinweg nemen ist nit das endern seiner substanz dieweil es bleibt.\n\nDarumb ist es ein ding das ein werck nit geendert werd, vnd ein anders das es lang bleib.",
+      "back_gloss": "An admitted object is immutable under its old identifier; a different substance should be provided as another object according to store rules. Immutability does not entail perpetual retention. Removal differs from modification.",
+      "figure_key": "A nit geendert; die gebrochen linie darunter zeigt das hinweg nemen.",
+      "gloss": "Registered valid store objects are treated as immutable. Modification in place violates the store model; a changed build normally yields a different object/path under applicable addressing rules, but an input-addressed nondeterministic rebuild may conflict with the same expected path. Immutability is not indefinite retention. Garbage collection can remove unreachable objects; repair/re-registration details are outside this proposition.",
+      "sources": [
+        "N03",
+        "N09",
+        "N02"
+      ],
+      "figure": "Fixed A enclosed in store, a separate new work B, and a distinct removal symbol; no mutation arrow within A.",
+      "review_status": "first-pass author comparison; historical review pending"
+    },
+    {
+      "id": "V01-B01-P007",
+      "seq": 7,
+      "book": 1,
+      "title": "Von vnderschiden wercken die bey einander bleiben",
+      "claim": "Zwey werck mit vnderschiden gemercken mögen in einer statt bleiben, on das eins das ander hinweg tue.",
+      "body": "Es sein A vnd B zwey werck mit gleichem namen, aber vnderschiden gemercken. Darumb das das gantz gemercke von A vnderschiden ist von dem gantzen gemercke von B, mag ein yedes sein aigen stat in der statt der wercke haben.\n\nC hab ein zeichen auff A vnd D ein zeichen auff B. So mögen C vnd D durch ir yedes werck bedient werden, also das durch das aufnehmen von B der dienst von A nit aufgehoben werden muß.\n\nDoch ist es ein ding beyde werck in der statt zu haben, vnd ein anders zu bestimmen welches man zu einem gewissen dienst brauchen soll.",
+      "back_gloss": "Same-name objects with distinct complete identifiers can coexist; C references A and D references B. Admitting B need not disrupt A. Coexistence differs from selecting which object to use.",
+      "figure_key": "C hat A; D hat B.",
+      "gloss": "Distinct valid store paths can coexist, including versions with the same readable name and different digest. Different dependents can refer to their intended versions. Coexistence does not automatically select one for the user's PATH, activation, or other runtime resolution; retention depends on roots and references. No guarantee of collision-free hashes or universal side-by-side compatibility.",
+      "sources": [
+        "N03",
+        "N09",
+        "N05"
+      ],
+      "figure": "One store frame enclosing A/B, C→A and D→B; same readable name, visibly distinct identifiers; no overwrite arrow.",
+      "review_status": "first-pass author comparison; historical review pending"
+    },
+    {
+      "id": "V01-B01-P008",
+      "seq": 8,
+      "book": 1,
+      "title": "Von der beschreibung, dem gemachten werck vnd dem gebrauch",
+      "claim": "Die beschreibung erkennen, das gemacht werck haben vnd desselben brauchen sein drey vnderschiden handlungen.",
+      "body": "Zum ersten mag man die beschreibung durch rechnung vnd außlegung der schrift von Nix gewinnen. Darnach mag man das darinnen bestimmt werck suchen, es sey schon vorhanden oder werd von einer andern statt gebracht oder durch den werckmeister gemacht.\n\nDarnach mag man das also bekommene werck zu dem dienst brauchen, darzu es bestimmt ist. Ein beschreibung mag erkannt sein vnd ir werck doch nit vorhanden; vnd ein werck mag vorhanden sein vnd doch nit gebraucht werden.\n\nDise handlungen sein hie vnderschiden, das man die kunst dester baß verstehe; es ist nit ein ordnung, das ein yeder lauff der wercke in drey gantz abgesondert tayl geteilt werden muß.",
+      "back_gloss": "Evaluation may yield a specification; its output can be sought through reuse, substitution or building. Use is distinct from obtaining. The three acts are conceptual distinctions, not absolutely separate chronological phases.",
+      "figure_key": "I erkennen. II haben. III brauchen. Vnderschiden handlungen.",
+      "gloss": "The Nix derivation builtin returns an attribute set and creates a stored derivation as a side effect of evaluation; realization makes requested outputs available if possible; use is a separate operation. Not every expression yields a derivation. Evaluation can itself cause realization (import-from-derivation) and other store effects in permitted contexts, so this is a conceptual distinction rather than an absolute chronological separation. Details deferred to Volume II.",
+      "sources": [
+        "N01",
+        "N02",
+        "N10",
+        "N11"
+      ],
+      "figure": "Three labeled conceptual stages with distinct artifacts; dashed note allowing interaction between evaluation and realization; no unconditional temporal separation.",
+      "review_status": "first-pass author comparison; historical review pending"
+    }
+  ]
+}
