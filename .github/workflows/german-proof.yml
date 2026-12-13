@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'editions/de/**'
+      - 'typesetting/incunable-de.typ'
       - 'volumes/v01/manuscript/de/**'
       - 'typesetting/plates/incunable/de/**'
       - 'scripts/check-incunable-text.py'
@@ -15,6 +16,7 @@ on:
   pull_request:
     paths:
       - 'editions/de/**'
+      - 'typesetting/incunable-de.typ'
       - 'volumes/v01/manuscript/de/**'
       - 'typesetting/plates/incunable/de/**'
       - 'scripts/check-incunable-text.py'
@@ -48,4 +50,11 @@ jobs:
         with:
           name: nixiana-v01-de-manuscript-proof
           path: result-de-manuscript/
+          if-no-files-found: error
+      - name: Build German continuous proof
+        run: nix build .#v01-de-incunable-proof --out-link result-de-incunable --no-write-lock-file -L
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: nixiana-v01-de-incunable-proof
+          path: result-de-incunable/
           if-no-files-found: error
