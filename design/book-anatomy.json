@@ -26,7 +26,7 @@
       "role": "Inside front board",
       "kind": "binding-surface",
       "required": true,
-      "status": "planned",
+      "status": "binding-sample-source-authored-render-pending",
       "side": "left",
       "note": "Quiet plain paper or restrained parchment-toned lining; no unsupported marbling."
     },
@@ -35,7 +35,7 @@
       "role": "Protective flyleaf",
       "kind": "binding-leaf",
       "required": true,
-      "status": "planned",
+      "status": "binding-sample-source-authored-render-pending",
       "side": "recto-verso",
       "note": "Both faces normally blank; part of binding not printed collation."
     },
@@ -116,7 +116,7 @@
       "role": "Rear flyleaf",
       "kind": "binding-leaf",
       "required": true,
-      "status": "planned",
+      "status": "binding-sample-source-authored-render-pending",
       "side": "recto-verso",
       "note": "Plain protective leaf; intentional blanks and parity recorded."
     },
@@ -125,7 +125,7 @@
       "role": "Inside rear board",
       "kind": "binding-surface",
       "required": true,
-      "status": "planned",
+      "status": "binding-sample-source-authored-render-pending",
       "side": "right",
       "note": "Match front lining."
     },
@@ -134,7 +134,7 @@
       "role": "Rear cover",
       "kind": "binding-surface",
       "required": true,
-      "status": "planned",
+      "status": "dependent-on-original-cover",
       "side": "outside-back",
       "note": "Coherent with original front cover and researched binding proxy; no invented provenance."
     }

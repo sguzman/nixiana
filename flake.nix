@@ -214,7 +214,17 @@
             python3 ${self}/scripts/check-incunable-text.py "$out/trace.json" "$out/extracted.txt"
             pdftoppm -r 144 -png "$out/nixiana-v01-en-printed-block-proof.pdf" "$out/pages/leaf"
           '';
-        in { v01-en-printed-block-proof = printedBlock; v01-en-closing-proof = closing; v01-en-opening-proof = opening; v01-en-incunable-volume-i = incunableVolume; v01-en-incunable-books-i-iii = incunableThree; v01-en-incunable-books-i-ii = incunableBooks; v01-en-incunable-book-i = incunableBookI; v01-en-incunable-proof = incunable; v01-en-proof = proof; en-proof = proof; v01-en-book-i = bookI; default = proof; });
+          binding = pkgs.runCommand "nixiana-v01-en-binding-proof" {
+            nativeBuildInputs = [ pkgs.typst pkgs.poppler-utils pkgs.python3 ];
+          } ''
+            mkdir -p "$out/pages"
+            typst compile --root ${self} --ignore-system-fonts --creation-timestamp 0 ${self}/editions/en/binding-proof.typ "$out/nixiana-v01-en-binding-proof.pdf"
+            cp ${self}/volumes/v01/binding/en.json "$out/roles.json"
+            python3 ${self}/scripts/check-binding-proof.py "$out/nixiana-v01-en-binding-proof.pdf" "$out/roles.json"
+            pdfinfo "$out/nixiana-v01-en-binding-proof.pdf" > "$out/pdfinfo.txt"
+            pdftoppm -r 144 -png "$out/nixiana-v01-en-binding-proof.pdf" "$out/pages/face"
+          '';
+        in { v01-en-binding-proof = binding; v01-en-printed-block-proof = printedBlock; v01-en-closing-proof = closing; v01-en-opening-proof = opening; v01-en-incunable-volume-i = incunableVolume; v01-en-incunable-books-i-iii = incunableThree; v01-en-incunable-books-i-ii = incunableBooks; v01-en-incunable-book-i = incunableBookI; v01-en-incunable-proof = incunable; v01-en-proof = proof; en-proof = proof; v01-en-book-i = bookI; default = proof; });
       checks = forSystems (pkgs: {
         v01-en-proof = self.packages.${pkgs.stdenv.hostPlatform.system}.v01-en-proof;
         v01-en-book-i = self.packages.${pkgs.stdenv.hostPlatform.system}.v01-en-book-i;

@@ -1,0 +1,59 @@
+{
+  "version": "0.1.0",
+  "status": "binding-lining-prototype",
+  "trim_mm": [
+    170,
+    235
+  ],
+  "palette": {
+    "paper": "#F7EBD2",
+    "lining": "#E9DCC0"
+  },
+  "faces": [
+    {
+      "id": "front-pastedown",
+      "kind": "inside-board",
+      "tone": "lining"
+    },
+    {
+      "id": "front-flyleaf-recto",
+      "kind": "protective-leaf",
+      "tone": "paper"
+    },
+    {
+      "id": "front-flyleaf-verso",
+      "kind": "protective-leaf",
+      "tone": "paper"
+    },
+    {
+      "id": "rear-flyleaf-recto",
+      "kind": "protective-leaf",
+      "tone": "paper"
+    },
+    {
+      "id": "rear-flyleaf-verso",
+      "kind": "protective-leaf",
+      "tone": "paper"
+    },
+    {
+      "id": "rear-pastedown",
+      "kind": "inside-board",
+      "tone": "lining"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "front-board",
+      "reason": "original cover unrecovered; no substitute authorized"
+    },
+    {
+      "id": "rear-board",
+      "reason": "design must harmonize with recovered front cover"
+    },
+    {
+      "id": "spine",
+      "reason": "cover design and actual stock/binding thickness unresolved"
+    }
+  ],
+  "notes": "Six standalone samples, not a continuous collation. Plain lining is a restrained editorial choice rather than a claim of exact historical material. No simulated aging, grain, stamps, modern labels, or printed ornaments."
+}

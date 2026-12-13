@@ -1,0 +1,5 @@
+# Binding surfaces — first proof
+
+Six standalone faces: front pastedown, front flyleaf recto/verso, rear flyleaf recto/verso, rear pastedown. Plain slightly darker lining and paper-colored flyleaves. Both are digital tone proxies, not simulated actual stock or claims about a specific historic binding. BA04–05 in book-anatomy.md are the prior source leads, not newly inspected here. No marbling, fake damage or printed decoration.
+
+The front and rear boards and spine are deliberately excluded: original front artwork remains unrecovered, rear treatment must harmonize with it, and spine dimensions require real stock and binding decisions. The samples are not imposition-ready or a continuous book. Final reading assembly inserts front three faces before the printed block and rear three after a complete final printed leaf; a separate physical parity manifest must track binding surfaces rather than treat them as numbered printed pages. The integrated printed-block proof is still queued (49042895451); do not assume its face count. Nix target .#v01-en-binding-proof, six-page count and blank-text check. Compilation and visual QA pending.
