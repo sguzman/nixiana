@@ -1,0 +1,122 @@
+{
+  "version": "0.1.0",
+  "status": "experimental first draft; self-reviewed semantic correspondence; historical review and render pending",
+  "source": {
+    "path": "volumes/v01/manuscript/en/book-i.json",
+    "blob_sha": "0364c13e89af4f203c86d8c7722bbe27c514b555",
+    "id": "V01-B01-P004"
+  },
+  "propositions": [
+    {
+      "id": "V01-B01-P004",
+      "seq": 4,
+      "book": 1,
+      "title": "Von der beschreibung vnd der statt der wercke",
+      "claim": "Die beschreibung eins wercks ist nit das werck das darauß gemacht wirt.",
+      "body": "In der beschreibung sein benent die ding die zur machung not sein, der werckmeister vnd die werck die gemacht werden sollen. So man die abschrift vnd die andern notigen ding hat, so mag der werckmeister nach der beschreibung das werck machen. So das gemacht werck in die statt der wercke aufgenommen wirt, so ist es von der beschreibung vnderschiden.\n\nAls man an der hernach folgenden pildnus sehen mag, so mag man die beschreibung vor der machung haben. Man mag auch ein werck das vorhin gemacht ist von einer andern statt der wercke bekommen, als im vierden buch angezeigt wirt.\n\nDoch folgt nit von not wegen auß einer beschreibung, das alle werck die darnach gemacht werden gleich sein.",
+      "gloss": "A derivation specifies an executable, system, declared inputs and expected outputs. A stored derivation and its output objects are distinct. Realization can use existing objects or substitution rather than execute the builder. A specification alone does not imply deterministic output.",
+      "back_gloss": "A work's specification is not the work produced from it. It names the needed things, builder and works to be produced. With the source copy and other needed things, the builder may make the work according to the specification. Once admitted into the store, the made work is distinct from its specification. One can possess the specification before building; an already-made work may also be obtained from another store, as Book IV explains. A single specification does not necessarily imply equal resulting works.",
+      "semantic_checks": [
+        {
+          "requirement": "specification distinct from realized output",
+          "result": "present in claim and first paragraph"
+        },
+        {
+          "requirement": "local build conditional on available inputs",
+          "result": "present; mag is modal, not guaranteed"
+        },
+        {
+          "requirement": "existing output can be obtained from another store",
+          "result": "present; detailed acceptance policy deferred to P026"
+        },
+        {
+          "requirement": "no determinism guarantee",
+          "result": "present in final paragraph"
+        },
+        {
+          "requirement": "executable/system/expected outputs",
+          "result": "canonical modern gloss preserved; historical text retains metaphor and does not separately enumerate system, same limitation as English"
+        }
+      ],
+      "figure": {
+        "kind": "build-flow",
+        "labels": [
+          "Abschrift",
+          "Beschreibung",
+          "Werckmeister",
+          "Gemacht werck",
+          "Statt der wercke"
+        ],
+        "nodes": [
+          [
+            "s",
+            "source"
+          ],
+          [
+            "d",
+            "derivation"
+          ],
+          [
+            "b",
+            "builder"
+          ],
+          [
+            "o",
+            "output"
+          ],
+          [
+            "store",
+            "store"
+          ]
+        ],
+        "edges": [
+          [
+            "s",
+            "d",
+            "declared input"
+          ],
+          [
+            "d",
+            "b",
+            "specifies local build"
+          ],
+          [
+            "b",
+            "o",
+            "produces"
+          ],
+          [
+            "o",
+            "store",
+            "registers output"
+          ]
+        ],
+        "note": "Local build branch only; caption states alternate availability routes. Store also holds derivation itself; show this using a dotted membership link, not a production arrow.",
+        "localization_status": "candidate labels only; no SVG modified"
+      },
+      "sources": [
+        "N01",
+        "N02",
+        "N03"
+      ],
+      "language_evidence": [
+        "DE03",
+        "DE04",
+        "DE05",
+        "DE06",
+        "DE13",
+        "DE15",
+        "DE16",
+        "DE20"
+      ],
+      "unresolved": [
+        "statt der wercke",
+        "abschrift",
+        "notigen ding",
+        "modal and inflection review",
+        "source-scan comparison",
+        "figure localization and render"
+      ]
+    }
+  ]
+}
