@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0",
-  "status": "experimental first draft; author self-reviewed semantic correspondence; historical review and render pending",
+  "version": "0.1.1",
+  "status": "revised provisional historical pilot; author semantic review DE08; new render pending",
   "source": {
     "path": "volumes/v01/manuscript/en/book-iii.json",
     "blob_sha": "9ec53e009805a547edea451dae13750fed3984fa",
@@ -12,14 +12,14 @@
       "seq": 21,
       "book": 3,
       "title": "Von dem lauff vnd der bestimmten abschrift",
-      "claim": "Ein nam der da bleibt mag ein abschrift bedeuten die sich endert.",
-      "body": "Es sey ein lauff, durch den man abschriften eins wercks zu mancherley zeiten bringt. Der nam des lauffs mag einer bleiben, wiewol die abschrift die man zum ersten mal dadurch bekommt vnderschiden ist von der die man darnach bekommt.\n\nSo aber die abschrift mit einem gewissen gemercke bestimmt wirt, so wirt nit ein yede newe abschrift desselben lauffs an ir statt aufgenommen. Das gemercke zeigt an welche abschrift man bekommen soll, so man sie finden vnd prüfen mag.\n\nDoch ist durch die bestimmung der abschrift allein nit gewiß, das alle werck die gemacht werden gleich sein. Man muß auch die andern notigen ding vnd die weisz der machung betrachten.",
+      "claim": "Ein nam der da bleibt mag zu mancherley zeiten vnderschiden abschriften bedeuten.",
+      "body": "Es sey ein lauff, durch den man abschriften eins wercks zu mancherley zeiten bringt. Der nam des lauffs mag einer bleiben, wiewol man bey der erneuerung des lauffs ein ander abschrift bekommen mag als vorhin.\n\nSo aber die abschrift mit einem gewissen gemercke bestimmt wirt, so wirt nit ein yede newe abschrift desselben lauffs an ir statt aufgenommen. Das gemercke zeigt an welche abschrift man bekommen soll, so man sie finden vnd prüfen mag.\n\nDoch ist durch die bestimmung der abschrift allein nit gewiß, das alle werck die gemacht werden gleich sein. Man muß auch die andern notigen ding vnd die weisz der machung betrachten.",
       "gloss": "Channel updates can select new expression snapshots while the channel's name stays unchanged; updating is an explicit operation, not continuous mutation of the local snapshot. Pinning a source identity selects a particular source, subject to availability and integrity checks. Flake lock files pin inputs; they do not guarantee deterministic output. A revision identifier and content hash are distinct, deferred to P022.",
-      "back_gloss": "A named course delivers copies of a work at different times; its name can stay the same although the copy obtained first differs from one obtained later. If a copy is fixed by a definite identifying mark, not every new copy from that course is received in its place. The mark specifies the copy to obtain if it can be found and checked. Fixing the copy alone does not assure equality of the works produced; other requirements and the manner of making matter.",
+      "back_gloss": "A stable name may denote different copies at different times. A named course supplies copies; when renewed, a different copy may be obtained. A definite identifying mark selects a particular copy, if it can be found and checked. Fixing the copy alone does not guarantee equal outputs; other requirements and the manner of making matter.",
       "semantic_checks": [
         {
           "requirement": "stable channel name, changing selected snapshot",
-          "result": "present; explicit update operation to be indicated in plate, canonical gloss retained"
+          "result": "explicit renewal operation in prose and key; no spontaneous mutation claim"
         },
         {
           "requirement": "pin selects identity subject to availability and verification",
@@ -75,7 +75,7 @@
           ]
         ],
         "note": "Two time columns and two rows; update between channel snapshots explicitly marked; lower row same A glyph both times. No output-equality implication.",
-        "localization_status": "candidate labels only; no SVG modified"
+        "localization_status": "compact German plate and native Typst key implemented; visual review DE07; full semantic figure certification pending"
       },
       "sources": [
         "N06",
@@ -98,8 +98,7 @@
       ],
       "unresolved": [
         "lauff and abschrift unattested candidates",
-        "prüfen and bestimmt historical sense/inflection",
-        "explicit update label"
+        "prüfen and bestimmt historical sense/inflection"
       ]
     }
   ]
