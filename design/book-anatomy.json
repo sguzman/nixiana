@@ -53,7 +53,7 @@
       "role": "Short-title leaf",
       "kind": "printed-leaf",
       "required": true,
-      "status": "1495-title-reconciliation-pending",
+      "status": "cover-aligned-editorial-candidate-render-pending",
       "side": "recto",
       "note": "Title and volume designation; spare incunable label-title, imprint primarily at end. Localized exact title only after recovery."
     },
@@ -134,7 +134,7 @@
       "role": "Rear cover",
       "kind": "binding-surface",
       "required": true,
-      "status": "ready-for-design-based-on-approved-1495-cover",
+      "status": "original-vector-candidate-render-pending",
       "side": "outside-back",
       "note": "Coherent with original front cover and researched binding proxy; no invented provenance."
     }

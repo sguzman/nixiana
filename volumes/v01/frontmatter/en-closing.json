@@ -1,7 +1,7 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "status": "editorial-prototype-not-historical-imprint",
-  "explicit": "Here endeth the first volume of the art of Nix.",
+  "explicit": "Here endeth the first volume of the Architecture of NixOS.",
   "colophon": [
     "In this present volume ben conteyned foure bokes of the first groundes of the art, with two and thirty proposicions and their figures.",
     "Thus ben the werkes and the maners of their makyng, havynge and kepyng shewed by ensamples, to the more clere understondyng of them that shal rede this boke."
@@ -11,5 +11,5 @@
   "roles": [
     "explicit-and-colophon"
   ],
-  "note": "No fictitious historical printer name or exact imprint before title and locale reconciliation. Device original, unregistered, not a historic printer mark. Draft wording pending language review."
+  "note": "Title reconciled with approved 1495 cover; exact historical imprint withheld from printed colophon pending locale-specific evidence. Noremberge MCCCCLXXXXV is the fictional cover designation, not a real printer attribution."
 }

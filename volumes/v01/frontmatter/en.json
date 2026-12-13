@@ -1,14 +1,14 @@
 {
-  "version": "0.1.0",
-  "status": "provisional-opening-proof-not-release-title",
-  "title": "Here begynneth the first volume of the art of Nix",
+  "version": "0.2.0",
+  "status": "1495-cover-aligned-editorial-candidate",
+  "title": "The Architecture of NixOS & His Hierarchicall Layers",
   "volume": "The first volume",
-  "scope": "Of the first groundes of the art",
+  "scope": "The first volume, of the first groundes of the art",
   "preface_heading": "Unto the reder",
   "preface": [
-    "In this present volume ben declared certaine first groundes of the art of Nix, to thende that ye may the better understonde the werkes and the maner of their makyng.",
+    "In this present volume ben declared certaine first groundes of the art of NixOS, to thende that ye may the better understonde the werkes and the maner of their makyng.",
     "First is shewed what difference is betwene the descripcion and the fruyt; afterward of thynges requysyte, of accorde, and of the kepyng of werkes. The figures ben ordeyned that ye may see the thynges here spoken of more clerely.",
-    "The markes and colours serve unto the declaration of the ensamples. Take not the figure for more than is declared by the wordes therof. Here ben set the rubrices of the foure bokes folowyng."
+    "The markes and colours serve unto the descripcion of the ensamples. Take not the figure for more than is declared by the wordes therof. Here ben set the rubrices of the foure bokes folowyng."
   ],
   "books": [
     "The first boke, of the first groundes",
@@ -23,5 +23,6 @@
     "preface-verso",
     "table-recto",
     "table-verso"
-  ]
+  ],
+  "cover_subtitle": "Wherein coloured figures and sygnes ben used in stede of code for the more ease of lerners"
 }

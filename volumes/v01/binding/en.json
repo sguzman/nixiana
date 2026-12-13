@@ -44,15 +44,15 @@
   "excluded": [
     {
       "id": "front-board",
-      "reason": "original cover unrecovered; no substitute authorized"
+      "reason": "Approved R-COVER-02 PNG verified locally; Git binary transfer pending"
     },
     {
       "id": "rear-board",
-      "reason": "design must harmonize with recovered front cover"
+      "reason": "Rear board authored as separate clean artwork candidate; not yet assembled"
     },
     {
       "id": "spine",
-      "reason": "cover design and actual stock/binding thickness unresolved"
+      "reason": "Physical stock and thickness unresolved"
     }
   ],
   "notes": "Six standalone samples, not a continuous collation. Plain lining is a restrained editorial choice rather than a claim of exact historical material. No simulated aging, grain, stamps, modern labels, or printed ornaments."
