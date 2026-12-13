@@ -6,15 +6,15 @@ builder	werckmeister	DE13	attested genitive stem; metaphor	builder executable no
 instrument	werckzewg	DE10	attested form; adapted sense	tools not equivalent to declared inputs	P026
 required input	ding das zur machung not ist	none	unverified editorial phrase	declared build input not realized reference	P004 P012 P026
 output	gemacht werck	DE03 DE05	unverified editorial combination	produced object distinct from description	P004 P026
-store	statt der wercke	none	unverified editorial phrase	store abstraction not necessarily physical directory; reconsider statt ambiguity	P004 P026
+store	statt der wercke	none	unverified editorial phrase	logical collection of available store objects; define at P002; not necessarily physical place	P004 P026
 source snapshot	abschrift	none	unverified candidate	particular source identity not moving channel	P004 P021
-channel	lauff	none	unverified candidate	named update route not automatic mutation	P021
+channel	lauff	none	unverified candidate	named source selection route; explicit renewal selects another snapshot, no spontaneous mutation	P021
 identity mark	gemercke	DE14	attested form; adapted sense	identifier not necessarily content hash	P021
 pinning	mit einem gewissen gemercke bestimmen	DE14 only	unverified editorial phrase	select identity subject to availability and verification	P021
 distinct	vnderschiden	DE16	attested form; inflection pending	distinct objects not just differently named	P004
 shared	gemainsam	DE17	attested form; adapted sense	one vertex reached by two paths not two objects	P012
 strict build antecedents	alle zur machung notigen ding	none	unverified editorial phrase	proper reachable set excludes root; not store closure	P012
-reference	gemercke im gemachten werck	DE14 DE03	unverified editorial phrase	realized object reference not build prerequisite; avoid collision with identity mark	P012 P026
+reference	zeichen im gemachten werck	none	unverified editorial phrase	recorded reference to another store object; distinct from identity gemercke and declared build requirement	P012 P026
 realization	bekommen des wercks	none	unverified editorial phrase	availability by reuse copy or build not execution alone	P004 P026
 substitution	von einer andern statt bringen	none	unverified editorial phrase	permitted and accepted copy; not automatic fallback	P026
 acceptance	prüfung und zulassung	none	modern gloss placeholder; historical form unresolved	policy and integrity checks not unconditional trust	P026
