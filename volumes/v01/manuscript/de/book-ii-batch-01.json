@@ -1,0 +1,62 @@
+{
+  "version": "0.1.0",
+  "source": {
+    "path": "volumes/v01/manuscript/en/book-ii.json",
+    "blob_sha": "45e3a39b48eb9d74c2c263e7a7fae410c8d5d57a"
+  },
+  "propositions": [
+    {
+      "id": "V01-B02-P009",
+      "seq": 9,
+      "book": 2,
+      "title": "Von den dingen die zur machung not sein",
+      "claim": "Zu einer machung mögen mancherley ding not sein.",
+      "body": "Es sey bestimmt, das A mit den wercken B vnd C gemacht werd. In der beschreibung von A sollen B vnd C als ding benent sein, die zu seiner machung not sein.\n\nDie linien der pildnus geen von A zu B vnd C, wann sie zeigen an was A bedarf, vnd nit die ordnung, in welcher der werckmeister sein arbeit vollbringt.\n\nSo B vnd C schon vorhanden sein, so ist es darumb allein, das A ir bedarf, nit not sie von newem zu machen.",
+      "back_gloss": "A is specified to be made with B and C. The arrows indicate requirements from A toward B and C, not the order of execution. Already available inputs do not require rebuilding merely because A requires them.",
+      "figure_key": "A bedarf B vnd C.",
+      "gloss": "A derivation declares input store objects and/or outputs of other derivations. Requires arrows point from dependent to prerequisite. Already available inputs need not be rebuilt. This abstract graph is not the graph of references of realized outputs.",
+      "sources": [
+        "N01",
+        "N02"
+      ],
+      "figure": "A requires B and C; labeled arrows from A to B and C.",
+      "review_status": "first-pass author comparison; historical review pending"
+    },
+    {
+      "id": "V01-B02-P010",
+      "seq": 10,
+      "book": 2,
+      "title": "Von der ordnung der machung",
+      "claim": "Wo eine machung des wercks einer andern machung bedarf, da muß das werck vorhanden sein, ee es dienen mag.",
+      "body": "Es bedarf A der wercke B vnd C, vnd weder B noch C bedarf des andern. So ir werck noch nit vorhanden sein, so mag B vor C oder C vor B gemacht werden; auch mögen beyde zu einer zeit gemacht werden, so das werckzewg genügt.\n\nAber A mag nit mit iren wercken gemacht werden, ee dieselben vorhanden sein. Die ordnung der notigen ding bestimmt die machung also, das nit ein yede ordnung möglich ist; doch bestimmt sie nit alweg allein eine ordnung.\n\nSo ein werck schon vorhanden ist, so bedarf der werckmeister es nit von newem zu machen.",
+      "back_gloss": "Independent prerequisites B and C may be made in either order or concurrently if resources suffice. A requires their outputs to be available before using them. Dependencies constrain execution but need not prescribe a unique order. Existing outputs need not be rebuilt.",
+      "figure_key": "Von der lincken zur rechten: zwo ordnungen der machung. B vnd C mögen auch zugleich gemacht werden.",
+      "gloss": "For the example finite DAG of build prerequisites, any topological order respecting prerequisites is valid at the abstract level. Parallel execution is possible when resources/configuration permit. Availability, substitution, and dynamic evaluation are not modeled by the graph.",
+      "sources": [
+        "N01",
+        "N02"
+      ],
+      "figure": "Two independent prerequisite nodes with two valid serial orders and an optional parallel arrangement; dependent after availability.",
+      "review_status": "first-pass author comparison; historical review pending"
+    },
+    {
+      "id": "V01-B02-P011",
+      "seq": 11,
+      "book": 2,
+      "title": "Von den gemainsamen notigen dingen",
+      "claim": "Ein werck mag zu mancherley machungen dienen.",
+      "body": "Es bedarf A des wercks D, vnd B bedarf auch desselben. So eben dasselb werck D in der statt der wercke vorhanden ist vnd beyden beschreibungen genügt, so mag es beyden dienen.\n\nDarumb allein, das zwo beschreibungen D benennen, ist es nit not zwo vnderschiden machungen von D zu bestimmen. Als man an der pildnus sehen mag, kommen die zwo linien zu einem vnd demselben gemercke.\n\nDoch sein zwey werck von gleichem namen darumb allein nit ein werck. Man muß achten ob es eben dasselb werck sey.",
+      "back_gloss": "A and B may share the very same valid D if sufficient for both specifications. Merely naming D twice does not require two executions. Equal names do not establish object identity.",
+      "figure_key": "D dient A vnd B.",
+      "gloss": "Two build specifications can share the same required object/output identity. Reuse requires the same relevant identity and validity, not merely equal display names. No assertion that different objects with equal content or repeated builds always deduplicate.",
+      "sources": [
+        "N01",
+        "N02",
+        "N03",
+        "N09"
+      ],
+      "figure": "A and B require the same D; D shown once; contrast equal display name versus identity.",
+      "review_status": "first-pass author comparison; historical review pending"
+    }
+  ]
+}
