@@ -1,0 +1,31 @@
+{
+  "id": "R-COVER-01",
+  "status": "recovered-user-supplied-image",
+  "source": {
+    "url": "https://x.com/cafkafk/status/2131739400627240979",
+    "account": "@cafkafk",
+    "attribution_basis": "User identified this post as source; authorship, generation method and redistribution license not independently established."
+  },
+  "image": {
+    "filename": "image(20261213-022430).png",
+    "sha256": "54344f3ff6208bc74d70525665b55638aee3e9e3a24313dabb7c320985fd147d",
+    "bytes": 2215701,
+    "width": 1023,
+    "height": 1365,
+    "repository_binary_status": "not committed; redistribution rights and binary transfer pending"
+  },
+  "transcription": {
+    "title": "The Architecture of NixOS & Its Hierarchical Layers",
+    "subtitle": "In which coloured diagrams and symbols are used instead of code for the greater ease of learners",
+    "volume": "Volume I.",
+    "method": "After the method of Oliver Byrne",
+    "method_continuation": "Author of the Coloured Euclid",
+    "imprint": "London / William Pickering · Chiswick Press / MDCCCXLVII",
+    "year": 1847
+  },
+  "interpretation": {
+    "cover": "Victorian-style dark navy cloth, gold ornamental rules and lettering, colored geometric Nix emblem; photographed/rendered object rather than flat print artwork.",
+    "historical_conflict": "1847 London fictional imprint conflicts with working 1495 Nuremberg frame and eight late-fifteenth-century language registers. Preserve existing work pending explicit editorial decision; no silent retargeting.",
+    "rights": "Attribution is not permission. Do not redistribute original artwork publicly until rights are established; no claim that Byrne, Pickering or Chiswick Press actually produced this NixOS book."
+  }
+}
