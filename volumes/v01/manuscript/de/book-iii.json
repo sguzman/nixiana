@@ -1,0 +1,222 @@
+{
+  "version": "0.1.0",
+  "status": "first-pass German Book III; historical and rendering review pending",
+  "source": {
+    "path": "volumes/v01/manuscript/en/book-iii.json",
+    "blob_sha": "9ec53e009805a547edea451dae13750fed3984fa"
+  },
+  "propositions": [
+    {
+      "id": "V01-B03-P017",
+      "seq": 17,
+      "book": 3,
+      "title": "Von den benenten dingen vnd den dingen darauß",
+      "claim": "Nit ein yedes ding das ein vermügen auff die machung hat wirt darumb in der beschreibung benent.",
+      "body": "Ein werckmeister hab ein beschreibung, darin A vnd B als notige ding benent sein. Doch setz das er auch ein maß C von außwendig nem, dessen in der beschreibung nit gedacht wirt.\n\nSo C sich endert, so mag auch das gemacht werck sich endern, wiewol A vnd B dieselben bleiben. Es ist nit genug die gleichheit der benenten ding zu zeigen, so ander ding auch ein vermügen auff die machung haben.\n\nDarumb sollen die ding, von welchen das gemacht werck abhengt, angezeigt werden, vnd man soll auch auff die ding außwendig acht haben.",
+      "back_gloss": "Declared inputs do not exhaust actual causal influences. If the maker can take an undeclared external measure C, variation in C may affect the output although A and B remain the same. The example is conditional.",
+      "figure_key": "A vnd B benent; C außwendig, so es zugelassen wirt.",
+      "gloss": "Declared inputs and actual causal influences differ. A build may depend on undeclared host state if accessible. Nix pure evaluation concerns evaluation inputs; build isolation is a separate control. This is a conceptual counterexample, not a claim that every Nix build can access arbitrary host files.",
+      "sources": [
+        "N01",
+        "N08"
+      ],
+      "figure": "A/B declared paths into maker enclosure; C outside with conditional dashed influence; no implication that sandbox always admits it.",
+      "review_status": "first-pass author comparison; historical review pending; enclosure and equality vocabulary provisional"
+    },
+    {
+      "id": "V01-B03-P018",
+      "seq": 18,
+      "book": 3,
+      "title": "Von der beschließung des werckmeisters",
+      "claim": "Durch die beschließung des werckmeisters mag man etlich außwendig ding seiner arbeit vorenthalten.",
+      "body": "Man bestimme ein stat, darinnen der werckmeister arbeiten soll, vnd geb im die ding die in seiner beschreibung benent sein. Die andern ding halte man im vor, außgenommen die so nach der ordnung der stat zugelassen sein.\n\nAlso mag man den werckmeister daran hindern, das er nit nach seinem gefallen von allen stetten ein maß nem. Doch mag die ordnung der beschließung mancherley sein, vnd die beschließung selber bestimmt nit ein yede handlung des werckmeisters.\n\nDarumb mögen durch die beschließung etlich ding vorenthalten werden, die sunst ein vermügen auff die machung hetten; doch ist darumb nit gewiß, das alle gemacht werck gleich werden.",
+      "back_gloss": "An enclosure can restrict the maker to admitted resources under its rules. Permissions may differ, and isolation does not determine every act or guarantee equal outputs.",
+      "figure_key": "A vnd B zugelassen; C vorenthalten; D so es erlaubt wirt.",
+      "gloss": "Nix sandboxing restricts access to the normal filesystem and other resources under configured rules. Linux and macOS differ; sandbox modes, explicitly allowed paths, and fixed-output derivation network exceptions matter. Sandboxing and pure evaluation are distinct. Isolation does not ensure deterministic output.",
+      "sources": [
+        "N08"
+      ],
+      "figure": "Maker in boundary, admitted A/B, excluded C, conditional permitted exception D; key states that permissions vary.",
+      "review_status": "first-pass author comparison; historical review pending; enclosure and equality vocabulary provisional"
+    },
+    {
+      "id": "V01-B03-P019",
+      "seq": 19,
+      "book": 3,
+      "title": "Von den dingen die sich in der machung endern",
+      "claim": "Wiewol die beschreibung vnd die benenten ding bleiben, mögen doch zwey gemacht werck vnderschiden sein.",
+      "body": "Es arbeiten zwen werckmeister nach einer beschreibung vnd mit gleichen notigen dingen. Setz das der erst die stund seiner arbeit in sein werck setz, vnd der ander desgleichen zu einer andern stund thu.\n\nSo die stunden vnderschiden sein vnd ir zeichen in den wercken bleiben, so werden die werck in disen zeichen vnderschiden sein. Desgleichen mag es von einer erwelung durchs loß kommen, so die vnderschiden erwölungen das werck endern mögen.\n\nAlso mag man sehen, das das gemacht werck sich endern mag, wiewol die beschreibung dieselb bleibt.",
+      "back_gloss": "The same specification and named requirements may produce differing objects when timestamps or choices by lot differ and affect retained output data. This is conditional, not a claim that variation is inevitable.",
+      "figure_key": "Ein beschreibung; zwo stunden, vnderschiden werck, so die zeichen bleiben.",
+      "gloss": "A timestamp or random choice that affects output bytes can make builds nondeterministic even with the same declared inputs. These are conditional examples: clocks may be fixed or inaccessible and randomness may be seeded. A differing timestamp or random choice must actually affect output for a difference. Nix supports repeat-build comparison; no experiment run here.",
+      "sources": [
+        "N08",
+        "N13"
+      ],
+      "figure": "Same A/B and prescription, two differing hour symbols, outputs with different marks; explicitly conditional.",
+      "review_status": "first-pass author comparison; historical review pending; enclosure and equality vocabulary provisional"
+    },
+    {
+      "id": "V01-B03-P020",
+      "seq": 20,
+      "book": 3,
+      "title": "Von der gleichheit zweyer gemachten wercke",
+      "claim": "Zwey gemacht werck mag man nach einem maß gleich nennen, das vor irer vergleichung bestimmt sey.",
+      "body": "Man bring zwey gemacht werck A vnd B zur prüfung. Zum ersten bestimme man was verglichen werden soll, es sey ir gantze substanz nach einerley rechnung, oder allein ein dienst den sie beyde verrichten.\n\nSo die gantze substanz also gerechnet gleich ist, so mag man sie nach disem maß gleich nennen. So aber allein ir dienst gleich ist, so folgt nit das auch ir gantze substanz gleich sey.\n\nDas maß sey in beyden prüfungen dasselb. Vnd man soll die gleichheit diser zweyer wercke nit für die gleichheit aller wercke halten, die hernach gemacht werden mögen.",
+      "back_gloss": "A declared measure distinguishes whole-object equality from agreement in a selected function. The same measure applies to both works; agreement in this comparison does not imply universal agreement of future outputs.",
+      "figure_key": "A vnd B nach einem maß M geprüft.",
+      "gloss": "Specify the comparison: exact serialized filesystem-object equality (including the modeled executable bit, directory names and symlink target strings, not arbitrary host metadata), versus functional equivalence under limited tests. They are not interchangeable. Matching repeated builds provides evidence under the tested conditions, not universal proof. Avoid equating path equality, hash equality and byte equality unconditionally.",
+      "sources": [
+        "N03",
+        "N13"
+      ],
+      "figure": "Two works compared with a declared common measure, equality or inequality result; not a universal theorem.",
+      "review_status": "first-pass author comparison; historical review pending; enclosure and equality vocabulary provisional"
+    },
+    {
+      "id": "V01-B03-P021",
+      "seq": 21,
+      "book": 3,
+      "title": "Von dem lauff vnd der bestimmten abschrift",
+      "claim": "Ein nam der da bleibt mag zu mancherley zeiten vnderschiden abschriften bedeuten.",
+      "body": "Es sey ein lauff, durch den man abschriften eins wercks zu mancherley zeiten bringt. Der nam des lauffs mag einer bleiben, wiewol man bey der erneuerung des lauffs ein ander abschrift bekommen mag als vorhin.\n\nSo aber die abschrift mit einem gewissen gemercke bestimmt wirt, so wirt nit ein yede newe abschrift desselben lauffs an ir statt aufgenommen. Das gemercke zeigt an welche abschrift man bekommen soll, so man sie finden vnd prüfen mag.\n\nDoch ist durch die bestimmung der abschrift allein nit gewiß, das alle werck die gemacht werden gleich sein. Man muß auch die andern notigen ding vnd die weisz der machung betrachten.",
+      "gloss": "Channel updates can select new expression snapshots while the channel's name stays unchanged; updating is an explicit operation, not continuous mutation of the local snapshot. Pinning a source identity selects a particular source, subject to availability and integrity checks. Flake lock files pin inputs; they do not guarantee deterministic output. A revision identifier and content hash are distinct, deferred to P022.",
+      "back_gloss": "A stable name may denote different copies at different times. A named course supplies copies; when renewed, a different copy may be obtained. A definite identifying mark selects a particular copy, if it can be found and checked. Fixing the copy alone does not guarantee equal outputs; other requirements and the manner of making matter.",
+      "semantic_checks": [
+        {
+          "requirement": "stable channel name, changing selected snapshot",
+          "result": "explicit renewal operation in prose and key; no spontaneous mutation claim"
+        },
+        {
+          "requirement": "pin selects identity subject to availability and verification",
+          "result": "present"
+        },
+        {
+          "requirement": "pin does not guarantee reproducible outputs",
+          "result": "present"
+        },
+        {
+          "requirement": "revision vs content hash",
+          "result": "not conflated; deferred as in English"
+        }
+      ],
+      "figure": {
+        "kind": "source-identity-time",
+        "labels": [
+          "Lauff",
+          "Erste zeit",
+          "Ander zeit",
+          "Abschrift A",
+          "Abschrift B",
+          "Bestimmt abschrift"
+        ],
+        "nodes": [
+          [
+            "t1",
+            "snapshot-a"
+          ],
+          [
+            "t2",
+            "snapshot-b"
+          ],
+          [
+            "p1",
+            "pinned-a"
+          ],
+          [
+            "p2",
+            "pinned-a"
+          ]
+        ],
+        "edges": [
+          [
+            "t1",
+            "t2",
+            "channel update"
+          ],
+          [
+            "p1",
+            "p2",
+            "same pinned identity"
+          ]
+        ],
+        "note": "Two time columns and two rows; update between channel snapshots explicitly marked; lower row same A glyph both times. No output-equality implication.",
+        "localization_status": "compact German plate and native Typst key implemented; visual review DE07; full semantic figure certification pending"
+      },
+      "sources": [
+        "N06",
+        "N07",
+        "N02"
+      ],
+      "language_evidence": [
+        "DE01",
+        "DE03",
+        "DE05",
+        "DE06",
+        "DE07",
+        "DE08",
+        "DE11",
+        "DE14",
+        "DE15",
+        "DE16",
+        "DE18",
+        "DE20"
+      ],
+      "unresolved": [
+        "lauff and abschrift unattested candidates",
+        "prüfen and bestimmt historical sense/inflection"
+      ],
+      "figure_key": "I bey erneuerung des lauffs: von A zu B. II bestimmt abschrift: A bleibt A."
+    },
+    {
+      "id": "V01-B03-P022",
+      "seq": 22,
+      "book": 3,
+      "title": "Von zweyerley gemercken einer abschrift",
+      "claim": "Das gemercke einer erneuerung im register vnd das gemercke das auß der abschrift gerechnet wirt sein zu vnderscheiden.",
+      "body": "Es sey ein abschrift A bestimmt durch ein gewiß gemercke im register irer machung. Bey disem gemercke mag man den bestimmten stand im register suchen. Vnd man rechne ein ander gemercke auß der substanz der abschrift nach einer bestimmten weisz.\n\nDas erst gemercke benennt den stand in seinem register; das ander dient zur prüfung der abschrift die man also bekommt. Die rechnung des einen ist nit von not wegen die rechnung des andern.\n\nSo die bekommene abschrift nit mit dem gemercke irer substanz gleich ist, so nem man sie nit für die also bestimmte abschrift. Doch ist allein durch das gemercke nit gewiß, das man die abschrift bekommen mag.",
+      "back_gloss": "The register mark selects a revision; a separately calculated mark of the substance checks the received copy. The calculations need not coincide. Reject a copy failing the expected content mark; the mark alone does not assure availability.",
+      "figure_key": "A abschrift; R gemercke im register; S auß der substanz gerechnet.",
+      "gloss": "For a Git flake input, rev identifies a repository commit; narHash is SHA-256 over NAR serialization of the fetched source tree. These are different hash domains; a Git commit hash is not itself a NAR hash. Other fetcher types may lack a revision. The lock identifies and checks expected content, subject to availability and the integrity of the expected digest. Not all source pinning mechanisms are flakes.",
+      "sources": [
+        "N14"
+      ],
+      "figure": "One source tree with two labeled marks: R from revision record, S from NAR content; distinct paths of reckoning.",
+      "review_status": "first-pass author comparison; historical review pending; register and comparison vocabulary provisional"
+    },
+    {
+      "id": "V01-B03-P023",
+      "seq": 23,
+      "book": 3,
+      "title": "Von der bestendigkeit einer beschreibung",
+      "claim": "Durch die bestimmung einer abschrift allein ist die gleichheit aller gemachten wercke nit gewiß.",
+      "body": "Es sey A ein abschrift durch ir gemercke bestimmt, vnd der werckmeister bedarf auch B vnd C. So B oder C vnder einem nam der mancherley abschriften bedeutet aufgenommen wirt, so mag sich B oder C endern, wiewol A bestimmt bleibt.\n\nVnd wiewol alle dise abschriften bleiben, so betrachte man auch das werckzewg, die weisz der machung vnd die ding außwendig die noch ein vermügen auff das gemacht werck haben mögen. Die bestimmung einer abschrift ist ein fürsorg vnder mancherley fürsorgen.\n\nDarumb soll man die gleichheit der benenten abschriften nit für die gleichheit der gemachten wercke halten, ee man die werck geprüft oder einen genügsamen grund darfür angezeigt hat.",
+      "back_gloss": "Fixing A does not fix other sources B and C. Even if all copies remain identical, tools, build method and accessible external influences may matter. Pinning is one precaution and does not prove output equality.",
+      "figure_key": "A bestimmt; B vnd C mögen sich endern; die gemachten werck mögen vnderschiden sein.",
+      "gloss": "Locking direct and transitive flake inputs constrains source identity, not all parameters: root source, platform, selected derivation, toolchain, accessible external state and nondeterministic processes can matter. A complete lock is not proof of reproducibility, and matching outputs require a specified comparison. Distinguish source availability from source identity.",
+      "sources": [
+        "N08",
+        "N14",
+        "N13"
+      ],
+      "figure": "Fixed A, variable B/C and maker; two possible outputs distinguished by marks; conditional branches.",
+      "review_status": "first-pass author comparison; historical review pending; register and comparison vocabulary provisional"
+    },
+    {
+      "id": "V01-B03-P024",
+      "seq": 24,
+      "book": 3,
+      "title": "Von der prüfung der gemachten wercke",
+      "claim": "Durch ein newe machung mag man die gleichheit eins wercks mit einem vorigen werck prüfen.",
+      "body": "Es sey A ein werck das nach einer gewissen beschreibung recht vorhanden ist. Man versuch ein ander machung nach derselben beschreibung vnd prüf das darauß gemacht werck B gegen A nach einem bestimmten maß.\n\nSo A vnd B nach disem maß vnderschiden sein, so hat man ein vnderscheid in disen zweyen machungen gefunden. So sie aber gleich sein, so hat man ir gleichheit in diser prüfung gefunden, vnd nit darumb die gleichheit aller machungen die hernach geschehen mögen.\n\nVnd so die ander machung mißlingt, so zeig man solch mißlingen sonderlich an, vnd nit als ein gleichheit oder vnderscheid zweyer wercke. Dise ding soll man in der prüfung vnderscheiden.",
+      "back_gloss": "Compare a new attempted build with an existing valid output under one declared measure. Difference, agreement and failure to complete are separate outcomes. Agreement in this examination is not universal determinism.",
+      "figure_key": "M das maß; gleichheit, vnderscheid, oder mißlingen der machung.",
+      "gloss": "Nix 2.31.6 documents spot-checking an already built derivation with --check, and an optional diff-hook invoked after a difference is detected. The check requires existing valid outputs. Match, mismatch and failure to complete are distinct outcomes; a finite set of successful checks cannot establish universal determinism. No runtime experiment performed for this proposition.",
+      "sources": [
+        "N13"
+      ],
+      "figure": "Two independently produced outputs compared under a declared measure; agreement, difference or absent second output distinguished.",
+      "review_status": "first-pass author comparison; historical review pending; register and comparison vocabulary provisional"
+    }
+  ]
+}
