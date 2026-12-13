@@ -1,0 +1,7 @@
+# German source audit 02 — 2026-12-13
+
+Read page 003 of the 1493 German Chronicle transcription (https://de.wikisource.org/wiki/Die_Schedelsche_Weltchronik_(deutsch):003); DE13–20 record contextual forms. The first portion precedes the explicit III recto heading; do not invent the exact face without checking the scan. The theological contexts are not technical Nix senses. A page image is identified at https://de.wikisource.org/wiki/Datei:Schedelsche_Weltchronik_d_003.jpg, but not inspected in this pass.
+
+Technical genre leads: https://fachtexte.kallimachos.de/Rechnung_auf_allen_Kaufmannschaften identifies the 1489 Leipzig Widmann arithmetic and links to the Stuttgart digitization; the 2000 Gärtner monograph search excerpt (https://www.jstor.org/stable/j.ctvbkk113) supplies two short form records DE21–22 as secondary quotation only. Leipzig is a nonregional comparator. The Library of Congress item https://www.loc.gov/item/49038907/ failed to open; no direct transcription of 1483 Wagner or 1489 Widmann claimed. DE02 therefore remains partial: exact primary technical prose and scan comparison remain needed. Do not claim imperative or conditional rules from these two words alone.
+
+New candidate werckmeister for a maker, gemercke for an indication, pildnus for a figure, gemainsam for shared, vnderschiden for distinct, darnach and alweg for discourse. Test sense and inflection before selecting terms. No full translation or specialist authentication.

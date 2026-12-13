@@ -1,0 +1,38 @@
+name: German historical typography
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'editions/de/**'
+      - 'research/languages/de/**'
+      - 'scripts/check-de-font.py'
+      - 'flake.nix'
+      - 'flake.lock'
+      - '.github/workflows/german-proof.yml'
+  pull_request:
+    paths:
+      - 'editions/de/**'
+      - 'research/languages/de/**'
+      - 'scripts/check-de-font.py'
+      - 'flake.nix'
+      - 'flake.lock'
+      - '.github/workflows/german-proof.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  german-font:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: cachix/install-nix-action@3dc140bfc76c49fbd4dd958429132e3746bcb086
+      - name: Build German font proof
+        run: nix build .#v01-de-font-proof --out-link result-de-font --no-write-lock-file -L
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: nixiana-v01-de-font-proof
+          path: result-de-font/
+          if-no-files-found: error

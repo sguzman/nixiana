@@ -240,7 +240,27 @@
             pdfinfo "$out/nixiana-v01-en-reading-proof.pdf" > "$out/pdfinfo.txt"
             pdftoppm -r 144 -png "$out/nixiana-v01-en-reading-proof.pdf" "$out/pages/face"
           '';
-        in { v01-en-reading-proof = reading; v01-en-binding-proof = binding; v01-en-printed-block-proof = printedBlock; v01-en-closing-proof = closing; v01-en-opening-proof = opening; v01-en-incunable-volume-i = incunableVolume; v01-en-incunable-books-i-iii = incunableThree; v01-en-incunable-books-i-ii = incunableBooks; v01-en-incunable-book-i = incunableBookI; v01-en-incunable-proof = incunable; v01-en-proof = proof; en-proof = proof; v01-en-book-i = bookI; default = proof; });
+          germanFont = pkgs.runCommand "nixiana-v01-de-font-proof" {
+            nativeBuildInputs = [ pkgs.typst pkgs.poppler-utils (pkgs.python3.withPackages (p: [ p.fonttools ])) ];
+          } ''
+            mkdir -p "$out/pages" "$TMPDIR/schwabacher"
+            font=$(find ${pkgs.texlive.pkgs.yfonts-otf.tex} -name yswab.otf -type f -print -quit)
+            test -n "$font"
+            cp "$font" "$TMPDIR/schwabacher/"
+            typst fonts --ignore-system-fonts --font-path "$TMPDIR/schwabacher" > "$out/fonts.txt"
+            family=$(grep -i 'swab' "$out/fonts.txt" | head -n 1)
+            test -n "$family"
+            printf '%s\n' "$family" > "$out/family.txt"
+            typst compile --root ${self} --ignore-system-fonts --font-path "$TMPDIR/schwabacher" --input "family=$family" --creation-timestamp 0 ${self}/editions/de/font-proof.typ "$out/nixiana-v01-de-font-proof.pdf"
+            pdfinfo "$out/nixiana-v01-de-font-proof.pdf" > "$out/pdfinfo.txt"
+            pdffonts "$out/nixiana-v01-de-font-proof.pdf" > "$out/pdffonts.txt"
+            grep -i swab "$out/pdffonts.txt"
+            test "$(awk '/^Pages:/ {print $2}' "$out/pdfinfo.txt")" = 1
+            pdftotext -raw "$out/nixiana-v01-de-font-proof.pdf" "$out/extracted.txt"
+            python3 ${self}/scripts/check-de-font.py "$font" ${self}/research/languages/de/glyph-specimen.json "$out/extracted.txt" "$out/glyph-report.json"
+            pdftoppm -r 144 -png "$out/nixiana-v01-de-font-proof.pdf" "$out/pages/leaf"
+          '';
+        in { v01-de-font-proof = germanFont; v01-en-reading-proof = reading; v01-en-binding-proof = binding; v01-en-printed-block-proof = printedBlock; v01-en-closing-proof = closing; v01-en-opening-proof = opening; v01-en-incunable-volume-i = incunableVolume; v01-en-incunable-books-i-iii = incunableThree; v01-en-incunable-books-i-ii = incunableBooks; v01-en-incunable-book-i = incunableBookI; v01-en-incunable-proof = incunable; v01-en-proof = proof; en-proof = proof; v01-en-book-i = bookI; default = proof; });
       checks = forSystems (pkgs: {
         v01-en-proof = self.packages.${pkgs.stdenv.hostPlatform.system}.v01-en-proof;
         v01-en-book-i = self.packages.${pkgs.stdenv.hostPlatform.system}.v01-en-book-i;
