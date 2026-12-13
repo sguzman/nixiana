@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0",
-  "status": "experimental first draft; self-reviewed semantic correspondence; historical review and render pending",
+  "version": "0.1.1",
+  "status": "revised provisional historical pilot; author semantic review DE08; new render pending",
   "source": {
     "path": "volumes/v01/manuscript/en/book-i.json",
     "blob_sha": "0364c13e89af4f203c86d8c7722bbe27c514b555",
@@ -92,7 +92,7 @@
           ]
         ],
         "note": "Local build branch only; caption states alternate availability routes. Store also holds derivation itself; show this using a dotted membership link, not a production arrow.",
-        "localization_status": "candidate labels only; no SVG modified"
+        "localization_status": "compact German plate and native Typst key implemented; visual review DE07; full semantic figure certification pending"
       },
       "sources": [
         "N01",
@@ -114,8 +114,7 @@
         "abschrift",
         "notigen ding",
         "modal and inflection review",
-        "source-scan comparison",
-        "figure localization and render"
+        "source-scan comparison"
       ]
     }
   ]
