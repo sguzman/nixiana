@@ -1,0 +1,144 @@
+{
+  "version": "0.1.0",
+  "status": "experimental first draft; author self-reviewed semantic correspondence; historical review and render pending",
+  "source": {
+    "path": "volumes/v01/manuscript/en/book-iv.json",
+    "blob_sha": "c5c913baa9108be8c2fd0643803d71d152d31553",
+    "id": "V01-B04-P026"
+  },
+  "propositions": [
+    {
+      "id": "V01-B04-P026",
+      "seq": 26,
+      "book": 4,
+      "title": "Von den gemachten wercken vnd dem nemen an ir statt",
+      "claim": "Ein werck das vorhin gemacht ist vnd nach der ordnung bekommen werden mag, das bedarf man nit von newem zu machen.",
+      "body": "Man such das gemacht werck das in einer beschreibung bestimmt ist in der statt der wercke. So es da ist vnd recht aufgenommen ist, so ist kein not es von newem zu machen.\n\nSo es aber nit da ist, vnd man es von einer andern zugelassen statt der wercke bekommen mag, so bring man es von dannen mit den wercken die nach seinen zeichen not sein. Es soll nach den regeln des zeugnuß vnd der prüfung aufgenommen werden.\n\nSo man kein solch werck bekommen mag, so mag der werckmeister nach der beschreibung das werck machen, so man die notigen ding vnd das werckzewg hat. Doch ist nit in allen fellen gewiß das einer der weg genüg. In der hernach folgenden pildnus geen dise weg zu der statt der wercke, vnd ein yeder der weg mag mißlingen.",
+      "gloss": "Reuse a valid available output. When permitted and enabled, obtain the needed object and its reference closure from a configured substituter subject to acceptance policy. When no substitute can be obtained, building is a possible route if a suitable derivation, inputs, builder and configuration are available; failures can prevent realization. A request for an unknown path with no substitute and no derivation cannot generally be built. Do not suggest every failed download automatically falls back; trust exceptions and fallback policy belong to later discussion.",
+      "back_gloss": "A work already made and obtainable according to the rules need not be made anew. Seek the expected work in the store; if present and properly admitted, no new build is needed. If absent but obtainable from another permitted store, bring it with the works needed according to its reference signs, subject to the rules of testimony and checking. If no such work is obtainable, the builder may build according to the specification if the requirements and tools are available. Neither route is assured in all cases; either can fail.",
+      "semantic_checks": [
+        {
+          "requirement": "valid local output reused",
+          "result": "first paragraph"
+        },
+        {
+          "requirement": "permitted substitute and reference closure",
+          "result": "second paragraph; transitive closure implicit as in English; modern gloss explicit"
+        },
+        {
+          "requirement": "acceptance policy",
+          "result": "second paragraph; no unconditional trust"
+        },
+        {
+          "requirement": "possible build when prerequisites available",
+          "result": "third paragraph; modal mag"
+        },
+        {
+          "requirement": "failure and no unconditional fallback",
+          "result": "explicit both routes may fail; scheduler policy preserved in gloss"
+        }
+      ],
+      "figure": {
+        "kind": "realization-routes",
+        "labels": [
+          "Gesucht werck",
+          "In der statt",
+          "Ander statt",
+          "Machung",
+          "Nit bekommen"
+        ],
+        "nodes": [
+          [
+            "r",
+            "request"
+          ],
+          [
+            "a",
+            "already-valid"
+          ],
+          [
+            "s",
+            "substitute"
+          ],
+          [
+            "b",
+            "local-build"
+          ],
+          [
+            "ok",
+            "available"
+          ],
+          [
+            "f",
+            "failure"
+          ]
+        ],
+        "edges": [
+          [
+            "r",
+            "a",
+            "valid"
+          ],
+          [
+            "a",
+            "ok",
+            "reuse"
+          ],
+          [
+            "r",
+            "s",
+            "absent; allowed substitute"
+          ],
+          [
+            "s",
+            "ok",
+            "accepted"
+          ],
+          [
+            "r",
+            "b",
+            "build route available"
+          ],
+          [
+            "b",
+            "ok",
+            "success"
+          ],
+          [
+            "r",
+            "f",
+            "neither route available"
+          ]
+        ],
+        "note": "Conceptual alternatives, not exhaustive scheduler flowchart. Failed copying/building can also fail; annotate that fact rather than imply all failures route to build.",
+        "localization_status": "candidate labels only; no SVG modified"
+      },
+      "sources": [
+        "N02",
+        "N03",
+        "N05",
+        "N08"
+      ],
+      "language_evidence": [
+        "DE01",
+        "DE03",
+        "DE05",
+        "DE06",
+        "DE07",
+        "DE08",
+        "DE11",
+        "DE14",
+        "DE15",
+        "DE16",
+        "DE18",
+        "DE20"
+      ],
+      "unresolved": [
+        "statt der wercke",
+        "zugelassen and zeugnuß historical register",
+        "reference term zeichen",
+        "localized route diagram and failure annotation"
+      ]
+    }
+  ]
+}
