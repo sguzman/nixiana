@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="120" viewBox="0 0 132 120">
+<!-- Geometry retained from English P012; German key is native Typst text, not baked into SVG. -->
+<rect x="56" y="7" width="20" height="20" fill="#D92F24" stroke="#211C16" stroke-width="1.5"/>
+<text x="46" y="16" font-family="Libertinus Serif, serif" font-size="12" text-anchor="middle" fill="#211C16">A</text>
+<path d="M56 27L38.62068965517241 43.55172413793103" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M35 47L40.3448275862069 45.36206896551724L36.89655172413793 41.741379310344826Z" fill="#211C16"/>
+<path d="M76 27L93.37931034482759 43.55172413793103" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M97 47L95.10344827586206 41.741379310344826L91.65517241379311 45.36206896551724Z" fill="#211C16"/>
+<rect x="25" y="47" width="20" height="20" fill="#F8C21D" stroke="#211C16" stroke-width="1.5"/>
+<rect x="87" y="47" width="20" height="20" fill="#F8C21D" stroke="#211C16" stroke-width="1.5"/>
+<text x="17" y="62" font-family="Libertinus Serif, serif" font-size="12" text-anchor="middle" fill="#211C16">B</text>
+<text x="116" y="62" font-family="Libertinus Serif, serif" font-size="12" text-anchor="middle" fill="#211C16">C</text>
+<path d="M35 67L52.62865317989334 86.30757253035937" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M56 90L54.47486691471366 84.62189912030604L50.782439445073024 87.99324594041269Z" fill="#211C16"/>
+<path d="M97 67L79.37134682010667 86.30757253035937" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M76 90L81.21756055492698 87.99324594041269L77.52513308528636 84.62189912030604Z" fill="#211C16"/>
+<rect x="56" y="90" width="20" height="20" fill="#F8C21D" stroke="#211C16" stroke-width="1.5"/>
+<text x="46" y="105" font-family="Libertinus Serif, serif" font-size="12" text-anchor="middle" fill="#211C16">D</text></svg>
