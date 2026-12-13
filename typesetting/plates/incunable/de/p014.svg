@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="98" viewBox="0 0 132 98">
+<!-- Language-neutral English geometry retained; German key in Book II manuscript. -->
+<rect x="5" y="5" width="88" height="87" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<rect x="13" y="14" width="23" height="21" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
+<text x="24" y="48" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">A</text>
+<rect x="62" y="14" width="23" height="21" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
+<text x="73" y="48" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">B</text>
+<rect x="62" y="62" width="23" height="21" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
+<text x="52" y="79" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">C</text>
+<path d="M36 24L57 24" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M62 24L57 21.5L57 26.5Z" fill="#211C16"/>
+<path d="M74 35L74 57" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M74 62L76.5 57L71.5 57Z" fill="#211C16"/>
+<path d="M36 35L58.847036874527674 63.11942999941867" fill="none" stroke="#211C16" stroke-width="1.5" stroke-dasharray="3 3"/><path d="M62 67L60.78732187481834 61.54294843668251L56.90675187423701 64.69591156215483Z" fill="#211C16"/>
+<rect x="102" y="34" width="22" height="21" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<text x="113" y="69" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">D</text></svg>
