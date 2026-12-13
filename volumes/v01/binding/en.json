@@ -44,11 +44,11 @@
   "excluded": [
     {
       "id": "front-board",
-      "reason": "Approved R-COVER-02 PNG verified locally; Git binary transfer pending"
+      "reason": "Separate front-board asset committed and included in reading proof"
     },
     {
       "id": "rear-board",
-      "reason": "Rear board authored as separate clean artwork candidate; not yet assembled"
+      "reason": "Separate rear-board SVG included in reading proof; aesthetic review pending"
     },
     {
       "id": "spine",

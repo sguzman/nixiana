@@ -17,7 +17,7 @@
       "role": "Original 1495 exterior cover design",
       "kind": "binding-surface",
       "required": true,
-      "status": "user-approved-generated-concept-binary-pending",
+      "status": "approved-binary-committed-ci-rendered",
       "side": "outside-front",
       "note": "R-COVER-02 approved; preserve visual identity; flat board and title reconciliation pending."
     },
@@ -53,7 +53,7 @@
       "role": "Short-title leaf",
       "kind": "printed-leaf",
       "required": true,
-      "status": "cover-aligned-editorial-candidate-render-pending",
+      "status": "cover-aligned-ci-rendered",
       "side": "recto",
       "note": "Title and volume designation; spare incunable label-title, imprint primarily at end. Localized exact title only after recovery."
     },
@@ -134,7 +134,7 @@
       "role": "Rear cover",
       "kind": "binding-surface",
       "required": true,
-      "status": "original-vector-candidate-render-pending",
+      "status": "ci-rendered-candidate-user-review-pending",
       "side": "outside-back",
       "note": "Coherent with original front cover and researched binding proxy; no invented provenance."
     }
@@ -167,7 +167,7 @@
     }
   ],
   "release_gate": {
-    "original_cover": "1495: approved original generated cover R-COVER-02; binary integration and production verification pending. 1847 source R-COVER-01 separately retained for parked campaign.",
+    "original_cover": "1495 approved binary committed and checksum verified in CI; reading proof rendered. 1847 reference remains separately attributed.",
     "requirements": [
       "all required components authored, rendered, checked and present in assembly manifest",
       "1495 title and scope reconciled with approved generated cover and canonical content",

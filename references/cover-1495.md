@@ -6,3 +6,6 @@ The generated PNG is available in the conversation as illuminated_nixos_codex_co
 
 ## Verified local source metadata
 PNG 1086 × 1448 RGB, 3,529,509 bytes, SHA-256 `84bed062e412279d61e704e5d1468ec0c2425798dc286f5a31e37824d1242e52`. Actual local bytes verified. Direct git transport failed DNS; no binary committed. Preserve exact source when transferring. Title leaf uses the cover wording, with scope clarification; the subtitle's stede spelling follows the house register, whereas the approved image says STED. No image lettering changed.
+
+## Import completed
+User imported exact approved PNG in fa5e0a07db49a0aaceb38977a5361f920aed01a9. Remote tree confirms 3,529,509 bytes and Git blob 655819c67dc85d84a4467b7c285e76234faff621. CI 49120380042 passed the SHA-256 gate and reading build. Earlier transfer blocker is resolved.
