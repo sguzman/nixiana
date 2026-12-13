@@ -1,0 +1,60 @@
+{
+  "version": "0.1.0",
+  "source": {
+    "path": "volumes/v01/manuscript/en/book-i.json",
+    "blob_sha": "0364c13e89af4f203c86d8c7722bbe27c514b555"
+  },
+  "propositions": [
+    {
+      "id": "V01-B01-P001",
+      "seq": 1,
+      "book": 1,
+      "title": "Von den wercken vnd iren beschreibungen",
+      "claim": "Die beschreibung eins wercks vnd die machung desselben sein zwey vnderschiden ding.",
+      "body": "Ein werckmeister hab ein beschreibung, darin die notigen ding vnd die weisz der machung angezeigt sein. Wiewol dise beschreibung geschrieben vnd behalten wirt, so ist darumb das werck noch nit gemacht.\n\nSihe A, das die beschreibung bedeutet, vnd B, das gemacht werck. Jenes bestimmt die machung; dises mag man bekommen, so die machung vollbracht ist. Doch ist allein durch das haben von A nit gewiß, das man B bekommen werd.",
+      "back_gloss": "The specification and execution are distinct. Having a written specification does not produce the work. A prescribes a build; B may become available after execution, but possession of A alone does not ensure B.",
+      "figure_key": "A beschreibung. B gemacht werck.",
+      "gloss": "A build specification can exist without successful execution or available outputs. The diagram illustrates the distinction, not a guarantee that a particular build succeeds.",
+      "sources": [
+        "N01",
+        "N02"
+      ],
+      "figure": "Separate prescription and output, with a conditional intervening process.",
+      "review_status": "first-pass author comparison; historical review pending"
+    },
+    {
+      "id": "V01-B01-P002",
+      "seq": 2,
+      "book": 1,
+      "title": "Von der statt der wercke vnd den wercken darinnen",
+      "claim": "Die statt der wercke helt die werck vnd die zeichen, durch welche sie auff ander werck weisen.",
+      "body": "Ein yedes werck hat sein aigen substanz vnd seine zeichen. Es sey A ein werck, darin ein zeichen auff B ist. So muß auch B in derselben statt der wercke vorhanden sein nach irer ordnung.\n\nBey der statt der wercke verstehe man nit allein den ort, da die ding liegen, sunder die werck die darinnen sein mit iren zeichen. Zwo solche stett mögen vnderschiden sein in der zal irer wercke.",
+      "back_gloss": "Each work has substance and references; if A references B, B must be available in the same valid store. The store means not merely a place but the works with their references; stores may differ in membership.",
+      "figure_key": "A vnd B in der statt; die linie bedeutet ein zeichen.",
+      "gloss": "A store object combines filesystem data with recorded references. A valid store is closed under these references; storage may be implemented differently from an ordinary local directory. Store membership can change. A reference need not be a build dependency.",
+      "sources": [
+        "N03"
+      ],
+      "figure": "A framed store enclosing A and B; arrow from A to B labeled token; separate data and reference marks.",
+      "review_status": "first-pass author comparison; historical review pending"
+    },
+    {
+      "id": "V01-B01-P003",
+      "seq": 3,
+      "book": 1,
+      "title": "Von dem gemercke eins wercks",
+      "claim": "Das gemercke, bey dem man ein werck erkennt, wirt nit in allen fellen allein auß der substanz des wercks genommen.",
+      "body": "Einem werck wirt ein gemercke mit einem namen zugeteilt. Bey dem gemercke vnd namen mag man das werck in seiner statt suchen.\n\nNach einer weisz wirt das gemercke nach der beschreibung der machung gerechnet; nach einer andern weisz geet auch die substanz des wercks in die rechnung ein. Doch muß man auch auff die andern bedingung der statt acht haben.\n\nDarumb soll niemant ein yedes gemercke für ein rechnung allein auß der substanz halten.",
+      "back_gloss": "A mark and name permit a work to be sought. One method computes the mark from the specification; another incorporates substance. Other store conditions matter; not every mark is calculated from substance alone.",
+      "figure_key": "I A beschreibung, M gemercke. II B substanz, N gemercke. Auch ander bedingung.",
+      "gloss": "Store paths are opaque identifiers with a digest and readable name; addressing rules differ. Ordinary input-addressed derivation output paths derive from build specification rather than output bytes, while content-addressed methods incorporate content information; store directory and other metadata can matter. This introductory contrast is not a formula for computing digests.",
+      "sources": [
+        "N01",
+        "N03",
+        "N09"
+      ],
+      "figure": "Two contrasted addressing routes; no claim that a content hash alone is the complete store path.",
+      "review_status": "first-pass author comparison; historical review pending"
+    }
+  ]
+}
