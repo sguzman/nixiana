@@ -1,0 +1,81 @@
+{
+  "version": "0.1.0",
+  "source": {
+    "path": "volumes/v01/manuscript/en/book-iv.json",
+    "blob_sha": "c5c913baa9108be8c2fd0643803d71d152d31553"
+  },
+  "propositions": [
+    {
+      "id": "V01-B04-P029",
+      "seq": 29,
+      "book": 4,
+      "title": "Von dem hinweg nemen der vnbehaltenen wercke",
+      "claim": "Was nach der ordnung der behaltung nit behalten wirt, das mag auß der statt hinweg genommen werden.",
+      "body": "Es sey A durch ein zeichen der behaltung behalten, vnd hab ein zeichen auff B. D sey ein ander werck, zu welchem in disem exempel kein weg von einem zeichen der behaltung geet.\n\nSo die ordnung keinen andern grund der behaltung von D bestimmt, so mag D hinweg genommen werden, dieweil A vnd B bleiben. Das hinweg nemen von D ist nit ein enderung der substanz von A oder B.\n\nDoch mag ein werck das einem menschen vnbehalten dunckt durch ein zeichen behalten sein, dessen er nit gedacht hat. Darumb muß die rechnung nach der gantzen ordnung der statt geschehen.",
+      "back_gloss": "D may be removed if no retention root reaches it and no other retention rule applies. A and B remain unchanged. Apparent unreachability is insufficient without accounting for all applicable rules.",
+      "figure_key": "I vor dem hinweg nemen. II darnach, so D vnbehalten ist.",
+      "gloss": "Normal garbage collection can remove unreachable store objects, subject to all live roots, temporary roots, and retention policy. Unreachable does not imply immediate deletion. The example abstracts over special keep-outputs/keep-derivations settings. No destructive commands provided.",
+      "sources": [
+        "N03",
+        "N15"
+      ],
+      "figure": "Before and after: rooted A→B retained, unrooted D absent after collection.",
+      "review_status": "first-pass author comparison; historical review pending"
+    },
+    {
+      "id": "V01-B04-P030",
+      "seq": 30,
+      "book": 4,
+      "title": "Von den vorigen ordnungen die da bleiben",
+      "claim": "Durch die behaltung mancherley voriger ordnungen mögen mancherley vorige werck behalten werden.",
+      "body": "Es bestimme ein vorige ordnung A zu einem dienst, vnd ein hernach folgende ordnung bestimme B. A vnd B haben ein yedes ein zeichen auff C. So die zeichen der behaltung die zu einer yeden ordnung gehören bleiben, so mögen A vnd B vnd ir gemainsam werck C behalten werden.\n\nDas bestimmen von B zum gegenwertigen dienst erfordert nit von im selber, das A hinweg genommen werd. Doch muß die vorige ordnung in solcher weisz behalten werden als die regeln der behaltung zulassen.\n\nEs genügt zur behaltung eins wercks nit, das ein mensch allein des alten namens gedenckt.",
+      "back_gloss": "Retained roots for former and current configurations can preserve A, B and their shared C. Selecting B does not itself remove A; remembering an old name is not a retention root.",
+      "figure_key": "I vorige ordnung. II gegenwertige ordnung. C gemain.",
+      "gloss": "Nix profile generations can retain references to earlier store outputs; retained generations may function as roots. The current generation and historical generations are distinct from the underlying store objects. Removing a generation can make objects eligible for collection if no other root retains them. NixOS-specific system administration deferred to Volume IV.",
+      "sources": [
+        "N15",
+        "N16"
+      ],
+      "figure": "Former and current generation roots point to A and B, both reference C; roots distinct from store references.",
+      "review_status": "first-pass author comparison; historical review pending"
+    },
+    {
+      "id": "V01-B04-P031",
+      "seq": 31,
+      "book": 4,
+      "title": "Von dem widerkeren zu einem vorigen werck",
+      "claim": "Ein vorig werck das recht behalten ist mag on newe machung wider dienen.",
+      "body": "Es hab A vorhin zu einem dienst gedient, vnd B dien yetz darzu. So A vnd die werck in seinem vmbkreiß noch recht vorhanden sein, vnd die ordnung des diensts die vorige bestimmung zuläßt, so mag A wider dienen.\n\nSo A hinweg genommen ist, so mag man es von newem suchen auff den wegen die vorhin angezeigt sein. Doch ist nit gewiß das man ein abschrift desselben bekommen mag, noch das ein ander machung eben dasselb werck geb.\n\nAuch werden durch das widerkeren zu A allein nit alle andern ding widerbracht die außwendig der statt geendert worden sein.",
+      "back_gloss": "A retained former work and its closure may be reused if activation rules allow. If removed, recovery is uncertain. Returning to A does not restore every changed external state.",
+      "figure_key": "R bestimmung; A vorhin; B yetz; widerbringen nit gewiß.",
+      "gloss": "A profile rollback can select an earlier retained generation without rebuilding its preserved closure. If the generation or objects are gone, recovery depends on available references, substitutes or reproducible builds. Selecting an earlier generation does not restore arbitrary mutable state, databases, or user files.",
+      "sources": [
+        "N02",
+        "N15",
+        "N16"
+      ],
+      "figure": "Present and former selector positions; retained A available; separate conditional recovery route if missing.",
+      "review_status": "first-pass author comparison; historical review pending"
+    },
+    {
+      "id": "V01-B04-P032",
+      "seq": 32,
+      "book": 4,
+      "title": "Von der gantzen kunst in kürtz",
+      "claim": "In diser kunst soll man die beschreibung, die machung, das haben vnd die behaltung eins wercks vnderscheiden.",
+      "body": "Zum ersten betrachte man die beschreibung vnd die notigen ding. Darnach betrachte man wie das gemacht werck bekommen werden mag, es werd in der statt gefunden, von einer andern statt auff einem zugelassenen weg gebracht, oder von einem werckmeister mit genügsamem werckzewg gemacht.\n\nSo man das werck hat, so betrachte man seine zeichen vnd seinen vmbkreiß. Durch die zeichen der behaltung mögen etlich werck bleiben, vnd ander mögen nach der ordnung hinweg genommen werden. Die behaltenen werck mögen zu mancherley diensten vnd zeiten dienen.\n\nIn allen disen dingen prüf man die gleichheit der gemachten wercke nach dem bestimmten maß. Weder das bleiben eins namens, noch die bestimmung einer abschrift, noch die aufnemung eins wercks ist allein ein gewißheit aller begerten gleichheit.\n\nAlso endet sich dis buch von den ersten gründen der kunst; die besondern weisen des schreibens, der machung vnd der ordnung sollen an iren stetten angezeigt werden.",
+      "back_gloss": "Distinguish specification, execution, availability and retention. Consider dependencies, admitted acquisition routes, reference closure and roots, and compare outputs by a declared measure. Neither stable names, pinning nor acceptance guarantees all desired equivalence. This concludes the introductory volume.",
+      "figure_key": "I B bedarf A vnd C. II G vorhanden, gemacht oder gebracht. III R behaltung; G weist zu H vnd I. IV G, H, I bleiben; M mag hinweg. V G vnd G′ nach N geprüft. Dise sein vnderschiden betrachtungen, nit ein gewisse ordnung aller handlungen.",
+      "gloss": "Synthesis of distinct specification, realization, reference closure, retention, selection and reproducibility concepts. Closing formula is a provisional editorial choice. No new guarantee or scheduler sequence asserted. Later volumes remain parked.",
+      "sources": [
+        "N01",
+        "N02",
+        "N03",
+        "N08",
+        "N15"
+      ],
+      "figure": "Synoptic full-page plate: specification and possible realization routes, store-reference closure, roots, preservation/collection, reuse and comparison; no unconditional route.",
+      "review_status": "first-pass author comparison; historical review pending"
+    }
+  ]
+}
