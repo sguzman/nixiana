@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="105" viewBox="0 0 132 105">
+<!-- Language-neutral English geometry retained; German key in Book I manuscript. -->
+<rect x="7" y="5" width="118" height="94" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<rect x="22" y="17" width="25" height="23" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
+<rect x="85" y="17" width="25" height="23" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
+<text x="12" y="32" font-family="Libertinus Serif, serif" font-size="12" text-anchor="middle" fill="#211C16">C</text>
+<text x="119" y="32" font-family="Libertinus Serif, serif" font-size="12" text-anchor="middle" fill="#211C16">D</text>
+<path d="M34 40L34 57" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M34 62L36.5 57L31.5 57Z" fill="#211C16"/>
+<path d="M97 40L97 57" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M97 62L99.5 57L94.5 57Z" fill="#211C16"/>
+<rect x="22" y="62" width="25" height="23" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
+<rect x="85" y="62" width="25" height="23" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
+<path d="M25 79L44 79" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<path d="M88 76L107 76" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<path d="M88 81L107 81" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<text x="12" y="77" font-family="Libertinus Serif, serif" font-size="12" text-anchor="middle" fill="#211C16">A</text>
+<text x="119" y="77" font-family="Libertinus Serif, serif" font-size="12" text-anchor="middle" fill="#211C16">B</text></svg>
