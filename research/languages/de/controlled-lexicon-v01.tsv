@@ -1,0 +1,24 @@
+concept	candidate German	form evidence	status	semantic guard	pilot
+derivation	beschreibung	DE04	attested form; invented technical sense	stored specification not output or recipe execution	P004 P026
+build process	machung	DE05	attested form; invented technical sense	local execution only not all realization	P004 P012 P026
+work or store object	werck	DE03	attested form; invented technical sense	context must distinguish derivation and output	P004 P012 P026
+builder	werckmeister	DE13	attested genitive stem; metaphor	builder executable not necessarily human	P004 P026
+instrument	werckzewg	DE10	attested form; adapted sense	tools not equivalent to declared inputs	P026
+required input	ding das zur machung not ist	none	unverified editorial phrase	declared build input not realized reference	P004 P012 P026
+output	gemacht werck	DE03 DE05	unverified editorial combination	produced object distinct from description	P004 P026
+store	statt der wercke	none	unverified editorial phrase	store abstraction not necessarily physical directory; reconsider statt ambiguity	P004 P026
+source snapshot	abschrift	none	unverified candidate	particular source identity not moving channel	P004 P021
+channel	lauff	none	unverified candidate	named update route not automatic mutation	P021
+identity mark	gemercke	DE14	attested form; adapted sense	identifier not necessarily content hash	P021
+pinning	mit einem gewissen gemercke bestimmen	DE14 only	unverified editorial phrase	select identity subject to availability and verification	P021
+distinct	vnderschiden	DE16	attested form; inflection pending	distinct objects not just differently named	P004
+shared	gemainsam	DE17	attested form; adapted sense	one vertex reached by two paths not two objects	P012
+strict build antecedents	alle zur machung notigen ding	none	unverified editorial phrase	proper reachable set excludes root; not store closure	P012
+reference	gemercke im gemachten werck	DE14 DE03	unverified editorial phrase	realized object reference not build prerequisite; avoid collision with identity mark	P012 P026
+realization	bekommen des wercks	none	unverified editorial phrase	availability by reuse copy or build not execution alone	P004 P026
+substitution	von einer andern statt bringen	none	unverified editorial phrase	permitted and accepted copy; not automatic fallback	P026
+acceptance	prüfung und zulassung	none	modern gloss placeholder; historical form unresolved	policy and integrity checks not unconditional trust	P026
+agreement	vbereinstimmung	none	modern gloss placeholder; historical form unresolved	output equality not assured by pinning or derivation	P004 P021
+figure	pildnus	DE15	attested form; adapted sense	diagram not literal likeness	all
+order	ordnung	DE11	attested form; adapted sense	relation not necessarily chronological order	P012
+rule	Regel	DE22	secondary quotation; nonregional	conditional rule not guarantee	P026
