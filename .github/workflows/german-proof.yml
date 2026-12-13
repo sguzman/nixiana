@@ -65,3 +65,10 @@ jobs:
           name: nixiana-v01-de-incunable-book-i
           path: result-de-book-i/
           if-no-files-found: error
+      - name: Build German Books I–II continuous proof
+        run: nix build .#v01-de-incunable-books-i-ii --out-link result-de-books-i-ii --no-write-lock-file -L
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: nixiana-v01-de-incunable-books-i-ii
+          path: result-de-books-i-ii/
+          if-no-files-found: error
