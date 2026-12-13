@@ -72,3 +72,10 @@ jobs:
           name: nixiana-v01-de-incunable-books-i-ii
           path: result-de-books-i-ii/
           if-no-files-found: error
+      - name: Build complete German Volume I
+        run: nix build .#v01-de-incunable-volume-i --out-link result-de-volume-i --no-write-lock-file -L
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: nixiana-v01-de-incunable-volume-i
+          path: result-de-volume-i/
+          if-no-files-found: error
