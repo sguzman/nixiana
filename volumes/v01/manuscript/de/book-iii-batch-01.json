@@ -1,0 +1,76 @@
+{
+  "version": "0.1.0",
+  "source": {
+    "path": "volumes/v01/manuscript/en/book-iii.json",
+    "blob_sha": "9ec53e009805a547edea451dae13750fed3984fa"
+  },
+  "propositions": [
+    {
+      "id": "V01-B03-P017",
+      "seq": 17,
+      "book": 3,
+      "title": "Von den benenten dingen vnd den dingen darauß",
+      "claim": "Nit ein yedes ding das ein vermügen auff die machung hat wirt darumb in der beschreibung benent.",
+      "body": "Ein werckmeister hab ein beschreibung, darin A vnd B als notige ding benent sein. Doch setz das er auch ein maß C von außwendig nem, dessen in der beschreibung nit gedacht wirt.\n\nSo C sich endert, so mag auch das gemacht werck sich endern, wiewol A vnd B dieselben bleiben. Es ist nit genug die gleichheit der benenten ding zu zeigen, so ander ding auch ein vermügen auff die machung haben.\n\nDarumb sollen die ding, von welchen das gemacht werck abhengt, angezeigt werden, vnd man soll auch auff die ding außwendig acht haben.",
+      "back_gloss": "Declared inputs do not exhaust actual causal influences. If the maker can take an undeclared external measure C, variation in C may affect the output although A and B remain the same. The example is conditional.",
+      "figure_key": "A vnd B benent; C außwendig, so es zugelassen wirt.",
+      "gloss": "Declared inputs and actual causal influences differ. A build may depend on undeclared host state if accessible. Nix pure evaluation concerns evaluation inputs; build isolation is a separate control. This is a conceptual counterexample, not a claim that every Nix build can access arbitrary host files.",
+      "sources": [
+        "N01",
+        "N08"
+      ],
+      "figure": "A/B declared paths into maker enclosure; C outside with conditional dashed influence; no implication that sandbox always admits it.",
+      "review_status": "first-pass author comparison; historical review pending; enclosure and equality vocabulary provisional"
+    },
+    {
+      "id": "V01-B03-P018",
+      "seq": 18,
+      "book": 3,
+      "title": "Von der beschließung des werckmeisters",
+      "claim": "Durch die beschließung des werckmeisters mag man etlich außwendig ding seiner arbeit vorenthalten.",
+      "body": "Man bestimme ein stat, darinnen der werckmeister arbeiten soll, vnd geb im die ding die in seiner beschreibung benent sein. Die andern ding halte man im vor, außgenommen die so nach der ordnung der stat zugelassen sein.\n\nAlso mag man den werckmeister daran hindern, das er nit nach seinem gefallen von allen stetten ein maß nem. Doch mag die ordnung der beschließung mancherley sein, vnd die beschließung selber bestimmt nit ein yede handlung des werckmeisters.\n\nDarumb mögen durch die beschließung etlich ding vorenthalten werden, die sunst ein vermügen auff die machung hetten; doch ist darumb nit gewiß, das alle gemacht werck gleich werden.",
+      "back_gloss": "An enclosure can restrict the maker to admitted resources under its rules. Permissions may differ, and isolation does not determine every act or guarantee equal outputs.",
+      "figure_key": "A vnd B zugelassen; C vorenthalten; D so es erlaubt wirt.",
+      "gloss": "Nix sandboxing restricts access to the normal filesystem and other resources under configured rules. Linux and macOS differ; sandbox modes, explicitly allowed paths, and fixed-output derivation network exceptions matter. Sandboxing and pure evaluation are distinct. Isolation does not ensure deterministic output.",
+      "sources": [
+        "N08"
+      ],
+      "figure": "Maker in boundary, admitted A/B, excluded C, conditional permitted exception D; key states that permissions vary.",
+      "review_status": "first-pass author comparison; historical review pending; enclosure and equality vocabulary provisional"
+    },
+    {
+      "id": "V01-B03-P019",
+      "seq": 19,
+      "book": 3,
+      "title": "Von den dingen die sich in der machung endern",
+      "claim": "Wiewol die beschreibung vnd die benenten ding bleiben, mögen doch zwey gemacht werck vnderschiden sein.",
+      "body": "Es arbeiten zwen werckmeister nach einer beschreibung vnd mit gleichen notigen dingen. Setz das der erst die stund seiner arbeit in sein werck setz, vnd der ander desgleichen zu einer andern stund thu.\n\nSo die stunden vnderschiden sein vnd ir zeichen in den wercken bleiben, so werden die werck in disen zeichen vnderschiden sein. Desgleichen mag es von einer erwelung durchs loß kommen, so die vnderschiden erwölungen das werck endern mögen.\n\nAlso mag man sehen, das das gemacht werck sich endern mag, wiewol die beschreibung dieselb bleibt.",
+      "back_gloss": "The same specification and named requirements may produce differing objects when timestamps or choices by lot differ and affect retained output data. This is conditional, not a claim that variation is inevitable.",
+      "figure_key": "Ein beschreibung; zwo stunden, vnderschiden werck, so die zeichen bleiben.",
+      "gloss": "A timestamp or random choice that affects output bytes can make builds nondeterministic even with the same declared inputs. These are conditional examples: clocks may be fixed or inaccessible and randomness may be seeded. A differing timestamp or random choice must actually affect output for a difference. Nix supports repeat-build comparison; no experiment run here.",
+      "sources": [
+        "N08",
+        "N13"
+      ],
+      "figure": "Same A/B and prescription, two differing hour symbols, outputs with different marks; explicitly conditional.",
+      "review_status": "first-pass author comparison; historical review pending; enclosure and equality vocabulary provisional"
+    },
+    {
+      "id": "V01-B03-P020",
+      "seq": 20,
+      "book": 3,
+      "title": "Von der gleichheit zweyer gemachten wercke",
+      "claim": "Zwey gemacht werck mag man nach einem maß gleich nennen, das vor irer vergleichung bestimmt sey.",
+      "body": "Man bring zwey gemacht werck A vnd B zur prüfung. Zum ersten bestimme man was verglichen werden soll, es sey ir gantze substanz nach einerley rechnung, oder allein ein dienst den sie beyde verrichten.\n\nSo die gantze substanz also gerechnet gleich ist, so mag man sie nach disem maß gleich nennen. So aber allein ir dienst gleich ist, so folgt nit das auch ir gantze substanz gleich sey.\n\nDas maß sey in beyden prüfungen dasselb. Vnd man soll die gleichheit diser zweyer wercke nit für die gleichheit aller wercke halten, die hernach gemacht werden mögen.",
+      "back_gloss": "A declared measure distinguishes whole-object equality from agreement in a selected function. The same measure applies to both works; agreement in this comparison does not imply universal agreement of future outputs.",
+      "figure_key": "A vnd B nach einem maß M geprüft.",
+      "gloss": "Specify the comparison: exact serialized filesystem-object equality (including the modeled executable bit, directory names and symlink target strings, not arbitrary host metadata), versus functional equivalence under limited tests. They are not interchangeable. Matching repeated builds provides evidence under the tested conditions, not universal proof. Avoid equating path equality, hash equality and byte equality unconditionally.",
+      "sources": [
+        "N03",
+        "N13"
+      ],
+      "figure": "Two works compared with a declared common measure, equality or inequality result; not a universal theorem.",
+      "review_status": "first-pass author comparison; historical review pending; enclosure and equality vocabulary provisional"
+    }
+  ]
+}
