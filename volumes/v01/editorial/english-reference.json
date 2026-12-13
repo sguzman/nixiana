@@ -1,0 +1,39 @@
+{
+  "era": 1495,
+  "volume": "V01",
+  "status": "user-approved-visual-reference; compact reading build verified by CI; not final scholarly release",
+  "source_commit": "d3063bc48fe7f419d0a357fe6ec21361ef485c2b",
+  "user_review": "Overall looks really good; reduce blank pages.",
+  "historical_ci": 49124079981,
+  "regression_ci": 49124079966,
+  "reading_artifact": {
+    "id": 16680765069,
+    "zip_sha256": "89ff29e9f78f49b585507b367239687d785cc42394d2649458e9b1dca8c93596",
+    "expected_pages": 22,
+    "independent_latest_artifact_inspection": false
+  },
+  "shared": {
+    "propositions": 32,
+    "stable_ids": true,
+    "compact_default": true,
+    "complete_printed_leaves": true,
+    "cover_asset": "typesetting/covers/1495/en/front-approved.png"
+  },
+  "locale_specific": [
+    "register",
+    "lexicon",
+    "typeface",
+    "glyphs",
+    "line breaking",
+    "figure lettering",
+    "title/colophon",
+    "cover wording",
+    "page count"
+  ],
+  "limitations": [
+    "Technical documentary audit is not runtime validation",
+    "No historical specialist authentication",
+    "Do not equate Missaali with German Schwabacher",
+    "Do not force other editions to 22 pages"
+  ]
+}

@@ -5,13 +5,13 @@
 id = "en"
 region = "London / Westminster"
 register = "Late Middle English / transitional early printed English"
-status = "prototype"
+status = "approved-compact-visual-reference"
 
 [[edition]]
 id = "de"
 region = "Upper German / Nuremberg"
 register = "Early New High German"
-status = "planned"
+status = "pilot-source-dossier"
 
 [[edition]]
 id = "it"

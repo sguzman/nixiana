@@ -98,3 +98,5 @@ Technical references in volumes/v01/technical/proof-audit.md. Candidate English 
 | D049 | 2026-12-13 | Park independent 1847 V01 edition family in same eight languages, with era-specific linguistic and visual research | User requested future campaign; no execution | campaigns/1847/README.md |
 
 | D050 | 2026-12-13 | English design approved subject to fewer empty pages; compact reading PDF omits four redundant flyleaf faces, retains pastedowns and printed-leaf parity | User feedback; delegated implementation | design/reviews/user-qa-01.md |
+
+| D051 | 2026-12-13 | English compact design reference d3063bc; German pilot anchored to 1493 Nuremberg vernacular with Schwabacher research target | Delegated editorial choice, not specialist authentication or font lock | volumes/v01/editorial/english-reference.json; research/languages/de/README.md |

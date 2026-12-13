@@ -32,3 +32,6 @@ P03 English first: secure at least one technical and two general prose witnesses
 ## Public documentation
 
 See ../../canon/decisions.md for decision history. Each edition uses an independent dossier, attestation register, versioned machine-readable lexicon and changelog. English pilot: en/README.md, en/attestations.tsv, en/lexicon.json, en/CHANGELOG.md. All other dossiers remain pending; do not infer their lexical forms from English.
+
+## P08 activated
+English compact visual reference recorded in volumes/v01/editorial/english-reference.json. German source dossier active at de/README.md; other six locales remain queued. Do not freeze historical authentication merely from visual approval.

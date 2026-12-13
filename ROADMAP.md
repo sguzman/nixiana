@@ -38,3 +38,5 @@ Orthography CI passed; Book I first-pass grammatical review 8/32, new CI pending
 
 ## P11-1847 — parked future edition family
 See [campaign roadmap](campaigns/1847/README.md) and machine-readable roadmap.json. Nine stages V47-00–08; all eight languages, V01 only. Do not execute without explicit reopening. P05C now uses approved original 1495 cover R-COVER-02, not original 1847 image; finish active 1495 before opening this future campaign.
+
+P08 activated: English compact design reference frozen at d3063bc (CI verified; latest independent raster inspection pending). P08-DE01 source dossier complete, DE02–05 pending. See research/languages/de/README.md. Seven locale pilots are authorized, not wholesale translations yet. P11 parked.
