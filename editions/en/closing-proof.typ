@@ -4,10 +4,10 @@
 #page(width: 170mm, height: 235mm, margin: (x: 32mm, top: 25mm, bottom: 25mm), fill: rgb("#F7EBD2"))[
   #align(center)[
     #text(size: 15pt, fill: rgb("#A72D21"))[#d.explicit]
-    #v(5mm)
+    #v(7mm)
     #for p in d.colophon { [#p] ; parbreak() }
-    #v(10mm)
-    #image("/typesetting/ornaments/printer-device.svg", width: 43mm)
+    #v(13mm)
+    #image("/typesetting/ornaments/printer-device.svg", width: 48mm)
     #v(3mm)
     #text(size: 10pt)[#d.final_line]
   ]

@@ -6,7 +6,7 @@ The exact original meme book title and cover are to be recovered and retained. N
 
 ## Editorial direction
 
-- Cover first; no separate title page. Preserve the admired cover and exact title where reuse rights permit; otherwise reconstruct its design.
+- Preserve the admired original exterior cover and exact title pending source recovery and rights. A separate short-title leaf and facing frontispiece were subsequently approved under D044/D046; the short-title leaf does not replace the cover.
 - Saturated pigments, bold geometrical diagrams, decorative initials, elegant typography, and a coherent visual grammar.
 - One shared conceptual canon, multiple historically situated vernacular editions.
 - Nix-managed tools, fonts and independent builds. No network at compile time.
