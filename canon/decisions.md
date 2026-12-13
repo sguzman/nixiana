@@ -96,3 +96,5 @@ Technical references in volumes/v01/technical/proof-audit.md. Candidate English 
 
 | D048 | 2026-12-13 | Keep 1495 as independent active era; new generated cover R-COVER-02 approved by user | User approved; supersedes D012/D047 cover-setting conflict for 1495 | references/cover-1495.md |
 | D049 | 2026-12-13 | Park independent 1847 V01 edition family in same eight languages, with era-specific linguistic and visual research | User requested future campaign; no execution | campaigns/1847/README.md |
+
+| D050 | 2026-12-13 | English design approved subject to fewer empty pages; compact reading PDF omits four redundant flyleaf faces, retains pastedowns and printed-leaf parity | User feedback; delegated implementation | design/reviews/user-qa-01.md |

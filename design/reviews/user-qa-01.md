@@ -1,0 +1,5 @@
+# English reading proof — user review
+
+User reviewed the 26-page English book on 2026-12-13: overall looks really good; too many empty pages. Treat design approval as conditional on reducing blank faces. Do not change typography, diagrams, cover, frontispiece, title or rear board in this tranche.
+
+Default compact reading assembly omits four protective flyleaf faces (two front and two rear). Retain one pastedown each end and all 18 printed faces, including protective recto and closing verso. This preserves complete printed leaves, facing frontispiece/title and main-text recto; no reflow. Expected 22 pages rather than 26, four blank faces rather than eight (50% reduction in deliberately blank faces). Full physical binding samples remain available; optional --full-binding on assembly script restores all six binding faces. No new decorative filler. Every retained face must match its source raster. New CI verification pending. If successful, request brief confirmation of compact edition before freezing reference or begin approved multilingual pilot preparation. 1847 and V02–VI remain parked.

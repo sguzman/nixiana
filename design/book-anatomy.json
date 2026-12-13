@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "volume": "V01",
   "authority": "User approved full book-object completion requirement and separate title page, superseding prior prohibition, 2026-12-12",
   "historical_anchor": {
@@ -37,7 +37,7 @@
       "required": true,
       "status": "binding-sample-source-authored-render-pending",
       "side": "recto-verso",
-      "note": "Both faces normally blank; part of binding not printed collation."
+      "note": "Both faces normally blank; part of binding not printed collation. Retained in separate binding proof and optional full-binding assembly; omitted by default from digital reading PDF."
     },
     {
       "id": "opening-image",
@@ -118,7 +118,7 @@
       "required": true,
       "status": "binding-sample-source-authored-render-pending",
       "side": "recto-verso",
-      "note": "Plain protective leaf; intentional blanks and parity recorded."
+      "note": "Plain protective leaf; intentional blanks and parity recorded. Retained in separate binding proof and optional full-binding assembly; omitted by default from digital reading PDF."
     },
     {
       "id": "rear-pastedown",
@@ -151,7 +151,7 @@
   "outputs": [
     {
       "id": "reading-pdf",
-      "description": "Sequential complete digital book including exterior and inside boards, intentional blanks, title and complete text."
+      "description": "Compact reading edition: two boards, two pastedowns and complete printed block; full six binding faces separately available and optional archival reading assembly."
     },
     {
       "id": "print-interior",
@@ -169,7 +169,7 @@
   "release_gate": {
     "original_cover": "1495 approved binary committed and checksum verified in CI; reading proof rendered. 1847 reference remains separately attributed.",
     "requirements": [
-      "all required components authored, rendered, checked and present in assembly manifest",
+      "All required components authored, rendered and checked; compact reading manifest explicitly records omitted protective flyleaves, available in separate binding proof.",
       "1495 title and scope reconciled with approved generated cover and canonical content",
       "cover identity consistent with title/colophon",
       "frontispiece faces title, main text begins recto, mirrored figures correctly follow actual page parity",
@@ -177,7 +177,8 @@
       "no modern publication furniture in historical reading block",
       "intentional blanks distinguishable from errors in trace",
       "no claim of physical binding fabrication or printer-ready imposition without validation",
-      "user reviews assembled complete book; multilingual release retains book anatomy with locale-specific variants"
+      "user reviews assembled complete book; multilingual release retains book anatomy with locale-specific variants",
+      "Default reading edition avoids redundant blank flyleaf faces; preserve printed block parity and facing frontispiece/title."
     ],
     "later_volumes": "parked"
   }
