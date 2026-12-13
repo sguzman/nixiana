@@ -1,0 +1,240 @@
+{
+  "version": "0.1.0",
+  "status": "first-pass German Book II; historical and rendering review pending",
+  "source": {
+    "path": "volumes/v01/manuscript/en/book-ii.json",
+    "blob_sha": "45e3a39b48eb9d74c2c263e7a7fae410c8d5d57a"
+  },
+  "propositions": [
+    {
+      "id": "V01-B02-P009",
+      "seq": 9,
+      "book": 2,
+      "title": "Von den dingen die zur machung not sein",
+      "claim": "Zu einer machung mögen mancherley ding not sein.",
+      "body": "Es sey bestimmt, das A mit den wercken B vnd C gemacht werd. In der beschreibung von A sollen B vnd C als ding benent sein, die zu seiner machung not sein.\n\nDie linien der pildnus geen von A zu B vnd C, wann sie zeigen an was A bedarf, vnd nit die ordnung, in welcher der werckmeister sein arbeit vollbringt.\n\nSo B vnd C schon vorhanden sein, so ist es darumb allein, das A ir bedarf, nit not sie von newem zu machen.",
+      "back_gloss": "A is specified to be made with B and C. The arrows indicate requirements from A toward B and C, not the order of execution. Already available inputs do not require rebuilding merely because A requires them.",
+      "figure_key": "A bedarf B vnd C.",
+      "gloss": "A derivation declares input store objects and/or outputs of other derivations. Requires arrows point from dependent to prerequisite. Already available inputs need not be rebuilt. This abstract graph is not the graph of references of realized outputs.",
+      "sources": [
+        "N01",
+        "N02"
+      ],
+      "figure": "A requires B and C; labeled arrows from A to B and C.",
+      "review_status": "first-pass author comparison; historical review pending"
+    },
+    {
+      "id": "V01-B02-P010",
+      "seq": 10,
+      "book": 2,
+      "title": "Von der ordnung der machung",
+      "claim": "Wo eine machung des wercks einer andern machung bedarf, da muß das werck vorhanden sein, ee es dienen mag.",
+      "body": "Es bedarf A der wercke B vnd C, vnd weder B noch C bedarf des andern. So ir werck noch nit vorhanden sein, so mag B vor C oder C vor B gemacht werden; auch mögen beyde zu einer zeit gemacht werden, so das werckzewg genügt.\n\nAber A mag nit mit iren wercken gemacht werden, ee dieselben vorhanden sein. Die ordnung der notigen ding bestimmt die machung also, das nit ein yede ordnung möglich ist; doch bestimmt sie nit alweg allein eine ordnung.\n\nSo ein werck schon vorhanden ist, so bedarf der werckmeister es nit von newem zu machen.",
+      "back_gloss": "Independent prerequisites B and C may be made in either order or concurrently if resources suffice. A requires their outputs to be available before using them. Dependencies constrain execution but need not prescribe a unique order. Existing outputs need not be rebuilt.",
+      "figure_key": "Von der lincken zur rechten: zwo ordnungen der machung. B vnd C mögen auch zugleich gemacht werden.",
+      "gloss": "For the example finite DAG of build prerequisites, any topological order respecting prerequisites is valid at the abstract level. Parallel execution is possible when resources/configuration permit. Availability, substitution, and dynamic evaluation are not modeled by the graph.",
+      "sources": [
+        "N01",
+        "N02"
+      ],
+      "figure": "Two independent prerequisite nodes with two valid serial orders and an optional parallel arrangement; dependent after availability.",
+      "review_status": "first-pass author comparison; historical review pending"
+    },
+    {
+      "id": "V01-B02-P011",
+      "seq": 11,
+      "book": 2,
+      "title": "Von den gemainsamen notigen dingen",
+      "claim": "Ein werck mag zu mancherley machungen dienen.",
+      "body": "Es bedarf A des wercks D, vnd B bedarf auch desselben. So eben dasselb werck D in der statt der wercke vorhanden ist vnd beyden beschreibungen genügt, so mag es beyden dienen.\n\nDarumb allein, das zwo beschreibungen D benennen, ist es nit not zwo vnderschiden machungen von D zu bestimmen. Als man an der pildnus sehen mag, kommen die zwo linien zu einem vnd demselben gemercke.\n\nDoch sein zwey werck von gleichem namen darumb allein nit ein werck. Man muß achten ob es eben dasselb werck sey.",
+      "back_gloss": "A and B may share the very same valid D if sufficient for both specifications. Merely naming D twice does not require two executions. Equal names do not establish object identity.",
+      "figure_key": "D dient A vnd B.",
+      "gloss": "Two build specifications can share the same required object/output identity. Reuse requires the same relevant identity and validity, not merely equal display names. No assertion that different objects with equal content or repeated builds always deduplicate.",
+      "sources": [
+        "N01",
+        "N02",
+        "N03",
+        "N09"
+      ],
+      "figure": "A and B require the same D; D shown once; contrast equal display name versus identity.",
+      "review_status": "first-pass author comparison; historical review pending"
+    },
+    {
+      "id": "V01-B02-P012",
+      "seq": 12,
+      "book": 2,
+      "title": "Von allen dingen die zur machung not sein",
+      "claim": "Ein ding das einem notigen ding not ist, das mag auch zur machung des ersten wercks not sein.",
+      "body": "Setz A für ein werck, zu dessen machung B vnd C not sein; vnd D sey zur machung von B vnd auch von C not. So ist D vnder den dingen die zur machung von A not sein, wiewol D in der beschreibung von A nit benent ist.\n\nIn der hernach folgenden pildnus heb an bey A vnd folg einer yeden linien biß zu dem ding das sie anzeigt. Also werden B, C vnd D gefunden. D wirt nit zweymal gerechnet, darumb das zwen weg dahin geen.\n\nDas ist gesagt von den dingen die zur machung not sein. Die zeichen aber die in den gemachten wercken bleiben haben ir aigen ordnung; vnd die zwo ordnungen sein nit von not wegen gleich.",
+      "gloss": "For the simplified declared build-dependency graph A→B, A→C, B→D, C→D, the strict reachable set from A is {B,C,D}. Counting unique vertices avoids double counting D. A full reflexive reachable set also includes A; we deliberately show proper antecedents. The graph of realized output references differs from the graph of declared build inputs. Not all antecedents need to be built when outputs are available.",
+      "back_gloss": "Suppose A requires B and C for its making, and D is required for making both B and C. D is therefore among A’s requirements although not named in A’s specification. Follow each line from A to its indicated thing: B, C and D are found. D is not counted twice because two paths reach it. This concerns build requirements; signs remaining in completed works have their own order, which need not coincide.",
+      "semantic_checks": [
+        {
+          "requirement": "proper antecedents B C D; root excluded",
+          "result": "example and preserved gloss; diagram must label the set explicitly"
+        },
+        {
+          "requirement": "shared D counted once",
+          "result": "explicit"
+        },
+        {
+          "requirement": "dependency arrow direction",
+          "result": "follow from A toward each requirement; not chronology"
+        },
+        {
+          "requirement": "realized references distinct",
+          "result": "last paragraph; zeichen provisional"
+        }
+      ],
+      "figure": {
+        "kind": "diamond-dependencies",
+        "labels": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "nodes": [
+          [
+            "A",
+            "root"
+          ],
+          [
+            "B",
+            "direct-input"
+          ],
+          [
+            "C",
+            "direct-input"
+          ],
+          [
+            "D",
+            "indirect-input"
+          ]
+        ],
+        "edges": [
+          [
+            "A",
+            "B",
+            "requires"
+          ],
+          [
+            "A",
+            "C",
+            "requires"
+          ],
+          [
+            "B",
+            "D",
+            "requires"
+          ],
+          [
+            "C",
+            "D",
+            "requires"
+          ]
+        ],
+        "note": "Arrow from dependent to requirement; not chronological construction arrows. Label strict reachable set B,C,D; show D once. Abstract works stand for build steps and declared input relationships, not realized output reference graph.",
+        "localization_status": "compact German plate and native Typst key implemented; visual review DE07; full semantic figure certification pending"
+      },
+      "sources": [
+        "N01",
+        "N02",
+        "N04",
+        "N05"
+      ],
+      "language_evidence": [
+        "DE01",
+        "DE03",
+        "DE05",
+        "DE06",
+        "DE07",
+        "DE08",
+        "DE11",
+        "DE14",
+        "DE15",
+        "DE16",
+        "DE18",
+        "DE20"
+      ],
+      "unresolved": [
+        "notigen ding",
+        "zeichen as reference distinct from identity mark",
+        "imperative and inflection",
+        "diagram key and strict set label"
+      ],
+      "figure_key": "B, C vnd D sein not; A nit mit gerechnet. D nur einmal. Die linien zeigen die notigen ding an."
+    },
+    {
+      "id": "V01-B02-P013",
+      "seq": 13,
+      "book": 2,
+      "title": "Von den zeichen die in den wercken bleiben",
+      "claim": "Die ding die zur machung not sein vnd die zeichen die im gemachten werck bleiben haben nit alweg einerley ordnung.",
+      "body": "Es sey A ein werck das mit dem werckzewg B gemacht wirt, vnd das werck von C sey auch zu solcher machung not. So A gemacht ist, setz das darinnen ein zeichen auff C bleib, aber keins auff B.\n\nSo ist C vnder den wercken, auff welche A ein zeichen hat, wiewol auch B zur machung gedient hat. In der pildnus bedeute einerley linien die notigen ding, vnd die andern die zeichen die da bleiben.\n\nDarumb ist die rechnung der machung nit von not wegen die rechnung der zeichen des gemachten wercks.",
+      "back_gloss": "Build requirements differ from recorded output references. In the stipulated example B serves as a build tool, C is also required, but only a reference to C remains in A. The two line styles distinguish the graphs; they need not agree.",
+      "figure_key": "I gantze linien: notige ding. II gebrochne linie: zeichen das da bleibt.",
+      "gloss": "The input relationships of a derivation and the recorded references of an output store object are distinct graphs. A build-only tool may not appear in the resulting output's reference set. The absence of a direct reference does not rule out an indirect reference; an output reference is not proof that the referenced item is executed at runtime. The example is stipulated, not a measured build.",
+      "sources": [
+        "N01",
+        "N03"
+      ],
+      "figure": "Two small diagrams sharing A, B, C; first graph A requires B and C, second A references C only; label graphs in prose; distinguish specification from output.",
+      "review_status": "first-pass author comparison; historical review pending; vmbkreiß provisional editorial metaphor"
+    },
+    {
+      "id": "V01-B02-P014",
+      "seq": 14,
+      "book": 2,
+      "title": "Von dem vmbkreiß eins wercks",
+      "claim": "In den vmbkreiß eins wercks rechnet man dasselb werck vnd alle werck die durch seine zeichen gefunden werden mögen.",
+      "body": "Es hab A ein zeichen auff B, vnd B ein zeichen auff C. Heb an bey A vnd folg den zeichen eines yeden also gefundenen wercks, biß man dadurch kein ander werck mer findet. So sein in disem exempel A, B vnd C im vmbkreiß.\n\nSo ein ander weg zu C geet, oder so ein werck ein zeichen auff sich selber hat, so rechne es nit zum andern mal. Rechne die vnderschiden werck vnd nit die vnderschiden weg die dahin geen.\n\nDiser vmbkreiß wirt hie nach den zeichen der wercke in der statt gerechnet, vnd nit nach allen dingen die zu irer machung gedient haben.",
+      "back_gloss": "Reference closure includes the root itself and every object reached by following recorded references until no new object is found. Count each object once, even when multiple paths or a self-reference occur. This is not the build-requirement set.",
+      "figure_key": "A, B vnd C im vmbkreiß; D darauß.",
+      "gloss": "Define the reflexive reference closure for a valid store as the root object plus every object reachable by recorded references. Deduplicate vertices; self-references do not enlarge the set. Nix allows self-references but not longer reference cycles. Closure in this proposition is store-reference closure, not a guarantee that all dependencies outside the store or actual runtime needs are captured. P012 instead defined strict build antecedents.",
+      "sources": [
+        "N03",
+        "N12"
+      ],
+      "figure": "A→B→C, optional A→C and C self-loop, boundary around all three; D outside. Root explicitly included.",
+      "review_status": "first-pass author comparison; historical review pending; vmbkreiß provisional editorial metaphor"
+    },
+    {
+      "id": "V01-B02-P015",
+      "seq": 15,
+      "book": 2,
+      "title": "Von den dingen die man hat vnd die noch mangeln",
+      "claim": "Es ist ein ding anzuzeigen was not sey, vnd ein anders zu wissen was man noch bekommen muß.",
+      "body": "Man such A, vnd B vnd C sein zu seiner machung not. So B schon in der statt der wercke vorhanden ist vnd C mangelt, so ist es darumb allein nit not B von newem zu machen.\n\nSo man A selber mit seinem vmbkreiß von einer andern statt bekommen mag, so mag die machung von A erspart werden. Wo aber A gemacht werden muß, da verschaffe man die notigen ding nach seiner beschreibung.\n\nSo man das mangelnd ding weder bekommen noch nach der ordnung machen mag, so mag das fürnemen mißlingen. An der pildnus mag man sehen wie es zu derselben zeit mit der statt steet.",
+      "back_gloss": "The declared requirements differ from current availability. B already available need not be rebuilt just because C is missing. Obtaining A with its closure may spare building A. If building is required, obtain the specified inputs. Missing objects that cannot be obtained or built may cause failure.",
+      "figure_key": "I A mangelt; B vorhanden; C mangelt. II A mag von einer andern statt kommen.",
+      "gloss": "Availability is separate from the declared dependency graph. Realization may reuse valid objects, substitute an output together with required references, or build missing outputs with needed inputs. A successful substitute can avoid realizing build-only inputs. Missing objects can cause failure; cache trust, availability and permissions matter. No claim about universal scheduler order.",
+      "sources": [
+        "N01",
+        "N02",
+        "N03"
+      ],
+      "figure": "A and prerequisites B/C; B solid, C outline; separate possible route bringing A and its closure from another store; mark states with shapes and letters, not color alone.",
+      "review_status": "first-pass author comparison; historical review pending; vmbkreiß provisional editorial metaphor"
+    },
+    {
+      "id": "V01-B02-P016",
+      "seq": 16,
+      "book": 2,
+      "title": "Von der ersparung der arbeit durch gemainsame werck",
+      "claim": "Wo mancherley werck desselben wercks bedürffen, da mag das haben desselben die arbeit bey beyden ersparen.",
+      "body": "Es haben A vnd B zeichen auff eben dasselb werck C. Es sey C mit den wercken in seinem vmbkreiß nach der ordnung vorhanden. So man die zal der wercke rechnet die man zu A vnd B miteinander hat, so rechne man C vnd ein yedes der gemainsamen wercke nur einmal.\n\nSo eben dasselb werck auch zu einer machung dient, so ist es umb solches diensts willen allein nit not das werck von newem zu machen. Also mögen gemainsame werck arbeit vnd raum in der statt ersparen.\n\nDoch folgt darauß nit, das yedes zwey werck von gleicher substanz ein gemercke haben, noch das alle machungen nach einer beschreibung gleiche werck geben. Das sein ander fragen.",
+      "back_gloss": "When A and B reference the same C, and C and its closure are validly available, count every shared object once in the union. A shared valid object may also avoid repeated build work and save room. Equal substance does not necessarily imply equal identifiers, nor does sharing establish deterministic output.",
+      "figure_key": "A vnd B haben C vnd D gemain.",
+      "gloss": "For a single valid store, the union of reference closures counts each store path once. Shared identity can save repeated realization work, but counting unique paths is not an exact physical-disk saving estimate (filesystem deduplication and compression differ). Distinct paths may have equal bytes; sharing is not proof of deterministic builds. The formal example concerns unique objects, not empirical speed or size.",
+      "sources": [
+        "N01",
+        "N02",
+        "N03",
+        "N12"
+      ],
+      "figure": "Two overlapping closure sets, A and B roots with shared C→D; count unique paths once, separate from measured storage or build time.",
+      "review_status": "first-pass author comparison; historical review pending; vmbkreiß provisional editorial metaphor"
+    }
+  ]
+}
