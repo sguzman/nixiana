@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="112" viewBox="0 0 132 112">
+<!-- Language-neutral English geometry retained; German key in Book II manuscript. -->
+<text x="9" y="17" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">I</text>
+<rect x="29" y="6" width="22" height="21" fill="#D92F24" stroke="#211C16" stroke-width="1.5"/>
+<text x="40" y="40" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">A</text>
+<rect x="91" y="6" width="22" height="21" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
+<text x="102" y="40" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">B</text>
+<rect x="91" y="44" width="22" height="21" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
+<text x="123" y="61" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">C</text>
+<path d="M51 15L86 15" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M91 15L86 12.5L86 17.5Z" fill="#211C16"/>
+<path d="M51 25L86.95194778302806 51.06516214269534" fill="none" stroke="#211C16" stroke-width="1.5"/><path d="M91 54L88.41936671168038 49.04113603420937L85.48452885437574 53.08918825118131Z" fill="#211C16"/>
+<path d="M8 71L124 71" fill="none" stroke="#211C16" stroke-width="1.5"/>
+<text x="9" y="91" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">II</text>
+<rect x="29" y="78" width="22" height="21" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
+<text x="40" y="111" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">A</text>
+<rect x="91" y="78" width="22" height="21" fill="#075A95" stroke="#211C16" stroke-width="1.5"/>
+<text x="102" y="111" font-family="Libertinus Serif, serif" font-size="14" text-anchor="middle" fill="#211C16">C</text>
+<path d="M51 88L86 88" fill="none" stroke="#211C16" stroke-width="1.5" stroke-dasharray="3 3"/><path d="M91 88L86 85.5L86 90.5Z" fill="#211C16"/></svg>
