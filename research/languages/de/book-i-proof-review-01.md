@@ -1,0 +1,7 @@
+# DE10 German Book I rendered review — 2026-12-13
+
+German CI 49140325295 and English regressions 49140325170/49140325099 completed successfully at e58179df79e3509d320c7b9d7c30184a00dda342. Artifact 16686429787 downloaded and SHA-256 independently matched 50b3df19151b41cd98ab072a154a7d40784a44896a78a8cf7bfae660f40fdbe2. PDF metadata: three pages, 170 × 235 mm, Typst 0.14.2, embedded Unicode-mapped yswab and Libertinus Serif. All eight propositions passed CI extraction, canonical gloss/order and P004 parity gates.
+
+Actual three-leaf contact sheet inspected at reduced scale. P001–003 on leaf 1, P004–006 on leaf 2, final paragraph of P006 and P007–008 on leaf 3. Eight marginal figures visible, right/left/right parity correct; no apparent collision or clipping at contact-sheet scale. German Book I occupies three leaves versus two in English B3; no requirement for equal page counts. Page 1 ends with a moderate blank band because the next anchored passage moves; page 3 ends naturally. Do not compress body type simply to force English pagination. P004 store membership graphic remains open as previously documented; numeral legibility and historical morphology remain review items. This is a working proof, not print QA or independent historical certification.
+
+Next: German Book II first-pass translation within authorized P08; preserve canonical English sources and previous German pilots. Full German Volume I manuscript currently 11/32. English reference and 1847/V02–VI parked scopes unchanged.
