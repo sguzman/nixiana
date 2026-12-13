@@ -35,3 +35,6 @@ Orthography CI passed; Book I first-pass grammatical review 8/32, new CI pending
 - P05C2 original cover reconciliation; frontispiece, short-title, preface, table prototype. Cover still unresolved; use provisional title only in clearly marked proofs.
 - P05C3 closing explicit/colophon, original printer device and binding surfaces (front/rear pastedowns, flyleaves, rear board; spine separate).
 - P05C4 integrated English complete book proof, leaf parity and completeness checks, user visual QA. No release until original cover resolved or user approves replacement. P08 follows settled English reference. See design/book-anatomy.json.
+
+## P11-1847 — parked future edition family
+See [campaign roadmap](campaigns/1847/README.md) and machine-readable roadmap.json. Nine stages V47-00–08; all eight languages, V01 only. Do not execute without explicit reopening. P05C now uses approved original 1495 cover R-COVER-02, not original 1847 image; finish active 1495 before opening this future campaign.

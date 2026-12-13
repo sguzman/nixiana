@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "volume": "V01",
   "authority": "User approved full book-object completion requirement and separate title page, superseding prior prohibition, 2026-12-12",
   "historical_anchor": {
@@ -9,17 +9,17 @@
       1500
     ],
     "english_witness": "Westminster/London",
-    "note": "Date of English witness publication remains provisional; original title/scope must be reconciled."
+    "note": "User retained 1495 independently of 1847 source; English witness locality remains provisional."
   },
   "sequence": [
     {
       "id": "front-board",
-      "role": "Original exterior cover",
+      "role": "Original 1495 exterior cover design",
       "kind": "binding-surface",
       "required": true,
-      "status": "original-recovered-rights-and-binary-pending",
+      "status": "user-approved-generated-concept-binary-pending",
       "side": "outside-front",
-      "note": "Original title/artwork governs; temporary prototype only, no silent substitution."
+      "note": "R-COVER-02 approved; preserve visual identity; flat board and title reconciliation pending."
     },
     {
       "id": "front-pastedown",
@@ -53,7 +53,7 @@
       "role": "Short-title leaf",
       "kind": "printed-leaf",
       "required": true,
-      "status": "exact-title-recovered-setting-reconciliation-pending",
+      "status": "1495-title-reconciliation-pending",
       "side": "recto",
       "note": "Title and volume designation; spare incunable label-title, imprint primarily at end. Localized exact title only after recovery."
     },
@@ -134,7 +134,7 @@
       "role": "Rear cover",
       "kind": "binding-surface",
       "required": true,
-      "status": "dependent-on-original-cover",
+      "status": "ready-for-design-based-on-approved-1495-cover",
       "side": "outside-back",
       "note": "Coherent with original front cover and researched binding proxy; no invented provenance."
     }
@@ -167,10 +167,10 @@
     }
   ],
   "release_gate": {
-    "original_cover": "Recovered; attribution recorded; rights, binary transfer and historical setting reconciliation pending",
+    "original_cover": "1495: approved original generated cover R-COVER-02; binary integration and production verification pending. 1847 source R-COVER-01 separately retained for parked campaign.",
     "requirements": [
       "all required components authored, rendered, checked and present in assembly manifest",
-      "original title and scope reconciled",
+      "1495 title and scope reconciled with approved generated cover and canonical content",
       "cover identity consistent with title/colophon",
       "frontispiece faces title, main text begins recto, mirrored figures correctly follow actual page parity",
       "all 32 propositions and plates preserved; source and figure audit",

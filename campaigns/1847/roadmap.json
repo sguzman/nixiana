@@ -1,0 +1,135 @@
+{
+  "id": "P11-1847",
+  "status": "parked",
+  "activation": "Explicit user reopening after active 1495 V01 campaign; no research or production authorized now",
+  "era": 1847,
+  "anchor": "London 1847; regional witnesses independently situated",
+  "evidence_window": [
+    1830,
+    1860
+  ],
+  "scope": "V01 only; 32 shared propositions, eight independent editions",
+  "languages": [
+    {
+      "id": "en",
+      "region": "London",
+      "register_candidate": "Mid-Victorian British scholarly English",
+      "research_target": "English mathematical and scientific books; Byrne 1847 as primary design witness",
+      "font_research_candidate": "Caslon-style old face and contemporary book romans; verify actual Byrne typography",
+      "status": "parked"
+    },
+    {
+      "id": "de",
+      "region": "German lands",
+      "register_candidate": "Mid-nineteenth-century scholarly German before unified spelling",
+      "research_target": "German mathematics, technical manuals and contemporary dictionaries",
+      "font_research_candidate": "Fraktur and Antiqua conventions, including mathematical symbols",
+      "status": "parked"
+    },
+    {
+      "id": "it",
+      "region": "Italian peninsula",
+      "register_candidate": "Mid-nineteenth-century learned Italian before political unification",
+      "research_target": "Italian mathematics and technical publishing",
+      "font_research_candidate": "Contemporary Italian book roman, Didone candidates",
+      "status": "parked"
+    },
+    {
+      "id": "nl",
+      "region": "Netherlands / Dutch-speaking Belgium",
+      "register_candidate": "Mid-nineteenth-century learned Dutch before later spelling reforms",
+      "research_target": "Regional mathematical textbooks; distinguish Netherlands and Belgian conventions",
+      "font_research_candidate": "Contemporary Dutch book roman and technical typography",
+      "status": "parked"
+    },
+    {
+      "id": "fr",
+      "region": "Paris",
+      "register_candidate": "Mid-nineteenth-century French scientific prose",
+      "research_target": "French mathematical textbooks and academy publications",
+      "font_research_candidate": "Didot-style roman candidates and mathematical setting",
+      "status": "parked"
+    },
+    {
+      "id": "es",
+      "region": "Spain",
+      "register_candidate": "Mid-nineteenth-century learned Spanish",
+      "research_target": "Spanish mathematics and contemporary RAE orthography",
+      "font_research_candidate": "Period Spanish book romans and mathematical setting",
+      "status": "parked"
+    },
+    {
+      "id": "da",
+      "region": "Copenhagen",
+      "register_candidate": "Mid-nineteenth-century Danish before 1948 reform",
+      "research_target": "Danish mathematical and scientific print; historical capitalization and aa",
+      "font_research_candidate": "Fraktur/Antiqua use to be established from witnesses",
+      "status": "parked"
+    },
+    {
+      "id": "la",
+      "region": "Transregional scholarly Europe",
+      "register_candidate": "Nineteenth-century scientific Neo-Latin",
+      "research_target": "Actual contemporary Latin scientific publications; avoid copying medieval Latin register",
+      "font_research_candidate": "Latin scholarly roman and mathematical typography",
+      "status": "parked"
+    }
+  ],
+  "stages": [
+    {
+      "id": "V47-00",
+      "deliverable": "Freeze scope and era-aware paths; preserve 1495 outputs",
+      "status": "parked"
+    },
+    {
+      "id": "V47-01",
+      "deliverable": "Recover and inspect Byrne 1847 and local 1830–1860 witnesses; document rights, typography, page metrics, binding and ornament",
+      "status": "parked"
+    },
+    {
+      "id": "V47-02",
+      "deliverable": "Eight independent language dossiers, orthography, grammar and controlled vocabulary; distinguish period words from invented Nix senses",
+      "status": "parked"
+    },
+    {
+      "id": "V47-03",
+      "deliverable": "Eight locale design grammars and licensed Nix-pinned font candidates; test glyphs and mathematical symbols",
+      "status": "parked"
+    },
+    {
+      "id": "V47-04",
+      "deliverable": "English 1847 proof of opening matter and four canonical propositions, with original meme composition as cover reference; user design review",
+      "status": "parked"
+    },
+    {
+      "id": "V47-05",
+      "deliverable": "Seven additional locale pilots, independently reviewed; no medieval text or font carried over by default",
+      "status": "parked"
+    },
+    {
+      "id": "V47-06",
+      "deliverable": "Reauthor all 32 V01 propositions in each register, preserving technical semantics and canonical IDs; localize figures",
+      "status": "parked"
+    },
+    {
+      "id": "V47-07",
+      "deliverable": "Complete book anatomy, front/rear covers, spine concept, endpapers, title, frontispiece, preface, contents, closing matter and companion attribution",
+      "status": "parked"
+    },
+    {
+      "id": "V47-08",
+      "deliverable": "Reproducible Nix builds, extraction and technical checks, visual QA, cross-era/locale comparisons and user release approval",
+      "status": "parked"
+    }
+  ],
+  "reference": "references/original-cover.json",
+  "requirements": [
+    "No change to existing 1495 manuscripts or build targets by future 1847 work",
+    "No claim of historical authenticity without evidence",
+    "No third-party cover redistribution without rights; attribution retained",
+    "Era-specific language, font, layout, paratext and binding",
+    "Complete book-object outputs; no arbitrary padding",
+    "Separate future era-specific targets, e.g. v01-1847-en; existing targets remain 1495"
+  ],
+  "later_volumes": "V02–V06 remain parked in both eras"
+}

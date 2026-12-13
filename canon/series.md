@@ -33,3 +33,7 @@ User explicitly approved detailed internal planning for all volumes and parking 
 
 ## Book-object completion refinement
 See design/book-anatomy.md and design/book-anatomy.json. All eight V01 editions must include the agreed book anatomy; exterior cover, binding leaves, frontispiece, title, preface, table, interior, explicit/colophon and rear surfaces. Locale-specific design, no later-volume production.
+
+
+## Two historical edition families — user decision
+The active 1495 family retains its existing eight languages and historical interior, with newly generated and user-approved R-COVER-02. The original 1847 meme cover R-COVER-01 remains attributed and is the reference for the separately parked P11-1847 campaign ([plan](campaigns/1847/README.md)). No 1847 production or V02–V06 production now. This supersedes earlier requirements to use the exact 1847 exterior in the 1495 family. Cover binary integration, title reconciliation and exterior QA remain pending.

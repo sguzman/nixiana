@@ -93,3 +93,6 @@ Technical references in volumes/v01/technical/proof-audit.md. Candidate English 
 | D046 | 2026-12-13 | Separate short-title leaf and facing frontispiece retained alongside the mandatory original exterior cover | User-approved clarification; supersedes D003's no-title-page wording and stale README/art-direction statements | D044/D045; short-title leaf is not a cover substitute, and exact title remains unresolved until original cover recovered |
 
 | D047 | 2026-12-13 | Original cover and exact title recovered; source attributed to @cafkafk; London 1847 imprint transcribed | User-supplied evidence; setting reconciliation pending | references/ATTRIBUTION.md; no rights inference or silent revision of D006/D009 |
+
+| D048 | 2026-12-13 | Keep 1495 as independent active era; new generated cover R-COVER-02 approved by user | User approved; supersedes D012/D047 cover-setting conflict for 1495 | references/cover-1495.md |
+| D049 | 2026-12-13 | Park independent 1847 V01 edition family in same eight languages, with era-specific linguistic and visual research | User requested future campaign; no execution | campaigns/1847/README.md |

@@ -26,3 +26,7 @@ All three full-resolution files were recovered and their original bytes hashed; 
 Primary layout/technical: Ratdolt 1482 (L01–L03/L08). Regional composition and type: Nuremberg Chronicle 1493 (L04–L05). Vernacular comparanda: Pacioli 1494 and Caxton 1490 (L06–L07, leaf audit pending). Color only: Byrne 1847 and recovered generated pages. See design/layout-witnesses.md for evidence level and URLs. No new binary images stored.
 
 Renewed Library image search (Nix historical book cover/volume/title) returned unrelated images only; no new original artwork or title evidence. Subsequent user upload resolved cover identification; retain P01 for rights and binary transfer.
+
+
+## Two historical edition families — user decision
+The active 1495 family retains its existing eight languages and historical interior, with newly generated and user-approved R-COVER-02. The original 1847 meme cover R-COVER-01 remains attributed and is the reference for the separately parked P11-1847 campaign ([plan](campaigns/1847/README.md)). No 1847 production or V02–V06 production now. This supersedes earlier requirements to use the exact 1847 exterior in the 1495 family. Cover binary integration, title reconciliation and exterior QA remain pending.
